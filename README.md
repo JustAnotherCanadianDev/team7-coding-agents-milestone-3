@@ -1,51 +1,31 @@
-# Team 7 | Coding Agents Milestone 3
+# Coding Agents | Milestone 3
 
-Shreya Amalapurapu (sa4342) and Brian He (bh2981)
+Team 7 · Shreya Amalapurapu (sa4342) and Brian He (bh2981)
 
-[Read the report](report.md) · [View the presentation](presentation.html) · [Inspect the run index](experiments/run-index.json) · [Read the staff assignment](STAFF-M3.md)
+We tested whether a coding agent could build a more complete Slack clone if it had a way to remember earlier work, spot missing features, and check whether those features worked before it stopped.
 
-This repository contains the team submission. It combines [Shreya’s context compression and selective memory](https://github.com/ShreyaAmalapurapu/Coding-Agents-Milestone-3/tree/d1b76b23ce8d70de3a6d7be704fc0ee7bb3a9f8a) with [Brian’s contract map and live submission coach](https://github.com/JustAnotherCanadianDev/milestone-3/tree/15213ee8707a2b035f976872d0e9e67c4190a79a). Each build starts with the course’s empty app. Staff can reproduce the all-improvements condition with the published course task, model and limits.
+Shreya built [compression and selective memory](https://github.com/ShreyaAmalapurapu/Coding-Agents-Milestone-3/tree/d1b76b23ce8d70de3a6d7be704fc0ee7bb3a9f8a) so the agent could keep recent actions, notes, and test results without rereading its entire conversation. Brian built the [map and coach](https://github.com/JustAnotherCanadianDev/milestone-3/tree/15213ee8707a2b035f976872d0e9e67c4190a79a). The map scans the code for required API routes and browser controls. The coach tests the running app when the agent tries to finish. In one build, the browser test timed out when it tried to open a thread. The agent fixed the click handler to use the selected message’s ID, then passed the same test.
 
-## Head-to-head results
+## What we found
 
-Each configuration built two fresh apps. Both used the original Run 5.3 instructions and tests.
+Without the Run 5.3 materials from Milestone 2, the baseline agent averaged **30.5/272** on the public checks and **8.5/22** on our independent checks. With compression, map, and coach together, it averaged **113/272** and **16/22** across two builds. Our [report](report.md) also compares each change on its own.
 
-| Configuration | Public tests, out of 272 | Independent checks, out of 22 | Mean model cost per build |
+We then kept the step-by-step instructions and tests from Run 5.3 and measured what the map and coach added to compression. Each run started with an empty app.
+
+| Configuration | Public checks (two builds) | Independent checks (two builds) | Mean cost per build |
 | --- | --- | --- | --- |
-| Run 5.3 + compression | 269 and 225 | 22 and 20 | $1.90 |
-| **Run 5.3 + compression + map + coach** | **271 and 271** | **21 and 21** | **$2.19** |
+| Run 5.3 + compression | 269/272, 225/272 | 22/22, 20/22 | $1.90 |
+| Run 5.3 + compression + map + coach | **271/272, 271/272** | 21/22, 21/22 | $2.19 |
 
-The second compression-only run reached the 50-minute deadline. Both configurations averaged 21/22 on the independent checks. The full merge came within one public check of Shreya’s previously recorded 272/272, with the same score on both repeats. See [the full report](report.md) for the required no-5.3 comparison, limitations and original logs.
+The second compression-only build reached the 50-minute limit. Adding the map and coach gave us a more consistent public score in these two runs. Both configurations averaged 21/22 on the independent checks.
 
-## Choose which setup to replay
+## Reproducing our runs
 
-| Purpose | Offline input check | Generate one new app |
+From the repository root, use `--check` to verify the inputs offline. To generate a new app, start Docker and run the command in the last column with `uv` installed and a course OpenAI key available. Generating an app uses course credits.
+
+| Setup | Verify inputs | Generate an app |
 | --- | --- | --- |
-| Staff's required experiment, baseline plus all three new mechanisms | `./tools/replay_final.sh --check` | `./tools/replay_final.sh` |
-| Full team integration, Shreya's Run 5.3 foundation with compression, map and coach | `./tools/replay_5_3.sh --check` | `./tools/replay_5_3.sh` |
+| Required comparison with all three changes, without Run 5.3 | `./tools/replay_final.sh --check` | `./tools/replay_final.sh` |
+| Run 5.3 + compression + map + coach | `./tools/replay_5_3.sh --check` | `./tools/replay_5_3.sh` |
 
-The second command pair preserves Shreya's staged instructions and checks. Its live launcher creates a fresh private working directory and leaves the primary setup untouched. Both setups add the same three new mechanisms. See [the report](report.md) for the measured comparison against Shreya's compression-only 5.3 configuration.
-
-## Run the required primary configuration
-
-From the repository root, run the offline input check first.
-
-```sh
-./tools/replay_final.sh --check
-```
-
-With Docker running, `uv` installed and a course OpenAI key available, generate one fresh app.
-
-```sh
-./tools/replay_final.sh
-```
-
-The second command makes paid calls through the course model. [Replay instructions](experiments/REPLAY.md) explain the key prompt, output path and prerequisites. [The final spec](tasks/slack-clone-course/course-staff-files/final_task/environment/milestone-specs/milestone-3-specs/README.md) is what the agent reads. The required primary comparison uses the new improvements. Separate experiments add the earlier Milestone 2 Run 5.3 materials.
-
-## Inspect a result
-
-1. Find a run in [the report](report.md) or [the run index](experiments/run-index.json).
-2. Open its [saved job](tasks/slack-clone-course/jobs/), which contains the trajectory, result and generated app. Its [spec and model configuration](spec-copies/team-final/) record the inputs.
-3. Compare the [evaluation outputs](evaluation/results/) with the [evaluation method](evaluation/README.md). The public and held-out checks are local measurements. Staff grade a fresh run with their own tests.
-
-The [experiment plan](experiments/plan.md) records the settings chosen before scoring. The [original Milestone 2 report](report-m2.md) and [Shreya’s individual Milestone 3 results](https://github.com/ShreyaAmalapurapu/Coding-Agents-Milestone-3/blob/d1b76b23ce8d70de3a6d7be704fc0ee7bb3a9f8a/README.md) give the earlier work its own context. The older root logs, score tables and spec snapshots are retained for provenance.
+[Report](report.md) · [Presentation](presentation.html) · [Run index and saved evidence](experiments/run-index.json) · [Replay instructions](experiments/REPLAY.md)
