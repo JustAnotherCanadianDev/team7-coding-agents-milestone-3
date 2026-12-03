@@ -447,7 +447,7 @@ def render_memory(turns: list[Turn], cm: ContextManager, n_old: int) -> str:
         if is_failing(t):
             unresolved.append(f"- step {t.step} `{sig[:100]}` rc={t.returncode}: {err or '(non-zero exit)'}")
     for t in turns[-(cm.keep_recent_turns + 5) :]:
-        if t.assistant and t.returncode not in (0, None) and not check_key(t.command):
+        if t.assistant and t.returncode not in (0, None) and not check_key(t.command) and not is_read_only(t.command):
             unresolved.append(f"- step {t.step} `{check_signature(t.command)[:100]}` rc={t.returncode}: {first_error(t.raw_output)}")
     notes: list[str] = []
     for t in turns:

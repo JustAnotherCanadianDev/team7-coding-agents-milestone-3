@@ -1,0 +1,4 @@
+setting	repeat	job_folder	cost_usd	started	finished	note
+practice-imp1	1	2026-12-02__14-40-13	0.2683	2026-12-02 14:40:12	2026-12-02 14:56:07	practice run before code freeze (memory-block fix after it); not counted
+m2imp1	1	2026-12-02__15-03-48	1.9664	2026-12-02 15:03:47	2026-12-02 15:34:40	
+m2imp1	2	2026-12-02__15-34-42	1.5804	2026-12-02 15:34:41	2026-12-02 15:58:30	

@@ -134,6 +134,13 @@ def test_spec_readme_and_latest_check_are_pinned_and_unresolved_errors_reported(
     assert "RESULT: 1 passed, 1 failed" in memory
 
 
+def test_read_only_command_with_nonzero_exit_is_not_an_unresolved_error():
+    msgs = history(*filler(10), ("grep -n missing /app/server.py", "", 1), ("python3 -c 'raise ValueError(1)'", "ValueError: 1", 1), *filler(2))
+    view, _ = small_cm().build_view(msgs)
+    memory = next(m["content"] for m in view if m["content"].startswith("<memory>"))
+    assert "grep -n missing" not in memory and "ValueError: 1" in memory
+
+
 def test_format_errors_are_dropped_from_old_history():
     msgs = history(("echo a", "a"))
     msgs.append({"role": "user", "content": "Format error: 2 blocks", "extra": {"interrupt_type": "FormatError"}})

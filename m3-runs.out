@@ -1,0 +1,9 @@
+[2026-12-02 14:40:12] starting imp1 repeat 1 (context_compression=true, attempt 1)
+[2026-12-02 14:56:07] imp1 repeat 1: job 2026-12-02__14-40-13, cost $0.2683
+[2026-12-02 14:56:07] ALL DONE. Total cost: $0.27  (context_compression set back to true)
+[2026-12-02 14:57:21] starting base repeat 1 (context_compression=false, attempt 1)
+[2026-12-02 15:03:47] starting m2imp1 repeat 1 (context_compression=true, attempt 1)
+[2026-12-02 15:34:40] m2imp1 repeat 1: job 2026-12-02__15-03-48, cost $1.9664
+[2026-12-02 15:34:41] starting m2imp1 repeat 2 (context_compression=true, attempt 1)
+[2026-12-02 15:58:30] m2imp1 repeat 2: job 2026-12-02__15-34-42, cost $1.5804
+[2026-12-02 15:58:30] ALL DONE. Total cost: $3.82  (context_compression set back to true)
