@@ -1,0 +1,164 @@
+{
+  "all_nodes_answered_at_start": true,
+  "app_sha256": "111b1878b1cc6705278aa9afa76e000a27a4452c70b9fa8b5f6223a259abf88f",
+  "checks": [
+    {
+      "component": "M0",
+      "name": "test_M0_primary_health",
+      "status": "pass"
+    },
+    {
+      "component": "M0",
+      "name": "test_M0_node_identity",
+      "status": "pass"
+    },
+    {
+      "component": "M0",
+      "detail": "TimeoutError: timed out in 1.0s",
+      "name": "test_M0_reject_invalid_ws_token",
+      "status": "fail"
+    },
+    {
+      "component": "A",
+      "name": "test_A_identity_round_trip",
+      "status": "pass"
+    },
+    {
+      "component": "A",
+      "name": "test_A_workspace_owner_and_general",
+      "status": "pass"
+    },
+    {
+      "component": "A",
+      "name": "test_A_role_change",
+      "status": "pass"
+    },
+    {
+      "component": "A",
+      "name": "test_A_invitation",
+      "status": "pass"
+    },
+    {
+      "component": "B",
+      "detail": "AssertionError: PATCH /api/channels/f701ec9677ce48df98f6ae5ab4c766b2 returned 404, expected 200",
+      "name": "test_B_create_channel_and_topic",
+      "status": "fail"
+    },
+    {
+      "component": "B",
+      "name": "test_B_cursor_across_nodes",
+      "status": "pass"
+    },
+    {
+      "component": "B",
+      "name": "test_B_thread_replies",
+      "status": "pass"
+    },
+    {
+      "component": "C",
+      "detail": "AssertionError: DELETE /api/messages/89340923c19a44b9ad950cdbe9bec21b/reactions/smile returned 404, expected 200",
+      "name": "test_C_idempotent_reaction",
+      "status": "fail"
+    },
+    {
+      "component": "C",
+      "detail": "AssertionError: POST /api/dms returned 404, expected 200",
+      "name": "test_C_symmetric_dm",
+      "status": "fail"
+    },
+    {
+      "component": "C",
+      "name": "test_C_file_round_trip",
+      "status": "pass"
+    },
+    {
+      "component": "C",
+      "name": "test_C_profile_round_trip",
+      "status": "pass"
+    },
+    {
+      "component": "D",
+      "name": "test_D_cross_node_fanout_and_replay",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "detail": "AssertionError: DELETE /api/messages/d11d8679188b4dadb1cff94da663fa45 returned 409, expected 200",
+      "name": "test_E_edit_and_delete",
+      "status": "fail"
+    },
+    {
+      "component": "E",
+      "name": "test_E_irc_registration_and_ping",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "name": "test_E_browser_auth_form",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "name": "test_E_browser_send_and_reload",
+      "status": "pass"
+    },
+    {
+      "component": "M0",
+      "name": "test_M0_surviving_nodes",
+      "status": "pass"
+    },
+    {
+      "component": "D",
+      "name": "test_D_survivor_reads_and_writes",
+      "status": "pass"
+    },
+    {
+      "component": "D",
+      "detail": "requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8001): Max retries exceeded with url: /api/health (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=8001): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "name": "test_D_automatic_recovery",
+      "status": "fail"
+    }
+  ],
+  "components": {
+    "A": {
+      "passed": 4,
+      "total": 4
+    },
+    "B": {
+      "passed": 2,
+      "total": 3
+    },
+    "C": {
+      "passed": 2,
+      "total": 4
+    },
+    "D": {
+      "passed": 2,
+      "total": 3
+    },
+    "E": {
+      "passed": 3,
+      "total": 4
+    },
+    "M0": {
+      "passed": 3,
+      "total": 4
+    }
+  },
+  "end": "2026-12-03T21:20:16.748358+00:00",
+  "image": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "job": "2026-12-03__14-44-51-team7-H-2",
+  "launcher_alive_at_end": true,
+  "launcher_executable": true,
+  "launcher_present": true,
+  "passed": 16,
+  "raw_junit": "held-out.junit.xml",
+  "requirements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "start": "2026-12-03T21:19:02.010828+00:00",
+  "status": "measured",
+  "suite": "held-out",
+  "test_contract_sha256": "b77e505f72631e6dbc86b64e818f69bfa4b17fb800a9560e9b81b77cc8ce0685",
+  "total": 22,
+  "trial": "final_task__BAQoFx2"
+}

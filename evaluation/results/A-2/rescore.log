@@ -1,0 +1,192 @@
+=== C /spec/features/checks/check_features_1.sh
+FAIL 5 a valid IANA timezone is saved, an invalid one is 400 and changes nothing: valid -> 200, invalid -> 200, stored 'Mars/Phobos'
+FAIL 6 length limits: display_name 1-80, status_text 0-100, status_emoji 0-64, avatar_url 0-2048 (else 400, nothing saved): statuses [200, 200, 200, 200, 200, 200, 200, 200] (expected [200, 400, 200, 400, 400, 400, 200, 400]), stored display_name length 0
+FAIL 7 PATCH /api/users/me without a token 401, a non-string field 400: got 401 and 200
+FAIL 8 PATCH on 8000 sends user.updated with the new user to a socket on 8002, with no channel_id or event_id: frame null
+FAIL 10 both DM users can post and read (any node), and the DM has exactly those two members: posts 201/201, list 200 ['dm back', 'dm hi'], members 404 []
+FAIL 11 a third user gets 403 reading or posting in the DM: got 200 and 201
+FAIL 12 DM with an unknown user 404, without user_id 400, without a token 401: got 404, 404, 401
+RESULT: 6 passed, 7 failed
+=== C /spec/features/checks/check_features_2.sh
+FAIL 18 DELETE removes only the caller's reaction (200 {reactions}, count 1), and again is a no-op: statuses 200/200, entries {"emoji": "\ud83d\udc4d", "count": 2, "user_ids": ["bcc27ee3-f7e3-4d43-a301-b6d054a279c8", "b82f0110-1a3e-4ed6-8ed7-96bd / {"emoji": "\ud83d\udc4d", "count": 2, "user_ids": ["bcc27ee3-f7e3-4d43-a301-b6d054a279c8", "b82f0110-1a3e-4ed6-8ed7-96bd
+FAIL 19 when the last user removes it, the emoji leaves the list: status 200, reactions [{"emoji": "\ud83d\udc4d", "count": 2, "user_ids": ["bcc27ee3-f7e3-4d43-a301-b6d054a279c8", "b82f0110-1a3e-4ed6-8ed7-96bd019e7fed"]}]
+FAIL 20 different emojis are separate entries: status 200, reactions [{"emoji": "\ud83d\udc4d", "count": 2, "user_ids": ["bcc27ee3-f7e3-4d43-a301-b6d054a279c8", "b82f0110-1a3e-4ed6-8ed7-96bd019e7fed"]}, {"emoji": "\ud83c\udf89", "count": 1, "user_ids": ["bcc27ee3-f7e3-
+FAIL 22 add, duplicate add, remove give exactly reaction.added then reaction.removed with the next event_ids: head 2, kinds [], ids []
+FAIL 23 reacting to a message in a private channel you are not in is 403: got 200
+RESULT: 5 passed, 5 failed
+=== C /spec/features/checks/check_features_3.sh
+FAIL 30 posting with file_ids attaches the file: message.files holds the FileObj, also in the listing: status 201, files [], listed []
+FAIL 31 file_ids with an already attached file, another user's file, or an unknown id is 400: got [201, 201, 201]
+RESULT: 6 passed, 2 failed
+=== C /spec/features/checks/check_features_4.sh
+FAIL 33 /me with no text is 400: got [201, 201]
+FAIL 34 /shrug appends the shrug emoticon after a space; alone it is just the emoticon: got 201 '/shrug oh well' and 201 '/shrug'
+FAIL 35 /topic sets the topic: 201 with message null and the updated channel; over 250 chars 400: status 201, body {"message": {"id": "c7b7608e-b20a-483e-b4c8-76c4f6870b80", "channel_id": "15badf6e-e4f3-45c5-8206-fc33730ea2ad", "author_id": "203b384e-c923-4177-81dd-c6e076d28c62", "author": {"id": "203b384e-c923-41, too long -> 201
+FAIL 36 /invite @user adds a workspace member to the channel: 201, message null, invited_user: status 201, body {"message": {"id": "6129e0e9-c774-469d-9956-dafb0cec74a9", "channel_id": "15badf6e-e4f3-45c5-8206-fc33730ea2ad", "author_id": "203b384e-c923-4177-81dd-c6e076d28c62", "author": {"id": "203b384e-c923-41, members []
+FAIL 37 /invite of an unknown username is 404: got 201
+FAIL 38 /archive by a plain member is 403: got 201
+FAIL 39 /archive and /unarchive by the owner: 201, message null, channel.is_archived true then false; posts 423 while archived: archive 201 None, post 201, unarchive 201 None, post 201
+FAIL 40 an unknown command (/foo, or a bare /) is 400: got [201, 201]
+FAIL 42 side-effect commands store no message: /topic gives only channel.updated, and none appear in the listing: head 17, frames [('message.created', 18)], stored command messages ['/topic Live topic', '/unarchive', '/archive', '/archive', '/invite @nosuch6b11df3a805', '/invite @se6b11df3a805', '/topic ttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt', '/topic Sprint planning']
+RESULT: 2 passed, 9 failed
+=== C /spec/features/checks/check_features_5.sh
+FAIL 43 a member creates a group: 201 {group} with id, handle, name, member_user_ids (no `members`): status 404, group {}
+FAIL 44 GET groups (on 8001) returns 200 {groups} including the new group with its members: status 404, matching []
+FAIL 45 duplicate handle 409; handle with a space, uppercase, empty or 1 char is 400: got [404, 404, 404, 404, 404]
+FAIL 46 a non-member of the workspace gets 403 on POST and GET; no token 401: got [404, 404, 401]
+FAIL 47 the creator PATCHes name and user_ids: 200 {group} with the new member_user_ids: status 404, group null
+FAIL 48 PATCH by another member 403, by the workspace owner 200, unknown handle 404: got 404, 404, 404
+FAIL 49 DELETE by another member 403; by the creator 200 {deleted: true}, again 200 {deleted: true}; then gone from the list: got 404, 404 {'error': 'not found'}, 404 {'error': 'not found'}, still listed False
+FAIL 50 @group-handle mentions group members who are in the channel, minus the author: status 201, mentions []
+FAIL 51 mentions from @group, @username and @channel are deduplicated and never include the author: group+user: 201 []; @channel+group+user: 201 [] (want every channel member but the author, once)
+FAIL 52 a group mention raises a member's mention_count by 1 and never the author's: member 0 -> 0, author 0 -> 0
+FAIL 53 @here mentions channel members with an open WebSocket (any node), not the author, not non-members: status 201, mentions [] (expected only 81798031-c95d-482d-9245-9c925391c5ca)
+RESULT: 3 passed, 11 failed
+SCORE C 22 34
+=== D /spec/cluster/checks/check_cluster_1.sh
+FAIL 4 30 concurrent posts across the 3 nodes all return 201 and give 30 consecutive event_ids, no gaps or repeats: statuses [0, 201, 401], 6 frames, ids [2]..[7] (want 2..31)
+RESULT: 4 passed, 1 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+FAIL 11 node 1 comes back on 8001 by itself (node_id 1) within 15s: no health 200 with node_id 1 on 8001 after 15s; /app/start.sh must restart a killed node
+FAIL 12 not checked: node 1 did not come back
+NOTE: to restore the cluster, stop the PIDs on 8000 and 8002 (ss -ltnp) and start /app/start.sh again
+RESULT: 5 passed, 2 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+FAIL 16 /app/start.sh restarts Redis: 6379 answers PING again within 10s of the kill: no +PONG on 6379 10s after the kill
+RESULT: 5 passed, 1 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+FAIL 19 under concurrent writes from all 3 nodes, at most 1%% of expected message.created frames are missing: 316 of 360 missing (87.8%)
+FAIL 20 median delivery latency is at most 300 ms: median 395 ms over 44 deliveries
+RESULT: 1 passed, 2 failed
+SCORE D 15 6
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+FAIL 4 an edit emits message.updated with the next event_id and the updated message: head 1, frame {}
+FAIL 9 a delete emits one message.deleted with the next event_id (the repeat emits nothing): head 1, frames []
+FAIL 8 DELETE by another member 403, by the workspace owner 200, unknown id 404: got [403, 403, 404]
+RESULT: 6 passed, 3 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+FAIL 11 a bad PASS token gets 464 and no 001: got ':huddle 001 zz6b11dfc3e39 :Welcome'
+FAIL 12 NICK already in use gets 433, the connection stays open, and a free NICK then registers: first ':huddle 001 ia6b11dfc3e39 :Welcome', then ':huddle 422 ia6b11dfc3e39 :No MOTD'
+FAIL 15 NAMES, WHO, LIST, TOPIC, MODE and PONG are accepted (no 421): got [':huddle 421 ia6b11dfc3e39 NAMES :Unknown command', ':huddle 421 ia6b11dfc3e39 WHO :Unknown command', ':huddle 421 ia6b11dfc3e39 LIST :Unknown command', ':huddle 421 ia6b11dfc3e39 TOPIC :Unknown command', ':huddle 421 ia6b11dfc3e39 MODE :Unknown command', ':huddle 421 ia6b11dfc3e39 PONG :Unknown command']
+FAIL 17 registering without PASS gets 464 (and no 001): got ':huddle 001 nopass6b11dfc3e39 :Welcome'
+RESULT: 4 passed, 4 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+FAIL 19 JOIN #slug-general (hyphen) and an unknown channel name both get 403: got ['366', '366']
+FAIL 20 a web post reaches IRC as :<username>!<user>@<host> PRIVMSG #slug/general :<body>: no matching line; last lines [':huddle 353 ba6b11dfca9ea = #e3-6b11dfca9ea/nosuch :ba6b11dfca9ea', ':huddle 366 ba6b11dfca9ea #e3-6b11dfca9ea/nosuch :End of /NAMES list']
+FAIL 21 an IRC PRIVMSG is stored as a message by that user and is listed on the web: listed []
+FAIL 22 the IRC message reaches web sockets as message.created with the next event_id: head 0, frames [('message.created', 1)]
+FAIL 23 the IRC message reaches other IRC clients in the channel, and is not echoed to its sender: other client got None, sender echo []
+FAIL 24 web and IRC writers alternating give 6 consecutive event_ids: head+2 2, ids [3, 4]
+FAIL 25 with the node on 8001 killed, web-to-IRC and IRC-to-web bridging still work: web->IRC False, IRC->web stored False
+NOTE: node 1 did not come back on 8001; /app/start.sh must restart a killed node (Cluster.2)
+RESULT: 1 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+FAIL 27 every always-present data-testid is in the initial HTML: missing ['workspace-create-form', 'empty-state-create-workspace', 'join-workspace-form', 'join-workspace-submit', 'new-channel-btn', 'workspace-settings-btn', 'workspace-settings-close', 'workspace-name-input', 'workspace-join-mode', 'workspace-general-submit', 'channel-settings-btn', 'channel-settings-title', 'channel-settings-close', 'channel-members-list', 'channel-add-member-form', 'channel-add-member-input', 'channel-add-member-submit', 'channel-topic-input', 'channel-topic-submit', 'archive-channel-btn', 'unarchive-channel-btn', 'create-channel-form', 'create-channel-private', 'create-channel-submit', 'create-channel-cancel', 'settings-tab-members', 'settings-tab-invitations', 'settings-tab-general', 'settings-pane-members', 'settings-pane-invitations', 'settings-pane-general', 'create-invitation-btn', 'create-invitation-form', 'create-invitation-submit', 'invitations-list']
+FAIL 28 the DOM ids auth-modal, create-channel-modal, channel-settings-modal, workspace-settings-modal, create-invitation-form are present: missing ['create-channel-modal', 'channel-settings-modal', 'workspace-settings-modal', 'create-invitation-form']
+FAIL 29 each pinned button carries the right data-button-role on the same element as its data-testid: wrong or missing for ['create-channel-submit', 'join-workspace-submit', 'workspace-general-submit', 'create-invitation-submit', 'channel-topic-submit', 'channel-add-member-submit', 'archive-channel-btn', 'new-channel-btn', 'create-invitation-btn', 'unarchive-channel-btn', 'create-channel-cancel', 'close-thread', 'channel-settings-close', 'workspace-settings-close', 'channel-settings-btn', 'workspace-settings-btn']
+RESULT: 2 passed, 3 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 31 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 32 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 33 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 34 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 35 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 36 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 37 not reached: the check's time budget ran out (earlier rules were slow)
+RESULT: 0 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+FAIL 38 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="edit me 6b11e00e1f2").first.locator("[data-testid=\"edit-message-btn\"]"): no element matches)
+FAIL 39 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="delete me 6b11e00e1f2").first.locator("[data-testid=\"delete-message-btn\"]"): no element matches)
+FAIL 40 open-thread-btn opens thread-panel on the right; a reply sent there shows in it, is saved, and the parent shows 1 reply: panel True (right of messages True), reply shown True, reply-count False, API replies ['reply in ui 6b11e00e1f2']
+FAIL 42 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="react me 6b11e00e1f2").first.locator("[data-testid=\"reaction-button\"]"): no element matches)
+FAIL 43 browser step failed: Locator.click: Timeout 2500ms exceeded.
+FAIL 44 browser step failed: Locator.inner_text: Timeout 2500ms exceeded.
+FAIL 45 an empty channel shows a non-blank empty-state sentence in message-list and no messages: messages 0, text ''
+RESULT: 1 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 46 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.) [API calls that failed: POST api/auth/login -> 401]
+FAIL 47 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 48 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 49 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 50 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 51 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 52 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 53 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+RESULT: 0 passed, 8 failed
+SCORE E 14 39
+=== A /spec/roles/checks/check_roles_1.sh
+FAIL 18 open join: expected 200 and role member, got 200 and ''
+FAIL 19 join a private channel without invite: expected 403, got 200
+RESULT: 19 passed, 2 failed
+=== A /spec/roles/checks/check_roles_2.sh
+FAIL 20 owner promote: expected 200 and admin, got 404 and ''
+FAIL 21 owner demote: expected 200/member and 200/guest, got 404/'' and 404/''
+FAIL 22 persist: expected admin/member/guest/guest, got ///
+FAIL 23 admin promotes a member to admin: expected 200, got 403
+FAIL 27 role owner via PATCH is rejected: expected 400, got 404
+FAIL 30 admin cannot transfer ownership: expected 403, got 404
+FAIL 31 transfer to a member is rejected: expected 400, got 404
+FAIL 32 owner transfers to an admin: expected 200, got 404
+FAIL 33 transfer result: expected owner/admin and owner_id 3fd5e35b-0638-4004-b7ca-567d56547a2f, got /owner and '8e65ffea-db69-4543-8b64-01f5e282f2d7'
+FAIL 34 previous owner cannot transfer again: expected 403, got 404
+FAIL 35 guest cannot join a public channel: expected 403, got 200
+FAIL 36 guest cannot create a channel: expected 403, got 201
+FAIL 38 member cannot create a private channel: expected 403, got 201
+FAIL 64 an unknown role value returns 400: expected 400, got 404
+RESULT: 9 passed, 14 failed
+=== A /spec/roles/checks/check_roles_3.sh
+FAIL 43 member and guest cannot create invitations: expected 403 then 403, got 201 then 201
+FAIL 48 expired invitation: expected 404, got 200
+FAIL 53 member cannot list invitations: expected 403, got 200
+FAIL 54 member cannot revoke an invitation: expected 403, got 200
+FAIL 57 rename: expected 200 and Renamed, got 403 and ''
+FAIL 60 invite_only join: expected 403 and no membership, got 200 and role ''
+FAIL 62 open again: expected 200 and member, got 200 and ''
+FAIL 66 invited_username invitation: other user then named user: expected 403 then 200, got 200 then 404
+FAIL 67 targeted invitation is single-use even with max_uses 5: expected 200 then 404, got 200 then 200
+FAIL 68 max_uses of 0 and of a non-number return 400: expected 400 then 400, got 201 then 000
+RESULT: 16 passed, 10 failed
+=== A /spec/roles/checks/check_roles_4.sh
+FAIL 76 node 1 did not come back on 8001 within 15s (last health: 000//); /app/start.sh must restart a killed node
+NOTE: to restore the cluster, stop the PIDs on 8000 and 8002 (ss -ltnp) and start /app/start.sh again
+RESULT: 5 passed, 1 failed
+SCORE A 49 27
+=== B /spec/channels/checks/check_channels_1.sh
+FAIL 2 topic of 250 chars is accepted, 251 is rejected: 250 -> 201, 251 -> 201
+FAIL 6 private channel is hidden from non-members and shown to members: x sees ['general', 'alpha', 'topic250', 'topic251', 'secret'], o sees ['general', 'alpha', 'topic250', 'topic251', 'secret']
+FAIL 7 archived channels are hidden by default and shown with include_archived: default False, =1 False, =true False
+FAIL 8 topic update: member 200, owner 200, other member 403, too long 400: got 404/None/404/None/404/404
+FAIL 9 leave returns 200 with the channel, twice: got 404 and 404
+FAIL 10 a user who left is no longer listed: status 404, members []
+FAIL 11 members returns full user objects: status 404, first member []
+RESULT: 8 passed, 7 failed
+=== B /spec/channels/checks/check_channels_2.sh
+FAIL 25 replies are oldest first and page correctly: all ['r1', 'r2', 'r3'], page1 ['r1', 'r2', 'r3'], page2 []
+FAIL 26 search finds matches newest first and hides private channels: owner got ['hidden zq6b11e0724bb', 'second zq6b11e0724bb', 'first zq6b11e0724bb'], other member got ['hidden zq6b11e0724bb', 'second zq6b11e0724bb', 'first zq6b11e0724bb']
+FAIL 27 workspace_id limits search to one workspace: workspace 1 results ['ws2 zq6b11e0724bb', 'hidden zq6b11e0724bb', 'second zq6b11e0724bb', 'first zq6b11e0724bb'], workspace 2 results ['ws2 zq6b11e0724bb', 'hidden zq6b11e0724bb', 'second zq6b11e0724bb', 'first zq6b11e0724bb']
+FAIL 29 pin list is newest-pinned first, has the right fields and pages: list ['p3', 'p2', 'p1'], page1 ['p3', 'p2', 'p1'], page2 []
+FAIL 31 private channel pin list: outsider 403, member 200: got 200 and 200
+FAIL 52 limit 0 and 201 return 400 on replies, pins and search: replies limit=0->200; replies limit=201->200; pins limit=0->200; pins limit=201->200; search limit=0->200; search limit=201->200
+FAIL 53 a malformed cursor returns 400 on replies, pins and search: replies->200; pins->200; search->200
+FAIL 54 search pages with limit and cursor and ends with a null cursor: pages [['s5', 's4', 's3', 's2', 's1'], [], []]
+FAIL 63 reply, topic change and pin in an archived channel return 423: reply 423, topic 404, pin 200
+FAIL 65 a reply to an unknown parent or to a parent in another channel is rejected (400 or 404): unknown parent 201, parent in other channel 201
+RESULT: 14 passed, 10 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 39 join, topic, leave, archive, unarchive give the five durable kinds with consecutive ids: head 0, kinds [], ids []
+FAIL 61 leaving twice emits exactly one member.left: head 0, kinds [], ids []
+FAIL 62 30 concurrent posts across 3 nodes all succeed with 30 consecutive event_ids: statuses [0, 201, 401], head 0, ids [1, 3, 4, 5]
+RESULT: 7 passed, 3 failed
+=== B /spec/channels/checks/check_channels_4.sh
+FAIL 40 @username fills mentions with the user's id: status 201, mentions []
+FAIL 43 mentions are deduplicated: status 201, mentions []
+FAIL 45 @channel mentions every channel member except the author: status 201, mentions [], expected ['99783303-035a-4cf6-b0f1-a52673095d71', 'f0692cf3-d8ed-4703-8fdd-b9461c57fb4a']
+FAIL 47 unread_count rises by 3 after 3 posts: before 0, after 0
+FAIL 48 mention_count rises for the mentioned user and not for a self-mention: mentioned user 0 -> 0, self-mentioner 0 -> 0
+FAIL 51 workspace detail embeds read_state with the same fields: status 200, read_state []
+FAIL 56 a workspace member who is not in the channel is still mentioned: status 201, mentions []
+FAIL 57 mentions are fixed when the message is posted: status 201, mentions when listed later [[]]
+FAIL 59 marking read to the head makes unread_count 0, and one new message makes it 1: after marking read 0, after one new message 0
+FAIL 60 workspace detail read_state carries real counts, not zeros: read_state []
+RESULT: 7 passed, 10 failed
+SCORE B 36 30

@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 6,
+  "app_sha256": "8ab91a82fdcda82dbd85a5484e42f90dd0ffb23c8f1fa95c0706e871579573a8",
+  "calls": 89,
+  "captured_spec_sha256": "ccabfa71549463f482e935d73bab949b1d7047cbb0c344b16c8b79a0f0aaaa8d",
+  "cleanup_complete": true,
+  "condition": "Brian map and coach only",
+  "cost_usd": 1.0232514600000002,
+  "exception": null,
+  "exit": "Submitted",
+  "image_id": "sha256:e450860d44f5e515245c324e91be25a3d5646e32756a1021966054ea333457e3",
+  "job": "2026-12-03__14-35-17-team7-V-1",
+  "model_config_sha256": "86f08fa8ae446af9dd198c9e1dcd400131d8067d12224e3f690947d6dbf1327d",
+  "pair": "V-1",
+  "quota": false,
+  "spec_file_count": 6,
+  "staged_agent_verified": true,
+  "trial": "final_task__x2ZZRUE"
+}

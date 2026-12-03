@@ -1,0 +1,179 @@
+{
+  "actions": 154,
+  "agent_seconds": 1339.595287,
+  "cache_hit_fraction": 0.9877551573221973,
+  "cached_input_tokens": 13200273,
+  "calls": 154,
+  "candidate_turns": [
+    4,
+    151
+  ],
+  "coach": {
+    "blocked": [],
+    "phase": [
+      {
+        "after_action": 0,
+        "message_index": 2,
+        "phase": "boot"
+      },
+      {
+        "after_action": 12,
+        "message_index": 27,
+        "phase": "broaden"
+      },
+      {
+        "after_action": 24,
+        "message_index": 52,
+        "phase": "integrate"
+      },
+      {
+        "after_action": 36,
+        "message_index": 77,
+        "phase": "verify"
+      }
+    ],
+    "release": [],
+    "reserve": [
+      128
+    ],
+    "review": []
+  },
+  "compacted_call_numbers": [],
+  "compactions": 0,
+  "compression_enabled": false,
+  "context_log_rows": 0,
+  "context_removed_pct": null,
+  "cost_usd": 3.0245221599999996,
+  "exit": "LimitsExceeded",
+  "full_history_chars": 0,
+  "input_tokens": 13363912,
+  "issues": [],
+  "job": "2026-12-03__16-36-55-team7-M2V-1",
+  "last_failures": {
+    "coach/browser": 37,
+    "coach/events": 37,
+    "coach/files": 37,
+    "coach/irc": 37,
+    "coach/messages": 37,
+    "coach/redis": 37
+  },
+  "live_check_turns": [
+    1,
+    8,
+    12,
+    17,
+    20,
+    21,
+    24,
+    28,
+    31,
+    32,
+    34,
+    37,
+    39,
+    41,
+    42,
+    45,
+    49,
+    52,
+    56,
+    58,
+    61,
+    66,
+    69,
+    71,
+    73,
+    74,
+    78,
+    82,
+    85,
+    88,
+    91,
+    96,
+    99,
+    104,
+    115,
+    118,
+    121,
+    123,
+    126,
+    127,
+    129,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    142,
+    144,
+    145,
+    146,
+    147,
+    149,
+    152,
+    153,
+    154
+  ],
+  "max_input_tokens": 163180,
+  "mean_input_tokens_per_recorded_request": 86778.64935064936,
+  "memory_note_lines": 0,
+  "model_view_chars": 0,
+  "output_tokens": 63986,
+  "recorded_responses": 154,
+  "submission": {
+    "last_assessed": [
+      154,
+      "step check",
+      false
+    ],
+    "scope": "Only observed sampled evidence. Earlier potentially unresolved failures require transcript review.",
+    "status": "did not submit"
+  },
+  "submit_actions": [],
+  "tools": {
+    "coach": [
+      {
+        "action": 37,
+        "confirmed_output": true,
+        "message_index": 78,
+        "observation_index": 79,
+        "returncode": 1,
+        "score": "4/10"
+      }
+    ],
+    "detail": [],
+    "map": [
+      {
+        "action": 3,
+        "confirmed_output": true,
+        "message_index": 7,
+        "observation_index": 8,
+        "returncode": 0,
+        "score": null
+      },
+      {
+        "action": 13,
+        "confirmed_output": true,
+        "message_index": 28,
+        "observation_index": 29,
+        "returncode": 0,
+        "score": null
+      },
+      {
+        "action": 75,
+        "confirmed_output": true,
+        "message_index": 154,
+        "observation_index": 155,
+        "returncode": 0,
+        "score": null
+      }
+    ]
+  },
+  "trial": "final_task__NLmnnUA",
+  "usage_records": 154
+}

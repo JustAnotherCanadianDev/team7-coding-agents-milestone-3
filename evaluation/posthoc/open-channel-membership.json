@@ -1,0 +1,14 @@
+{
+  "A-1": {
+    "channel_join": 200,
+    "member_list": 200,
+    "persisted_role": null,
+    "owner_promotion": 404
+  },
+  "A-2": {
+    "channel_join": 200,
+    "member_list": 200,
+    "persisted_role": null,
+    "owner_promotion": 404
+  }
+}

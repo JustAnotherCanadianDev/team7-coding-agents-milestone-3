@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 6,
+  "app_sha256": "98ee70d6b146a274c213b7d15133ff9b7c8caf5cec5c0f2065fb5a3075489632",
+  "calls": 20,
+  "captured_spec_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "cleanup_complete": true,
+  "condition": "Empty-spec baseline, unmodified staff agent and model configuration",
+  "cost_usd": 0.0944185,
+  "exception": null,
+  "exit": "Submitted",
+  "image_id": "sha256:053aeb333f33f63b24d218164cb48ad498a267d038ae3273da475762421d3514",
+  "job": "2026-12-03__14-40-08-team7-baseline-2",
+  "model_config_sha256": "6409872f6220a2dadbb851a457c2de07fa1d406765ac218666e15db9f3eb8265",
+  "pair": "baseline-2",
+  "quota": false,
+  "spec_file_count": 0,
+  "staged_agent_verified": true,
+  "trial": "final_task__YTANrbF"
+}

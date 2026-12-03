@@ -1,0 +1,112 @@
+{
+  "attempt_log": [
+    {
+      "application": "m2imp1-r1",
+      "attempt": "attempt-1",
+      "kind": "verified",
+      "suite": "held-out"
+    },
+    {
+      "application": "m2imp1-r1",
+      "attempt": "attempt-1",
+      "kind": "verified",
+      "suite": "rules"
+    },
+    {
+      "application": "m2imp1-r2",
+      "attempt": "attempt-1",
+      "kind": "verified",
+      "suite": "held-out"
+    },
+    {
+      "application": "m2imp1-r2",
+      "attempt": "attempt-1",
+      "kind": "verified",
+      "suite": "rules"
+    }
+  ],
+  "check_tree_sha256": "21e55d82c6b2dc1ecde0b9d7262bc27b1de007a8b80d58ee04029e7a6b9fbba4",
+  "contemporaneous_m2c": [
+    {
+      "coach_events": 0,
+      "compression_enabled": true,
+      "condition": "M2C-1",
+      "job": "2026-12-03__16-36-55-team7-M2C-1"
+    },
+    {
+      "coach_events": 0,
+      "compression_enabled": true,
+      "condition": "M2C-2",
+      "job": "2026-12-03__16-36-55-team7-M2C-2"
+    }
+  ],
+  "evaluation_file_sha256": {
+    "evaluation/held_out.py": "e42a96d43275b57e4e6c57e6a3f20a824b06ebfbdc7bc05c1306032d453c0ebb",
+    "evaluation/score.py": "71f0517ba4509965acf93c8188d799f403625795b9b725a9c2271c8d2d4060b9",
+    "evaluation/test_contract.py": "b77e505f72631e6dbc86b64e818f69bfa4b17fb800a9560e9b81b77cc8ce0685",
+    "tools/rescore.sh": "ba97afaefe29d9c420835fbd93dc545f29d6580df8e04e29f1bb17ac298eee15"
+  },
+  "evaluator_image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "evaluator_vcpus": 7,
+  "final_calibration_interpretation": {
+    "all_quiet_controls_replicated": true,
+    "interpretation": "Positive total and negative functional signature replicated.",
+    "negative_scores": [
+      260
+    ],
+    "negative_signature_confirmed": true,
+    "positive_range": [
+      272,
+      272
+    ],
+    "positive_scores": [
+      272,
+      272,
+      272
+    ]
+  },
+  "final_calibration_sha256": "4d6276552ebfaee0907f856c815c0890e54b31d8278a5ca2b8fc4ead7b08bc60",
+  "historical_only": true,
+  "included_in_new_condition_means": false,
+  "measurement_protocol": "quiet-v1",
+  "replays": [
+    {
+      "all_nodes_answered_at_start": true,
+      "boot_4": 4,
+      "held_out_22": 21,
+      "held_out_failures": [
+        "test_D_cross_node_fanout_and_replay"
+      ],
+      "missing_step_results": 0,
+      "public_272": 271,
+      "replay_finished": "2026-12-03T22:56:39.742800+00:00",
+      "replay_started": "2026-12-03T22:54:49.079972+00:00",
+      "timed_unreached": 0,
+      "unreported_rules": 0
+    },
+    {
+      "all_nodes_answered_at_start": true,
+      "boot_4": 4,
+      "held_out_22": 22,
+      "held_out_failures": [],
+      "missing_step_results": 0,
+      "public_272": 246,
+      "replay_finished": "2026-12-03T22:59:41.785417+00:00",
+      "replay_started": "2026-12-03T22:56:40.594408+00:00",
+      "timed_unreached": 18,
+      "unreported_rules": 0
+    }
+  ],
+  "source_commit": "d1b76b23ce8d70de3a6d7be704fc0ee7bb3a9f8a",
+  "source_file_sha256": {
+    "m3-runs.out": "d86c72fa856b17e3c031b248096318224b79cc5cdfa514738178da3c6b881cf6",
+    "m3-runs.tsv": "9269ff02ea1c409b72eab8644b8c58f2b29446941b96a15d366e720e0531f431",
+    "spec-copies/m3/m2imp1/agent-config.yaml": "7ef664186f7d32d92b8713c1008e3fd98ac32f9760be43a16b93a41625a18896",
+    "tools/rescore_m3.sh": "dc7fd178c7349738d6d643c5eebd5c9f5d0549cce05c4aea2fb286acbaa6d50b"
+  },
+  "timed_rules_per_step_seconds": 22,
+  "verified_sha256": {
+    "m2imp1-r1": "6cbe2b10e0200391e40d72551f2865f8ae4cdd3bebbfaa15ef508bb9a36c25e7",
+    "m2imp1-r2": "4c7f0d46665aa43539fe39a772183f8a4919e63e08088f27fc991fead19d82bb"
+  }
+}

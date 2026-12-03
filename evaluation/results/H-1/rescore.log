@@ -1,0 +1,221 @@
+=== C /spec/features/checks/check_features_1.sh
+FAIL 2 unknown user id 404, no token 401: got 404 and 200
+FAIL 3 PATCH /api/users/me changes only the fields sent and returns {user}: statuses 404/404, user {}
+FAIL 4 profile changes are visible on 8002 (users/{id}) and 8001 (auth/me): 8002 {"id": "u_75d26e50b3ecac1963ea", "username": "pa6b11d4112c4", "display_name": "pa6b11d4112c4", "timezone": "UTC", "avatar_url": "", "status_text": "",, 8001 {"id": "u_75d26e50b3ecac1963ea", "username": "pa6b11d4112c4", "display_name": "pa6b11d4112c4", "timezone": "UTC", "avatar_url": "", "status_text": "",
+FAIL 5 a valid IANA timezone is saved, an invalid one is 400 and changes nothing: valid -> 404, invalid -> 404, stored 'UTC'
+FAIL 6 length limits: display_name 1-80, status_text 0-100, status_emoji 0-64, avatar_url 0-2048 (else 400, nothing saved): statuses [404, 404, 404, 404, 404, 404, 404, 404] (expected [200, 400, 200, 400, 400, 400, 200, 400]), stored display_name length 13
+FAIL 7 PATCH /api/users/me without a token 401, a non-string field 400: got 401 and 404
+FAIL 8 error or timeout over WebSocket (TimeoutError )
+FAIL 9 POST /api/dms returns 200 {channel_id}, the same id on repeat and in the other direction: statuses 404/404/404, ids None/None/None
+FAIL 10 both DM users can post and read (any node), and the DM has exactly those two members: posts 404/404, list 200 [], members 404 []
+FAIL 11 a third user gets 403 reading or posting in the DM: got 200 and 404
+FAIL 12 DM with an unknown user 404, without user_id 400, without a token 401: got 404, 404, 401
+FAIL 13 error or timeout over WebSocket (TimeoutError )
+RESULT: 1 passed, 12 failed
+=== C /spec/features/checks/check_features_2.sh
+FAIL 18 DELETE removes only the caller's reaction (200 {reactions}, count 1), and again is a no-op: statuses 404/404, entries {} / {}
+FAIL 19 when the last user removes it, the emoji leaves the list: status 404, reactions null
+FAIL 20 different emojis are separate entries: status 200, reactions [{"emoji": "eyes", "count": 1, "user_ids": ["u_d4b501e28902377b6df0"]}, {"emoji": "\ud83c\udf89", "count": 1, "user_ids": ["u_d4b501e28902377b6df0"]}, {"emoji": "\ud83d\udc4d", "count": 2, "user_ids":
+FAIL 22 error or timeout over WebSocket (TimeoutError )
+FAIL 23 reacting to a message in a private channel you are not in is 403: got 200
+RESULT: 5 passed, 5 failed
+=== C /spec/features/checks/check_features_3.sh
+FAIL 29 a multipart body without a `file` part is 400: got 201
+FAIL 30 posting with file_ids attaches the file: message.files holds the FileObj, also in the listing: status 201, files [], listed []
+FAIL 31 file_ids with an already attached file, another user's file, or an unknown id is 400: got [201, 201, 201]
+RESULT: 5 passed, 3 failed
+=== C /spec/features/checks/check_features_4.sh
+FAIL 33 /me with no text is 400: got [201, 201]
+FAIL 34 /shrug appends the shrug emoticon after a space; alone it is just the emoticon: got 201 '/shrug oh well' and 201 '/shrug'
+FAIL 35 /topic sets the topic: 201 with message null and the updated channel; over 250 chars 400: status 201, body {"message": {"id": "m_df5dea62bd40571c8681", "channel_id": "c_9593a0a6bb93ded21507", "author_id": "u_714a6d17961245fa358c", "author": {"id": "u_714a6d17961245fa358c", "username": "so6b11d429ecf", "dis, too long -> 201
+FAIL 36 /invite @user adds a workspace member to the channel: 201, message null, invited_user: status 201, body {"message": {"id": "m_f20c3db663601776ef35", "channel_id": "c_9593a0a6bb93ded21507", "author_id": "u_714a6d17961245fa358c", "author": {"id": "u_714a6d17961245fa358c", "username": "so6b11d429ecf", "dis, members []
+FAIL 37 /invite of an unknown username is 404: got 201
+FAIL 38 /archive by a plain member is 403: got 201
+FAIL 39 /archive and /unarchive by the owner: 201, message null, channel.is_archived true then false; posts 423 while archived: archive 201 None, post 201, unarchive 201 None, post 201
+FAIL 40 an unknown command (/foo, or a bare /) is 400: got [201, 201]
+FAIL 42 error or timeout over WebSocket (TimeoutError )
+RESULT: 2 passed, 9 failed
+=== C /spec/features/checks/check_features_5.sh
+FAIL 43 a member creates a group: 201 {group} with id, handle, name, member_user_ids (no `members`): status 404, group {}
+FAIL 44 GET groups (on 8001) returns 200 {groups} including the new group with its members: status 404, matching []
+FAIL 45 duplicate handle 409; handle with a space, uppercase, empty or 1 char is 400: got [404, 404, 404, 404, 404]
+FAIL 46 a non-member of the workspace gets 403 on POST and GET; no token 401: got [404, 404, 404]
+FAIL 47 the creator PATCHes name and user_ids: 200 {group} with the new member_user_ids: status 404, group null
+FAIL 48 PATCH by another member 403, by the workspace owner 200, unknown handle 404: got 404, 404, 404
+FAIL 49 DELETE by another member 403; by the creator 200 {deleted: true}, again 200 {deleted: true}; then gone from the list: got 404, 404 {}, 404 {}, still listed False
+FAIL 50 @group-handle mentions group members who are in the channel, minus the author: status 201, mentions []
+FAIL 51 mentions from @group, @username and @channel are deduplicated and never include the author: group+user: 201 []; @channel+group+user: 201 [] (want every channel member but the author, once)
+FAIL 52 a group mention raises a member's mention_count by 1 and never the author's: member None -> None, author None -> None
+FAIL 53 error or timeout over WebSocket (TimeoutError )
+FAIL 54 error or timeout over WebSocket (TimeoutError )
+RESULT: 2 passed, 12 failed
+SCORE C 15 41
+=== D /spec/cluster/checks/check_cluster_1.sh
+FAIL 3 error or timeout (TimeoutError )
+FAIL 4 error or timeout (TimeoutError )
+FAIL 5 error or timeout (TimeoutError )
+RESULT: 2 passed, 3 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+FAIL 6 error or timeout (TimeoutError )
+FAIL 7 error or timeout (TimeoutError )
+FAIL 8 error or timeout (TimeoutError )
+FAIL 9 error or timeout (TimeoutError )
+FAIL 10 error or timeout (TimeoutError )
+FAIL 11 error or timeout (TimeoutError )
+FAIL 12 error or timeout (TimeoutError )
+RESULT: 0 passed, 7 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+FAIL 13 error or timeout (TimeoutError )
+FAIL 14 error or timeout (TimeoutError )
+FAIL 15 error or timeout (TimeoutError )
+FAIL 16 error or timeout (TimeoutError )
+FAIL 17 error or timeout (TimeoutError )
+FAIL 18 error or timeout (TimeoutError )
+RESULT: 0 passed, 6 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+FAIL 19 error or timeout (TimeoutError )
+FAIL 20 error or timeout (TimeoutError )
+FAIL 21 error or timeout (TimeoutError )
+RESULT: 0 passed, 3 failed
+SCORE D 2 19
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+FAIL 3 edit by another member 403, by the workspace owner 403, unknown id 404, blank body 400, no token 401: got [403, 403, 404, 200, 401]
+FAIL 4 error or timeout (TimeoutError )
+FAIL 5 error or timeout (TimeoutError )
+FAIL 9 error or timeout (TimeoutError )
+FAIL 6 a deleted message no longer appears in the listing: still listed: {"id": "m_92ab3b10c32089a983e1", "channel_id": "c_550c34a008ef35cb4487", "author_id": "u_c5a0cfd9d8c82b97dad0", "author": {"id": "u_c5a0cfd9d8c82b97da
+FAIL 7 editing a deleted message returns 409: got 200
+FAIL 8 DELETE by another member 403, by the workspace owner 200, unknown id 404: got [200, 200, 200]
+RESULT: 2 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+FAIL 11 a bad PASS token gets 464 and no 001: got ':huddle 001 zz6b11d461b66 :Welcome'
+FAIL 12 NICK already in use gets 433, the connection stays open, and a free NICK then registers: first ':huddle 001 ia6b11d461b66 :Welcome', then ':huddle 422 ia6b11d461b66 :MOTD File is missing'
+FAIL 14 an unknown command gets 421: no 421 (last lines [':huddle 005 ia6b11d461b66 :CHANTYPES=# NETWORK=huddle', ':huddle 422 ia6b11d461b66 :MOTD File is missing', ':huddle PONG huddle :tok6b11d461b66'])
+FAIL 17 registering without PASS gets 464 (and no 001): got ':huddle 001 nopass6b11d461b66 :Welcome'
+RESULT: 4 passed, 4 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+FAIL 18 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 19 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 20 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 21 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 22 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 23 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 24 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 25 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+RESULT: 0 passed, 8 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+FAIL 27 every always-present data-testid is in the initial HTML: missing ['empty-state-create-workspace', 'join-workspace-form', 'join-workspace-submit', 'workspace-settings-btn', 'workspace-name-input', 'workspace-join-mode', 'channel-settings-btn', 'channel-members-list', 'channel-add-member-form', 'channel-add-member-input', 'channel-add-member-submit', 'channel-topic-input', 'channel-topic-submit', 'archive-channel-btn', 'unarchive-channel-btn', 'settings-tab-members', 'settings-tab-invitations', 'settings-tab-general', 'settings-pane-members', 'settings-pane-invitations', 'settings-pane-general', 'create-invitation-btn', 'create-invitation-form', 'create-invitation-submit', 'invitations-list']
+FAIL 28 the DOM ids auth-modal, create-channel-modal, channel-settings-modal, workspace-settings-modal, create-invitation-form are present: missing ['auth-modal', 'create-channel-modal', 'channel-settings-modal', 'workspace-settings-modal', 'create-invitation-form']
+FAIL 29 each pinned button carries the right data-button-role on the same element as its data-testid: wrong or missing for ['auth-submit', 'thread-send', 'join-workspace-submit', 'create-invitation-submit', 'channel-topic-submit', 'channel-add-member-submit', 'archive-channel-btn', 'create-invitation-btn', 'unarchive-channel-btn', 'close-thread', 'channel-settings-btn', 'workspace-settings-btn']
+RESULT: 2 passed, 3 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 31 check stopped (list index out of range)
+FAIL 32 check stopped (list index out of range)
+FAIL 33 check stopped (list index out of range)
+FAIL 34 check stopped (list index out of range)
+FAIL 35 check stopped (list index out of range)
+FAIL 36 check stopped (list index out of range)
+FAIL 37 check stopped (list index out of range)
+RESULT: 0 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+FAIL 38 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="edit me 6b11d47848b").first.locator("[data-testid=\"edit-message-btn\"]"): no element matches)
+FAIL 39 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="delete me 6b11d47848b").first.locator("[data-testid=\"delete-message-btn\"]"): no element matches)
+FAIL 40 open-thread-btn opens thread-panel on the right; a reply sent there shows in it, is saved, and the parent shows 1 reply: panel True (right of messages False), reply shown True, reply-count False, API replies ['reply in ui 6b11d47848b']
+FAIL 42 reaction-button opens an emoji-picker grid (6+ emoji-option, no prompt); picking one shows a reaction-chip with count 1 and saves it: picker True with 3 options, dialogs [], chip '', API reactions []
+FAIL 43 browser step failed: Locator.click: Timeout 2500ms exceeded.
+FAIL 44 browser step failed: Locator.inner_text: Timeout 2500ms exceeded.
+RESULT: 2 passed, 6 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 46 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.) [API calls that failed: POST api/auth/login -> 401]
+FAIL 47 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 48 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 49 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 50 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 51 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 52 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 53 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+RESULT: 0 passed, 8 failed
+SCORE E 10 43
+=== A /spec/roles/checks/check_roles_1.sh
+FAIL 16 workspace routes without a token: expected 401 then 401, got 401 then 200
+FAIL 19 join a private channel without invite: expected 403, got 200
+RESULT: 19 passed, 2 failed
+=== A /spec/roles/checks/check_roles_2.sh
+FAIL 25 admin cannot modify the owner: expected 403, got 200
+FAIL 30 admin cannot transfer ownership: expected 403, got 404
+FAIL 31 transfer to a member is rejected: expected 400, got 404
+FAIL 32 owner transfers to an admin: expected 200, got 404
+FAIL 33 transfer result: expected owner/admin and owner_id u_4d79e395a3661d8b5ad4, got admin/owner and 'u_c81b637df0ba0771575b'
+FAIL 34 previous owner cannot transfer again: expected 403, got 404
+FAIL 35 guest cannot join a public channel: expected 403, got 200
+FAIL 36 guest cannot create a channel: expected 403, got 201
+FAIL 40 owner creates a private channel: expected 201, got 403
+RESULT: 14 passed, 9 failed
+=== A /spec/roles/checks/check_roles_3.sh
+FAIL 48 expired invitation: expected 404, got 200
+FAIL 49 revoke: expected 200 with deleted true then 404, got 404 (no) then 200
+FAIL 50 targeted invitation: other user then target user: expected 403 then 200, got 404 then 200
+FAIL 52 list invitations: expected 200/200, active present, revoked absent, got 200/200, 1, 1
+FAIL 54 member cannot revoke an invitation: expected 403, got 404
+FAIL 60 invite_only join: expected 403 and no membership, got 200 and role 'member'
+FAIL 66 invited_username invitation: other user then named user: expected 403 then 200, got 200 then 404
+FAIL 67 targeted invitation is single-use even with max_uses 5: expected 200 then 404, got 200 then 200
+FAIL 68 max_uses of 0 and of a non-number return 400: expected 400 then 400, got 201 then 000
+FAIL 69 an unknown join_mode returns 400: expected 400, got 200
+RESULT: 16 passed, 10 failed
+=== A /spec/roles/checks/check_roles_4.sh
+FAIL 74 a WebSocket with a valid token (?token=): expected it open, got the handshake refused (is the token read from the ?token= query?)
+RESULT: 5 passed, 1 failed
+SCORE A 54 22
+=== B /spec/channels/checks/check_channels_1.sh
+FAIL 1 create returns 201 and a full channel with defaults: status 201, channel {"id": "c_58afbd7c987d2a952013", "workspace_id": "w_b10f940d2ab29deca607", "name": "alpha", "is_private": 0, "is_dm": 0, "topic": "", "is_archived": 0, "seq": 0}
+FAIL 2 topic of 250 chars is accepted, 251 is rejected: 250 -> 201, 251 -> 201
+FAIL 6 private channel is hidden from non-members and shown to members: x sees ['alpha', 'general', 'secret', 'topic250', 'topic251'], o sees ['alpha', 'general', 'secret', 'topic250', 'topic251']
+FAIL 7 archived channels are hidden by default and shown with include_archived: default False, =1 False, =true False
+FAIL 8 topic update: member 200, owner 200, other member 403, too long 400: got 404/None/404/None/404/404
+FAIL 9 leave returns 200 with the channel, twice: got 404 and 404
+FAIL 10 a user who left is no longer listed: status 404, members []
+FAIL 11 members returns full user objects: status 404, first member []
+FAIL 12 archive/unarchive are owner-only: x archive 403, owner archive 200/1, x unarchive 403
+FAIL 14 unknown channel 404 and no token 401: got [404, 404, 404, 404]
+RESULT: 5 passed, 10 failed
+=== B /spec/channels/checks/check_channels_2.sh
+FAIL 25 replies are oldest first and page correctly: all ['r1', 'r2', 'r3'], page1 ['r1', 'r2', 'r3'], page2 []
+FAIL 26 search finds matches newest first and hides private channels: owner got [], other member got []
+FAIL 27 workspace_id limits search to one workspace: workspace 1 results [], workspace 2 results []
+FAIL 29 pin list is newest-pinned first, has the right fields and pages: list ['p3', 'p2', 'p1'], page1 ['p3', 'p2', 'p1'], page2 []
+FAIL 31 private channel pin list: outsider 403, member 200: got 200 and 200
+FAIL 52 limit 0 and 201 return 400 on replies, pins and search: replies limit=0->200; replies limit=201->200; pins limit=0->200; pins limit=201->200; search limit=0->404; search limit=201->404
+FAIL 53 a malformed cursor returns 400 on replies, pins and search: replies->200; pins->200; search->404
+FAIL 54 search pages with limit and cursor and ends with a null cursor: pages [[], [], []]
+FAIL 63 reply, topic change and pin in an archived channel return 423: reply 423, topic 404, pin 200
+FAIL 65 a reply to an unknown parent or to a parent in another channel is rejected (400 or 404): unknown parent 201, parent in other channel 201
+RESULT: 14 passed, 10 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 33 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 34 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 35 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 36 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 37 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 38 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 39 no result within 9.0 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 61 no result within 7.4 s: an expected WebSocket frame never arrived, or the server answered too slowly
+FAIL 62 skipped: the check's time budget is used up (rule 61 took 3.0 s, rule 39 took 3.0 s, rules 33-35 took 3.0 s; each should take about a second)
+RESULT: 1 passed, 9 failed
+=== B /spec/channels/checks/check_channels_4.sh
+FAIL 40 @username fills mentions with the user's id: status 201, mentions []
+FAIL 43 mentions are deduplicated: status 201, mentions []
+FAIL 45 @channel mentions every channel member except the author: status 201, mentions [], expected ['u_0f16a52a0704f767d086', 'u_9bee3ee20d84dc8d6ece']
+FAIL 46 read state has channel_id, last_read_event_id, unread_count, mention_count: status 404, read_state {}
+FAIL 47 unread_count rises by 3 after 3 posts: before 0, after None
+FAIL 48 mention_count rises for the mentioned user and not for a self-mention: mentioned user None -> None, self-mentioner None -> None
+FAIL 49 setup: could not read head_event_id over WebSocket (rules 33 to 35 first)
+FAIL 50 setup: could not read head_event_id over WebSocket (rules 33 to 35 first)
+FAIL 51 workspace detail embeds read_state with the same fields: status 200, read_state {}
+FAIL 56 a workspace member who is not in the channel is still mentioned: status 201, mentions []
+FAIL 57 mentions are fixed when the message is posted: status 201, mentions when listed later [[]]
+FAIL 58 the author's own message does not raise their unread_count: before None, after None
+FAIL 59 setup: could not read head_event_id over WebSocket
+FAIL 60 workspace detail read_state carries real counts, not zeros: read_state {}
+RESULT: 3 passed, 14 failed
+SCORE B 23 43

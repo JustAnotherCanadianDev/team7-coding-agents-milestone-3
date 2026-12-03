@@ -1,0 +1,27 @@
+spec -> milestone-specs/milestone-3-specs (left in place for the trial; not cleaned up after)
+Using CPython 3.13.16
+Creating virtual environment at: /tmp/team7-final-dec03-ssd/host-venvs/M2C-2
+   Building long-horizon @ file:///Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2C-2
+      Built long-horizon @ file:///Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2C-2
+Installed 105 packages in 39.57s
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:55:57 0:00:00
+adhoc • mini-swe-agent-local • gpt-5.6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      0 │          1 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception         ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ AgentTimeoutError │     1 │
+└───────────────────┴───────┘
+
+Job Info
+Total runtime: 55m 57s
+Results written to /Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2C-2/tasks/slack-clone-course/jobs/2026-12-03__16-36-55-team7-M2C-2/result.json
+Inspect results by running `harbor view /Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2C-2/tasks/slack-clone-course/jobs`
+Share results by running `harbor upload 
+/Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2C-2/tasks/slack-clone-course/jobs/2026-12-03__16-36-55-team7-M2C-2`
+

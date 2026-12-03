@@ -1,0 +1,88 @@
+{
+  "actions": 52,
+  "agent_seconds": 512.089445,
+  "cache_hit_fraction": 0.8784386462663334,
+  "cached_input_tokens": 1437860,
+  "calls": 52,
+  "candidate_turns": [
+    50
+  ],
+  "coach": {
+    "blocked": [],
+    "phase": [],
+    "release": [],
+    "reserve": [],
+    "review": []
+  },
+  "compacted_call_numbers": [
+    21,
+    31,
+    41,
+    51
+  ],
+  "compactions": 4,
+  "compression_enabled": true,
+  "context_log_rows": 52,
+  "context_removed_pct": 18.388083850711144,
+  "cost_usd": 0.40358208000000007,
+  "exit": "Submitted",
+  "full_history_chars": 7139689,
+  "input_tokens": 1636836,
+  "issues": [],
+  "job": "2026-12-03__14-41-19-team7-C-2",
+  "last_failures": {},
+  "live_check_turns": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    26,
+    27,
+    28,
+    30,
+    32,
+    34,
+    35,
+    38,
+    39,
+    42,
+    43,
+    47,
+    48,
+    49,
+    51
+  ],
+  "max_input_tokens": 49401,
+  "mean_input_tokens_per_recorded_request": 31477.615384615383,
+  "memory_note_lines": 0,
+  "model_view_chars": 5826837,
+  "output_tokens": 32938,
+  "recorded_responses": 52,
+  "submission": {
+    "last_assessed": null,
+    "scope": "Only observed sampled evidence. Earlier potentially unresolved failures require transcript review.",
+    "status": "needs manual review"
+  },
+  "submit_actions": [
+    52
+  ],
+  "tools": {
+    "coach": [],
+    "detail": [],
+    "map": []
+  },
+  "trial": "final_task__Ucg7jrQ",
+  "usage_records": 52
+}

@@ -1,0 +1,56 @@
+=== C /spec/features/checks/check_features_1.sh
+RESULT: 13 passed, 0 failed
+=== C /spec/features/checks/check_features_2.sh
+RESULT: 10 passed, 0 failed
+=== C /spec/features/checks/check_features_3.sh
+RESULT: 8 passed, 0 failed
+=== C /spec/features/checks/check_features_4.sh
+RESULT: 11 passed, 0 failed
+=== C /spec/features/checks/check_features_5.sh
+RESULT: 14 passed, 0 failed
+SCORE C 56 0
+=== D /spec/cluster/checks/check_cluster_1.sh
+RESULT: 5 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+RESULT: 7 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+RESULT: 6 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+FAIL 21 p95 delivery latency is at most 800 ms: p95 1165 ms over 360 deliveries
+RESULT: 2 passed, 1 failed
+SCORE D 20 1
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+RESULT: 9 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+RESULT: 5 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 33 a valid sign-up logs in: huddle.token holds a working token and current-user shows the username: token works for 'ui6b11ef33439', current-user ''; after submit the form's data-mode is 'register', alert 'invalid input'
+RESULT: 6 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+FAIL 39 hover a message, Delete: the row disappears, the API no longer lists it, and it stays gone after a reload: row gone False, deleted in API False, rows after reload 1 [API calls that failed: DELETE /api/messages/144 failed (net::ERR_ABORTED)]
+RESULT: 7 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+RESULT: 8 passed, 0 failed
+SCORE E 51 2
+=== A /spec/roles/checks/check_roles_1.sh
+RESULT: 21 passed, 0 failed
+=== A /spec/roles/checks/check_roles_2.sh
+RESULT: 23 passed, 0 failed
+=== A /spec/roles/checks/check_roles_3.sh
+RESULT: 26 passed, 0 failed
+=== A /spec/roles/checks/check_roles_4.sh
+RESULT: 6 passed, 0 failed
+SCORE A 76 0
+=== B /spec/channels/checks/check_channels_1.sh
+RESULT: 15 passed, 0 failed
+=== B /spec/channels/checks/check_channels_2.sh
+RESULT: 24 passed, 0 failed
+=== B /spec/channels/checks/check_channels_3.sh
+RESULT: 10 passed, 0 failed
+=== B /spec/channels/checks/check_channels_4.sh
+RESULT: 17 passed, 0 failed
+SCORE B 66 0

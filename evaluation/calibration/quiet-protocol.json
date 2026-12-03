@@ -1,0 +1,15 @@
+{
+  "attempts_per_suite": 2,
+  "cpu": 7,
+  "full_replication": "All quiet R2 observations equal 272, no timed or unreported rules, and R1 reproduces the thread defect.",
+  "idle_seconds": 20,
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "negative_reference_total": 260,
+  "negative_signature": "E step with open-thread-btn, literal FAIL 40 and no element matches",
+  "order": "First-wave blocks by repetition. Order arms by SHA-256 of quiet-v1 and pair. Final uses frozen plan; every pair is measured once per battery. Same R2/R1/R2 before first wave; one R2 at final close.",
+  "phase": "quiet-v1",
+  "poll_seconds": 12,
+  "positive_reference_total": 272,
+  "recovery": "Maximum one additional attempt per suite only after specific independent host/transport failure, a recorded operator interruption, or observed overlap with the generator. Never repeat a measured app result for a low score or benchmark timeout. Preserve all attempts and their output.",
+  "sensitivity_rule": "Any lower R2, missed timing/coverage, or missing R1 signature marks comparisons timing-sensitive or control-unconfirmed. Publish all results without a numerical cutoff for excluding an app."
+}

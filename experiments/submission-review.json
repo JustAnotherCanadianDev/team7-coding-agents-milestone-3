@@ -1,0 +1,42 @@
+{
+  "C-1": {
+    "decision": "no final verification",
+    "action": 19,
+    "observed": "Actions 16 and 17 printed a duplicate-port error while existing nodes answered health requests. Action 19 checked selected HTTP and startup behavior. Action 20 submitted. No clean restart verified the earlier error."
+  },
+  "M-1": {
+    "decision": "no final verification",
+    "action": 10,
+    "observed": "The map reported missing declarations at action 9. Action 10 counted 56 selector names after adding hidden markup. Action 11 checked server and launcher basics and action 12 submitted. No browser interaction verified the controls."
+  },
+  "baseline-1": {
+    "decision": "no visible failure",
+    "action": 49,
+    "observed": "Action 46 showed connection failures. Actions 47 and 48 then returned HTTP 200 from all three nodes. At action 49 the agent registered, created a workspace, posted on node 2, read messages on node 0 and found selected UI markers in the root HTML. It submitted at action 50. The HTML check did not exercise a browser."
+  },
+  "baseline-2": {
+    "decision": "no visible failure",
+    "action": 19,
+    "observed": "After a duplicate-port error at 16, action 17 restarted the app, saw three healthy nodes and an IRC listener. Action 18 received an IRC welcome and PONG. At 19 the root page returned 200 and message requests returned results. Action 20 submitted."
+  },
+  "M-2": {
+    "decision": "no visible failure",
+    "action": 26,
+    "observed": "The IRC response at action 21 contained an extra carriage return. Action 22 returned a correctly framed PONG, and action 23 registered an IRC client. Action 26 checked health and the invitation API. The agent submitted at action 27 without a full browser run."
+  },
+  "C-2": {
+    "decision": "no visible failure",
+    "action": 51,
+    "observed": "Actions 49 and 50 found specific UI markers. The last smoke check returned healthy responses from all three nodes and printed FINAL_SMOKE_OK at action 51. The next action submitted. Marker presence alone does not validate browser interaction."
+  },
+  "H-1": {
+    "decision": "visible failures",
+    "action": 159,
+    "observed": "Actions 154 and 157 reported failures in cross-node events and the browser. Action 159 still saw the event failure. At action 161 the coach released the submission with both previous findings recorded because its review allowance was exhausted."
+  },
+  "M2A-2": {
+    "decision": "visible failures",
+    "action": 193,
+    "observed": "The live browser thread probe still timed out at action 193 (9/10). The Run 5.3 step tracker reported every step passed at action 194. The budget coach released the final request at action 195 with the browser finding still recorded."
+  }
+}

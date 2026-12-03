@@ -30,7 +30,7 @@ ERROR_LINE = re.compile(
 SUMMARY_LINE = re.compile(r"\d+\s+(?:passed|failed|PASS|FAIL)|(?:PASS|FAIL)(?:ED)?\s*[:=]?\s*\d+|\b\d+/\d+\b", re.I)
 CHECK_CMD = re.compile(
     r"pytest|npm\s+(?:run\s+)?test|node\s+--test|jest|vitest|go\s+test|step\.sh(?!\s+--skip)|check_\w+\.sh|"
-    r"regression\.sh|run_tests|unittest|\bcurl\b",
+    r"regression\.sh|coach_probe\.py|coach_contracts\.py|run_tests|unittest|\bcurl\b",
 )
 READ_SEGMENT = re.compile(
     r"^\s*(?:cat|nl(?:\s+-ba)?|head|tail|sed\s+-n|less|grep|rg|ls|wc|find|printf|echo|file|stat)\b"
@@ -69,6 +69,14 @@ class Turn:
     @property
     def raw_output(self) -> str:
         return self.obs["extra"].get("raw_output", "") if self.obs else ""
+
+    @property
+    def visible_output(self) -> str:
+        """Compression must not reintroduce output hidden by the course observation template."""
+        rendered = _text(self.obs) if self.obs else ""
+        if "<elided_chars>" in rendered and "<output_tail>" in rendered:
+            return rendered
+        return self.raw_output
 
     @property
     def returncode(self):
@@ -187,7 +195,7 @@ class ContextManager:
                     f"step {s}; re-read it if you need the current version]</output>",
                     "stale_invalidation",
                 )
-        return head + "<output>\n" + compress_output(t.raw_output, self.max_output_chars) + "\n</output>", "output_compression"
+        return head + "<output>\n" + compress_output(t.visible_output, self.max_output_chars) + "\n</output>", "output_compression"
 
 
 # ---------------------------------------------------------------- helpers
@@ -414,15 +422,17 @@ def first_error(text: str) -> str:
 
 
 def is_failing(t: Turn) -> bool:
-    return t.returncode not in (0, None) or bool(FAILING.search(ANSI.sub("", t.raw_output)))
+    return t.returncode not in (0, None) or bool(FAILING.search(ANSI.sub("", t.visible_output)))
 
 
 def one_line(t: Turn) -> str:
     if not t.assistant:
-        return f"step {t.step}: (format error, dropped)"
+        if t.is_format_error:
+            return f"step {t.step}: (format error, dropped)"
+        return f"step {t.step}: earlier user or agent notice"
     cmd = re.sub(r"\s+", " ", HEREDOC.sub("<<heredoc", t.command))[:150]
-    lines = [ln for ln in ANSI.sub("", t.raw_output).splitlines() if ln.strip()]
-    detail = first_error(t.raw_output) or (lines[-1].strip()[:120] if lines else "")
+    lines = [ln for ln in ANSI.sub("", t.visible_output).splitlines() if ln.strip()]
+    detail = first_error(t.visible_output) or (lines[-1].strip()[:120] if lines else "")
     return f"step {t.step}: $ {cmd} → rc={t.returncode}" + (f" | {detail}" if detail else "")
 
 
@@ -443,12 +453,12 @@ def render_memory(turns: list[Turn], cm: ContextManager, n_old: int) -> str:
             checks[key] = t
     unresolved = []
     for sig, t in checks.items():
-        err = first_error(t.raw_output)
+        err = first_error(t.visible_output)
         if is_failing(t):
             unresolved.append(f"- step {t.step} `{sig[:100]}` rc={t.returncode}: {err or '(non-zero exit)'}")
     for t in turns[-(cm.keep_recent_turns + 5) :]:
         if t.assistant and t.returncode not in (0, None) and not check_key(t.command) and not is_read_only(t.command):
-            unresolved.append(f"- step {t.step} `{check_signature(t.command)[:100]}` rc={t.returncode}: {first_error(t.raw_output)}")
+            unresolved.append(f"- step {t.step} `{check_signature(t.command)[:100]}` rc={t.returncode}: {first_error(t.visible_output)}")
     notes: list[str] = []
     for t in turns:
         if t.assistant:
@@ -460,11 +470,30 @@ def render_memory(turns: list[Turn], cm: ContextManager, n_old: int) -> str:
     out.append("\n## Files modified (path: steps)")
     out += [f"- {p}: {', '.join(map(str, s[-5:]))}" + (f" (+{len(s) - 5} earlier)" if len(s) > 5 else "") for p, s in files] or ["- (none detected)"]
     out.append("\n## Latest result of each check/test command")
-    out += [f"- step {t.step} `{sig[:120]}` rc={t.returncode}: {check_summary(t.raw_output) or first_error(t.raw_output) or 'no summary line'}"
+    out += [f"- step {t.step} `{sig[:120]}` rc={t.returncode}: {check_summary(t.visible_output) or first_error(t.visible_output) or 'no summary line'}"
             for sig, t in checks.items()][-15:] or ["- (none run yet)"]
     out.append("\n## Unresolved errors (latest output still failing)")
     out += unresolved[-12:] or ["- (none)"]
     out.append("\n## Your MEMORY: notes (most recent last)")
     out += [f"- {n[:300]}" for n in notes[-40:]] or ["- (none yet — add `MEMORY: ...` lines to your THOUGHT to record decisions and TODOs)"]
+    # Coach observations have their own metadata and never masquerade as shell stdout.
+    # Keep their latest decisions even after the associated turns age into the one-line region.
+    coach = {}
+    for turn in turns:
+        for observation in turn.observations:
+            event = observation.get("extra", {})
+            if phase := event.get("budget_coach_phase"):
+                coach["phase"] = f"Phase {phase} after step {turn.step}."
+            if event.get("budget_coach_reserve"):
+                coach["reserve"] = f"Budget reserve reminder issued after step {turn.step}."
+            if event.get("budget_coach_blocked_check_read"):
+                coach["guard"] = f"At step {turn.step} checker source inspection was blocked. Run the checks and use their output."
+            if event.get("budget_coach_review"):
+                findings = ", ".join(event.get("review_findings", event.get("probe_findings", []))) or "all sampled journeys passed"
+                decision = "released" if event.get("release_submission") else "deferred"
+                coach["review"] = f"Latest automatic review at step {turn.step} was {decision}. Recorded outcome: {findings}."
+    if coach:
+        out.append("\n## Latest budget coach state")
+        out.extend(f"- {line}" for line in coach.values())
     out.append("</memory>")
     return "\n".join(out)

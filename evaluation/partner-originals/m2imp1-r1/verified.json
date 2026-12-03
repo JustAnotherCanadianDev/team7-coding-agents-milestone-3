@@ -1,0 +1,41 @@
+{
+  "artifact_sha256": {
+    "held-out.json": "10261443a780a289623780872e9dbfcb5ab8b52e8ad1b5fce34c175220833025",
+    "held-out.junit.xml": "72b6f753fd6a9f60fab69b61ad27a261228199ed6d1ac78f1d0ddea571a52ca3",
+    "rescore.log": "6031564cca5613e53c8b1791963ad9264e9f3ec6bda17850ca96b2ac829f50d5",
+    "score.json": "2e46431a4203991da4d701458e3719fab74c2486feb71184a2e509114a3e37df"
+  },
+  "attempts": {
+    "held-out": "attempt-1",
+    "rules": "attempt-1"
+  },
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "included_in_new_condition_means": false,
+  "measurement": {
+    "all_nodes_answered_at_start": true,
+    "boot_4": 4,
+    "held_out_22": 21,
+    "held_out_failures": [
+      "test_D_cross_node_fanout_and_replay"
+    ],
+    "missing_step_results": 0,
+    "public_272": 271,
+    "replay_finished": "2026-12-03T22:56:39.742800+00:00",
+    "replay_started": "2026-12-03T22:54:49.079972+00:00",
+    "timed_unreached": 0,
+    "unreported_rules": 0
+  },
+  "source": {
+    "app_path": "tasks/slack-clone-course/jobs/2026-12-02__15-03-48/final_task__vKV6MVJ/artifacts/app",
+    "app_sha256": "acabd3a01397567c17c33e24ade1fd94533738b95ed427bcd9b18e6c4ec20e2b",
+    "git_tree": "5e7a7c245fad23d84b52230fb07de8d97ef9f02d",
+    "historical_log": "rescore/m3/m2imp1_r1.log",
+    "historical_log_sha256": "dd9efca955d6d69e9723788f9f68f8f2fe7b3d5e8bf0d86791ef248639408d0e",
+    "historical_public_score": 272,
+    "job": "2026-12-02__15-03-48",
+    "original_cost_usd": 1.9664,
+    "repeat": 1,
+    "setting": "m2imp1",
+    "trial": "final_task__vKV6MVJ"
+  }
+}

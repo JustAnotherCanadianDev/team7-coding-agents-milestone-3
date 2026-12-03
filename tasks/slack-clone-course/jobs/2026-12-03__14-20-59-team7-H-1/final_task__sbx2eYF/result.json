@@ -1,0 +1,111 @@
+{
+    "id": "ea3dbac9-9f80-4ffd-bae2-6d5930cf5dfb",
+    "task_name": "abundant/slack-clone",
+    "trial_name": "final_task__sbx2eYF",
+    "trial_uri": "file:///Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-1/tasks/slack-clone-course/jobs/2026-12-03__14-20-59-team7-H-1/final_task__sbx2eYF",
+    "task_id": {
+        "path": "tasks/slack-clone-course/course-staff-files/final_task"
+    },
+    "source": null,
+    "task_checksum": "9d5123473f0c60ae5ae9d073ae07e1ed4e2327138c08733b814565f3d8b75127",
+    "config": {
+        "task": {
+            "path": "tasks/slack-clone-course/course-staff-files/final_task",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "final_task__sbx2eYF",
+        "trials_dir": "/Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-1/tasks/slack-clone-course/jobs/2026-12-03__14-20-59-team7-H-1",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "mini_swe_agent_local:MiniSweAgentLocal",
+            "import_path": null,
+            "model_name": "openai/gpt-5.6-luna",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "config_file": "/Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-1/tasks/slack-clone-course/course-staff-files/final_task/agent_llm_config/mswea-openai-gpt-5.6-luna-no-reasoning.yaml",
+                "cost_limit": 3
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {
+                "keep_containers": true
+            },
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": true
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "d8532e53-7e96-43d4-96f2-4b7cc0f0927c"
+    },
+    "agent_info": {
+        "name": "mini-swe-agent-local",
+        "version": "2.4.6",
+        "model_info": {
+            "name": "gpt-5.6-luna",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 9781170,
+        "n_cache_tokens": 9685747,
+        "n_output_tokens": 69027,
+        "cost_usd": 2.2429730399999994,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "exception_info": null,
+    "started_at": "2026-12-03T19:21:22.433961Z",
+    "finished_at": "2026-12-03T19:57:11.170819Z",
+    "environment_setup": {
+        "started_at": "2026-12-03T19:21:23.648038Z",
+        "finished_at": "2026-12-03T19:31:26.221805Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-03T19:31:26.231413Z",
+        "finished_at": "2026-12-03T19:34:42.711214Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-03T19:34:42.733585Z",
+        "finished_at": "2026-12-03T19:56:57.190893Z"
+    },
+    "verifier": null,
+    "step_results": null
+}

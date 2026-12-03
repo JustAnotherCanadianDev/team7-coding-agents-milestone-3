@@ -1,0 +1,77 @@
+=== C /spec/features/checks/check_features_1.sh
+RESULT: 13 passed, 0 failed
+=== C /spec/features/checks/check_features_2.sh
+RESULT: 10 passed, 0 failed
+=== C /spec/features/checks/check_features_3.sh
+RESULT: 8 passed, 0 failed
+=== C /spec/features/checks/check_features_4.sh
+RESULT: 11 passed, 0 failed
+=== C /spec/features/checks/check_features_5.sh
+RESULT: 14 passed, 0 failed
+SCORE C 56 0
+=== D /spec/cluster/checks/check_cluster_1.sh
+RESULT: 5 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+RESULT: 7 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+RESULT: 6 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+RESULT: 3 passed, 0 failed
+SCORE D 21 0
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+RESULT: 9 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+RESULT: 5 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 31 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 32 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 33 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 34 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 35 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 36 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 37 not reached: the check's time budget ran out (earlier rules were slow)
+RESULT: 0 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+FAIL 38 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 39 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 40 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 41 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 42 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 43 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 44 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 45 not reached: the check's time budget ran out (earlier rules were slow)
+RESULT: 0 passed, 8 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 46 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 47 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 48 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 49 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 50 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 51 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 52 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 53 not reached: the check's time budget ran out (earlier rules were slow)
+RESULT: 0 passed, 8 failed
+SCORE E 30 23
+=== A /spec/roles/checks/check_roles_1.sh
+RESULT: 21 passed, 0 failed
+=== A /spec/roles/checks/check_roles_2.sh
+RESULT: 23 passed, 0 failed
+=== A /spec/roles/checks/check_roles_3.sh
+RESULT: 26 passed, 0 failed
+=== A /spec/roles/checks/check_roles_4.sh
+RESULT: 6 passed, 0 failed
+SCORE A 76 0
+=== B /spec/channels/checks/check_channels_1.sh
+RESULT: 15 passed, 0 failed
+=== B /spec/channels/checks/check_channels_2.sh
+RESULT: 24 passed, 0 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 62 30 concurrent posts across 3 nodes all succeed with 30 consecutive event_ids: statuses [0, 201], head 0, ids [1, 2, 3, 4, 5, 6]
+RESULT: 9 passed, 1 failed
+=== B /spec/channels/checks/check_channels_4.sh
+RESULT: 17 passed, 0 failed
+SCORE B 65 1

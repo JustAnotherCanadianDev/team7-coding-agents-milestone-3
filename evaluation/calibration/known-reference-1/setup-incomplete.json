@@ -1,0 +1,15 @@
+{
+  "app_sha256": "690193222ee402a7edbe06251e5795c77070b3054f342fd93a81528460e22489",
+  "end": "2026-12-03T19:32:38.139005+00:00",
+  "error": "evaluation image must have an empty app or only staff starter files",
+  "image": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "job": "2026-11-13__03-27-49",
+  "launcher_executable": true,
+  "launcher_present": true,
+  "start": "2026-12-03T19:32:36.794867+00:00",
+  "status": "incomplete",
+  "suite": "held-out",
+  "test_contract_sha256": "b77e505f72631e6dbc86b64e818f69bfa4b17fb800a9560e9b81b77cc8ce0685",
+  "trial": "final_task__YSR55KD"
+}

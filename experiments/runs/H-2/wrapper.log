@@ -1,0 +1,21 @@
+spec -> milestone-specs/milestone-3-specs (left in place for the trial; not cleaned up after)
+Using CPython 3.13.16
+Creating virtual environment at: .venv
+   Building long-horizon @ file:///Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-2
+      Built long-horizon @ file:///Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-2
+Installed 105 packages in 168ms
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:13:48 0:00:00
+adhoc • mini-swe-agent-local • gpt-5.6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      0 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+Job Info
+Total runtime: 13m 48s
+Results written to /Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-2/tasks/slack-clone-course/jobs/2026-12-03__14-44-51-team7-H-2/result.json
+Inspect results by running `harbor view /Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-2/tasks/slack-clone-course/jobs`
+Share results by running `harbor upload 
+/Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/H-2/tasks/slack-clone-course/jobs/2026-12-03__14-44-51-team7-H-2`
+

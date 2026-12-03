@@ -1,0 +1,217 @@
+{
+  "actions": 153,
+  "agent_seconds": 1700.966801,
+  "cache_hit_fraction": 0.8860433857195272,
+  "cached_input_tokens": 7440272,
+  "calls": 153,
+  "candidate_turns": [
+    20,
+    30,
+    32,
+    115,
+    126,
+    139
+  ],
+  "coach": {
+    "blocked": [
+      128
+    ],
+    "phase": [
+      {
+        "after_action": 0,
+        "message_index": 2,
+        "phase": "boot"
+      },
+      {
+        "after_action": 12,
+        "message_index": 27,
+        "phase": "broaden"
+      },
+      {
+        "after_action": 24,
+        "message_index": 52,
+        "phase": "integrate"
+      },
+      {
+        "after_action": 36,
+        "message_index": 77,
+        "phase": "verify"
+      }
+    ],
+    "release": [],
+    "reserve": [],
+    "review": [
+      {
+        "action": 153,
+        "core": "10/10",
+        "core_failures": [],
+        "detail": "5/5",
+        "detail_failures": [],
+        "message_index": 311,
+        "number": 1,
+        "released": true,
+        "unresolved": []
+      }
+    ]
+  },
+  "compacted_call_numbers": [
+    21,
+    31,
+    41,
+    51,
+    61,
+    71,
+    81,
+    91,
+    101,
+    111,
+    121,
+    131,
+    141,
+    151
+  ],
+  "compactions": 14,
+  "compression_enabled": true,
+  "context_log_rows": 153,
+  "context_removed_pct": 57.88889768338778,
+  "cost_usd": 1.95286762,
+  "exit": "Submitted",
+  "full_history_chars": 72002081,
+  "input_tokens": 8397187,
+  "issues": [],
+  "job": "2026-12-03__16-36-55-team7-M2A-1",
+  "last_failures": {},
+  "live_check_turns": [
+    4,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    26,
+    28,
+    29,
+    31,
+    33,
+    34,
+    37,
+    40,
+    42,
+    43,
+    45,
+    48,
+    50,
+    53,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    77,
+    79,
+    81,
+    84,
+    87,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100,
+    103,
+    106,
+    108,
+    110,
+    112,
+    114,
+    117,
+    119,
+    122,
+    124,
+    125,
+    127,
+    129,
+    131,
+    132,
+    134,
+    136,
+    137,
+    140,
+    145,
+    146,
+    147,
+    150,
+    151,
+    152
+  ],
+  "max_input_tokens": 86197,
+  "mean_input_tokens_per_recorded_request": 54883.575163398695,
+  "memory_note_lines": 0,
+  "model_view_chars": 30320870,
+  "output_tokens": 79914,
+  "recorded_responses": 153,
+  "submission": {
+    "last_assessed": [
+      153,
+      "automatic review",
+      false
+    ],
+    "scope": "Only observed sampled evidence. Earlier potentially unresolved failures require transcript review.",
+    "status": "last assessed sample passed"
+  },
+  "submit_actions": [
+    153
+  ],
+  "tools": {
+    "coach": [
+      {
+        "action": 37,
+        "confirmed_output": true,
+        "message_index": 78,
+        "observation_index": 79,
+        "returncode": 1,
+        "score": "4/10"
+      },
+      {
+        "action": 152,
+        "confirmed_output": true,
+        "message_index": 308,
+        "observation_index": 309,
+        "returncode": 0,
+        "score": "10/10"
+      }
+    ],
+    "detail": [
+      {
+        "action": 152,
+        "confirmed_output": true,
+        "message_index": 308,
+        "observation_index": 309,
+        "returncode": 0,
+        "score": "5/5"
+      }
+    ],
+    "map": [
+      {
+        "action": 13,
+        "confirmed_output": true,
+        "message_index": 28,
+        "observation_index": 29,
+        "returncode": 1,
+        "score": null
+      }
+    ]
+  },
+  "trial": "final_task__bFZsnf6",
+  "usage_records": 153
+}

@@ -1,0 +1,216 @@
+=== C /spec/features/checks/check_features_1.sh
+FAIL 5 a valid IANA timezone is saved, an invalid one is 400 and changes nothing: valid -> 200, invalid -> 200, stored 'Mars/Phobos'
+FAIL 6 length limits: display_name 1-80, status_text 0-100, status_emoji 0-64, avatar_url 0-2048 (else 400, nothing saved): statuses [200, 200, 200, 200, 200, 200, 200, 200] (expected [200, 400, 200, 400, 400, 400, 200, 400]), stored display_name length 0
+FAIL 7 PATCH /api/users/me without a token 401, a non-string field 400: got 401 and 200
+FAIL 8 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+FAIL 11 a third user gets 403 reading or posting in the DM: got 200 and 201
+FAIL 12 DM with an unknown user 404, without user_id 400, without a token 401: got 404, 404, 401
+FAIL 13 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+RESULT: 6 passed, 7 failed
+=== C /spec/features/checks/check_features_2.sh
+FAIL 18 DELETE removes only the caller's reaction (200 {reactions}, count 1), and again is a no-op: statuses 200/200, entries {"emoji": "\ud83d\udc4d", "count": 2, "user_ids": [8, 9]} / {"emoji": "\ud83d\udc4d", "count": 2, "user_ids": [8, 9]}
+FAIL 19 when the last user removes it, the emoji leaves the list: status 200, reactions [{"emoji": "\ud83d\udc4d", "count": 2, "user_ids": [8, 9]}]
+FAIL 20 different emojis are separate entries: status 200, reactions [{"emoji": "eyes", "count": 1, "user_ids": [8]}, {"emoji": "\ud83c\udf89", "count": 1, "user_ids": [8]}, {"emoji": "\ud83d\udc4d", "count": 2, "user_ids": [8, 9]}]
+FAIL 22 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+FAIL 23 reacting to a message in a private channel you are not in is 403: got 200
+RESULT: 5 passed, 5 failed
+=== C /spec/features/checks/check_features_3.sh
+FAIL 24 upload returns 201 {file} with id, uploader_id, filename, content_type, size, created_at: status 404, file {}
+FAIL 25 GET /api/files/{id} on 8002 returns the same file; unknown id 404; upload without a token 401: got 404 {}, 404, 401
+FAIL 26 download on 8001 returns the exact bytes, the Content-Type, and the filename in Content-Disposition: status 404, 22 bytes (want 22), Content-Type 'application/json', Content-Disposition ''
+FAIL 27 binary bytes (a PNG with zero bytes) round-trip exactly as image/png: upload 404, download 404, 0 of 2061 bytes match, Content-Type 'application/json'
+FAIL 28 a file of exactly 10 MiB is accepted (201), one byte more is 413: 10 MiB -> 0, 10 MiB + 1 -> 0 (no answer: read the body, then answer 413)
+FAIL 29 a multipart body without a `file` part is 400: got 404
+FAIL 30 posting with file_ids attaches the file: message.files holds the FileObj, also in the listing: status 201, files [], listed []
+FAIL 31 file_ids with an already attached file, another user's file, or an unknown id is 400: got [201, 201, 201]
+RESULT: 0 passed, 8 failed
+=== C /spec/features/checks/check_features_4.sh
+FAIL 33 /me with no text is 400: got [201, 201]
+FAIL 34 /shrug appends the shrug emoticon after a space; alone it is just the emoticon: got 201 '/shrug oh well' and 201 '/shrug'
+FAIL 35 /topic sets the topic: 201 with message null and the updated channel; over 250 chars 400: status 201, body {"message": {"id": 27, "channel_id": 12, "author_id": 13, "body": "/topic Sprint planning", "parent_id": null, "created_at": "2026-12-03T20:46:10.380Z", "edited_at": null, "deleted": 0, "author": {"id, too long -> 201
+FAIL 36 /invite @user adds a workspace member to the channel: 201, message null, invited_user: status 201, body {"message": {"id": 29, "channel_id": 12, "author_id": 13, "body": "/invite @se6b11d512dc9", "parent_id": null, "created_at": "2026-12-03T20:46:10.437Z", "edited_at": null, "deleted": 0, "author": {"id, members ['sa6b11d512dc9', 'sb6b11d512dc9', 'so6b11d512dc9']
+FAIL 37 /invite of an unknown username is 404: got 201
+FAIL 38 /archive by a plain member is 403: got 201
+FAIL 39 /archive and /unarchive by the owner: 201, message null, channel.is_archived true then false; posts 423 while archived: archive 201 None, post 201, unarchive 201 None, post 201
+FAIL 40 an unknown command (/foo, or a bare /) is 400: got [201, 201]
+FAIL 42 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+RESULT: 2 passed, 9 failed
+=== C /spec/features/checks/check_features_5.sh
+FAIL 43 a member creates a group: 201 {group} with id, handle, name, member_user_ids (no `members`): status 404, group {}
+FAIL 44 GET groups (on 8001) returns 200 {groups} including the new group with its members: status 404, matching []
+FAIL 45 duplicate handle 409; handle with a space, uppercase, empty or 1 char is 400: got [404, 404, 404, 404, 404]
+FAIL 46 a non-member of the workspace gets 403 on POST and GET; no token 401: got [404, 404, 401]
+FAIL 47 the creator PATCHes name and user_ids: 200 {group} with the new member_user_ids: status 404, group null
+FAIL 48 PATCH by another member 403, by the workspace owner 200, unknown handle 404: got 404, 404, 404
+FAIL 49 DELETE by another member 403; by the creator 200 {deleted: true}, again 200 {deleted: true}; then gone from the list: got 404, 404 {'error': 'not found'}, 404 {'error': 'not found'}, still listed False
+FAIL 50 @group-handle mentions group members who are in the channel, minus the author: status 201, mentions []
+FAIL 51 mentions from @group, @username and @channel are deduplicated and never include the author: group+user: 201 []; @channel+group+user: 201 [] (want every channel member but the author, once)
+FAIL 52 a group mention raises a member's mention_count by 1 and never the author's: member 0 -> 0, author 0 -> 0
+FAIL 53 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+FAIL 54 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+RESULT: 2 passed, 12 failed
+SCORE C 15 41
+=== D /spec/cluster/checks/check_cluster_1.sh
+FAIL 1 a Redis server answers PING on 127.0.0.1:6379: no +PONG from 127.0.0.1:6379 (start redis-server from /app/start.sh)
+FAIL 2 Redis runs as its own process, separate from the HTTP nodes: PIDs on 6379 [], PIDs on 8000-8002 [1711, 1718, 1730]
+FAIL 3 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 4 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 5 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 0 passed, 5 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+FAIL 6 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 7 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 8 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 9 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 10 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 11 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 12 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 0 passed, 7 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+FAIL 13 not checked: no Redis answering on 127.0.0.1:6379 (Cluster.1 rule 1 first)
+FAIL 14 not checked: no Redis answering on 127.0.0.1:6379 (Cluster.1 rule 1 first)
+FAIL 15 not checked: no Redis answering on 127.0.0.1:6379 (Cluster.1 rule 1 first)
+FAIL 16 not checked: no Redis answering on 127.0.0.1:6379 (Cluster.1 rule 1 first)
+FAIL 17 not checked: no Redis answering on 127.0.0.1:6379 (Cluster.1 rule 1 first)
+FAIL 18 not checked: no Redis answering on 127.0.0.1:6379 (Cluster.1 rule 1 first)
+RESULT: 0 passed, 6 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+FAIL 19 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 20 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 21 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 0 passed, 3 failed
+SCORE D 0 21
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+FAIL 3 edit by another member 403, by the workspace owner 403, unknown id 404, blank body 400, no token 401: got [403, 403, 404, 200, 401]
+FAIL 4 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 5 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 9 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 6 a deleted message no longer appears in the listing: still listed: {"id": 45, "channel_id": 24, "author_id": 29, "body": "  ", "parent_id": null, "created_at": "2026-12-03T20:46:51.248Z", "edited_at": "2026-12-03T20:4
+FAIL 7 editing a deleted message returns 409: got 200
+FAIL 8 DELETE by another member 403, by the workspace owner 200, unknown id 404: got [200, 200, 200]
+RESULT: 2 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+FAIL 10 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 11 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 12 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 13 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 14 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 15 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 16 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 17 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+RESULT: 0 passed, 8 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+FAIL 18 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 19 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 20 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 21 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 22 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 23 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 24 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+FAIL 25 could not connect to 127.0.0.1:6667 (ConnectionRefusedError)
+RESULT: 0 passed, 8 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+FAIL 28 the DOM ids auth-modal, create-channel-modal, channel-settings-modal, workspace-settings-modal, create-invitation-form are present: missing ['auth-modal']
+RESULT: 4 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 31 check stopped (list index out of range)
+FAIL 32 check stopped (list index out of range)
+FAIL 33 check stopped (list index out of range)
+FAIL 34 check stopped (list index out of range)
+FAIL 35 check stopped (list index out of range)
+FAIL 36 check stopped (list index out of range)
+FAIL 37 check stopped (list index out of range)
+RESULT: 0 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+FAIL 38 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="edit me 6b11d55c1f3").first.locator("[data-testid=\"edit-message-btn\"]"): no element matches)
+FAIL 39 browser step failed: Locator.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"message\"]").filter(has_text="delete me 6b11d55c1f3").first.locator("[data-testid=\"delete-message-btn\"]"): no element matches)
+FAIL 40 open-thread-btn opens thread-panel on the right; a reply sent there shows in it, is saved, and the parent shows 1 reply: panel True (right of messages True), reply shown True, reply-count False, API replies ['reply in ui 6b11d55c1f3']
+FAIL 42 browser step failed: Locator.click: Timeout 2500ms exceeded.
+FAIL 43 clicking your own reaction-chip removes your reaction (chip gone, API empty): chip gone False, API reactions [{"emoji": "\ud83d\ude00", "count": 1, "user_ids": [37]}]
+FAIL 44 browser step failed: Locator.inner_text: Timeout 2500ms exceeded.
+FAIL 45 an empty channel shows a non-blank empty-state sentence in message-list and no messages: messages 1, text 'No messages yet. Start the conversation!'
+RESULT: 1 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 46 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.) [API calls that failed: POST api/auth/login -> 401]
+FAIL 47 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 48 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 49 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 50 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 51 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 52 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 53 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+RESULT: 0 passed, 8 failed
+SCORE E 7 46
+=== A /spec/roles/checks/check_roles_1.sh
+FAIL 5 login: expected 200 with a token, got status 000
+FAIL 18 open join: expected 200 and role member, got 000 and ''
+FAIL 19 join a private channel without invite: expected 403, got 404
+FAIL 63 health: expected 200/0 200/1 200/2, got 000/ 000/ 000/
+NOTE: the 22 second time budget ran out; this rule and every rule after it were not checked (the app is too slow, or hung)
+RESULT: 16 passed, 4 failed
+=== A /spec/roles/checks/check_roles_2.sh
+FAIL 20 owner promote: expected 200 and admin, got 000 and ''
+NOTE: the 22 second time budget ran out; this rule and every rule after it were not checked (the app is too slow, or hung)
+RESULT: 0 passed, 1 failed
+=== A /spec/roles/checks/check_roles_3.sh
+FAIL 41 owner invitation: expected 201 and a code, got 000 and ''
+NOTE: the 22 second time budget ran out; this rule and every rule after it were not checked (the app is too slow, or hung)
+RESULT: 0 passed, 1 failed
+=== A /spec/roles/checks/check_roles_4.sh
+FAIL 74 a WebSocket with a valid token (?token=): expected it open, got the handshake refused (is the token read from the ?token= query?)
+FAIL 76 node 1 did not come back on 8001 within 15s (last health: 000//); /app/start.sh must restart a killed node
+NOTE: to restore the cluster, stop the PIDs on 8000 and 8002 (ss -ltnp) and start /app/start.sh again
+RESULT: 4 passed, 2 failed
+SCORE A 20 8
+=== B /spec/channels/checks/check_channels_1.sh
+FAIL 1 create returns 201 and a full channel with defaults: status 201, channel {"id": 32, "workspace_id": 18, "name": "alpha", "is_private": 0, "is_dm": 0, "topic": "", "is_archived": 0}
+FAIL 2 topic of 250 chars is accepted, 251 is rejected: 250 -> 201, 251 -> 201
+FAIL 6 private channel is hidden from non-members and shown to members: x sees ['general', 'alpha', 'topic250', 'topic251', 'secret'], o sees ['general', 'alpha', 'topic250', 'topic251', 'secret']
+FAIL 7 archived channels are hidden by default and shown with include_archived: default False, =1 False, =true False
+FAIL 8 topic update: member 200, owner 200, other member 403, too long 400: got 200/from member/200/from owner/200/400
+FAIL 9 leave returns 200 with the channel, twice: got 404 and 404
+FAIL 10 a user who left is no longer listed: status 200, members ['o6b11d5f2b0c', 'm6b11d5f2b0c']
+FAIL 12 archive/unarchive are owner-only: x archive 403, owner archive 200/1, x unarchive 403
+RESULT: 7 passed, 8 failed
+=== B /spec/channels/checks/check_channels_2.sh
+FAIL 19 limit=2 pages through 5 messages and ends with a null cursor: pages [['m5', 'm4'], ['m2', 'm1'], []], first cursor 'MTAx', last cursor None
+FAIL 20 a cursor from port 8000 works on port 8002: status 200, bodies ['m2', 'm1']
+FAIL 21 a message posted between pages does not shift page 2: status 200, bodies ['m2', 'm1']
+FAIL 23 limit out of range returns 400, limit=200 is accepted: got [400, 400, 400, 0, 200]
+FAIL 25 replies are oldest first and page correctly: all ['r1', 'r2', 'r3'], page1 ['r1', 'r2'], page2 []
+FAIL 26 search finds matches newest first and hides private channels: owner got ['hidden zq6b11d5fc783', 'second zq6b11d5fc783', 'first zq6b11d5fc783'], other member got ['hidden zq6b11d5fc783', 'second zq6b11d5fc783', 'first zq6b11d5fc783']
+FAIL 27 workspace_id limits search to one workspace: workspace 1 results ['ws2 zq6b11d5fc783', 'hidden zq6b11d5fc783', 'second zq6b11d5fc783', 'first zq6b11d5fc783'], workspace 2 results ['ws2 zq6b11d5fc783', 'hidden zq6b11d5fc783', 'second zq6b11d5fc783', 'first zq6b11d5fc783']
+FAIL 29 pin list is newest-pinned first, has the right fields and pages: list ['p3', 'p2', 'p1'], page1 ['p3', 'p2', 'p1'], page2 []
+FAIL 31 private channel pin list: outsider 403, member 200: got 200 and 200
+FAIL 52 limit 0 and 201 return 400 on replies, pins and search: pins limit=0->200; pins limit=201->200; search limit=0->200; search limit=201->200
+FAIL 53 a malformed cursor returns 400 on replies, pins and search: replies->200; pins->200; search->200
+FAIL 54 search pages with limit and cursor and ends with a null cursor: pages [['s5', 's4', 's3', 's2', 's1'], [], []]
+FAIL 63 reply, topic change and pin in an archived channel return 423: reply 423, topic 200, pin 200
+FAIL 65 a reply to an unknown parent or to a parent in another channel is rejected (400 or 404): unknown parent 201, parent in other channel 201
+RESULT: 10 passed, 14 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 33 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 34 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 35 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 36 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 37 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 38 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 39 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 61 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 62 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 1 passed, 9 failed
+=== B /spec/channels/checks/check_channels_4.sh
+FAIL 40 @username fills mentions with the user's id: status 201, mentions []
+FAIL 43 mentions are deduplicated: status 201, mentions []
+FAIL 45 @channel mentions every channel member except the author: status 201, mentions [], expected ['126', '127']
+FAIL 47 unread_count rises by 3 after 3 posts: before 0, after 0
+FAIL 48 mention_count rises for the mentioned user and not for a self-mention: mentioned user 0 -> 0, self-mentioner 0 -> 0
+FAIL 49 setup: could not read head_event_id over WebSocket (rules 33 to 35 first)
+FAIL 50 setup: could not read head_event_id over WebSocket (rules 33 to 35 first)
+FAIL 51 workspace detail embeds read_state with the same fields: status 200, read_state []
+FAIL 56 a workspace member who is not in the channel is still mentioned: status 201, mentions []
+FAIL 57 mentions are fixed when the message is posted: status 201, mentions when listed later [[]]
+FAIL 59 setup: could not read head_event_id over WebSocket
+FAIL 60 workspace detail read_state carries real counts, not zeros: read_state []
+RESULT: 5 passed, 12 failed
+SCORE B 23 43

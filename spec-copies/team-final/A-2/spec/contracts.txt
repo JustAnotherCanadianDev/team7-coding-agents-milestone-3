@@ -1,0 +1,128 @@
+[Auth]
+POST /api/auth/register
+POST /api/auth/login
+GET /api/auth/me
+
+[Health]
+GET /api/health
+
+[Profiles]
+GET /api/users/{id}
+PATCH /api/users/me
+
+[Workspaces]
+POST,GET /api/workspaces
+GET,PATCH /api/workspaces/{slug}
+GET /api/workspaces/{slug}/members
+PATCH /api/workspaces/{slug}/members/{user_id}
+POST /api/workspaces/{slug}/transfer_ownership
+
+[Channels]
+POST /api/workspaces/{slug}/channels
+POST /api/channels/{id}/join
+PATCH /api/channels/{id}
+POST /api/channels/{id}/leave
+GET /api/channels/{id}/members
+POST /api/channels/{id}/archive
+POST /api/channels/{id}/unarchive
+GET /api/channels/{id}/pins
+POST,DELETE /api/messages/{id}/pin
+
+[Messages, threads, reactions]
+POST,GET /api/channels/{id}/messages
+PATCH,DELETE /api/messages/{id}
+GET /api/messages/{parent_id}/replies
+POST /api/messages/{id}/reactions
+DELETE /api/messages/{id}/reactions/{emoji}
+
+[DMs]
+POST /api/dms
+
+[Files]
+POST /api/files
+GET /api/files/{id}
+GET /api/files/{id}/download
+
+[Search and read state]
+GET /api/search
+GET,POST /api/channels/{id}/read
+
+[Groups and invitations]
+GET,POST /api/workspaces/{slug}/groups
+PATCH,DELETE /api/workspaces/{slug}/groups/{handle}
+POST,GET /api/workspaces/{slug}/invitations
+POST /api/invitations/{code}/accept
+DELETE /api/workspaces/{slug}/invitations/{code}
+
+[Browser entry]
+GET /
+
+[Initial UI hooks]
+auth-form
+auth-submit
+auth-toggle
+workspace-create-form
+empty-state-create-workspace
+join-workspace-form
+join-workspace-submit
+channel-list
+dms-list
+new-channel-btn
+current-user
+logout-btn
+workspace-header
+workspace-settings-btn
+workspace-settings-close
+workspace-name-input
+workspace-join-mode
+workspace-general-submit
+channel-title
+channel-topic
+channel-settings-btn
+channel-settings-title
+channel-settings-close
+channel-members-list
+channel-add-member-form
+channel-add-member-input
+channel-add-member-submit
+channel-topic-input
+channel-topic-submit
+archive-channel-btn
+unarchive-channel-btn
+create-channel-form
+create-channel-private
+create-channel-submit
+create-channel-cancel
+message-list
+message-input
+send-btn
+thread-panel
+thread-input
+thread-send
+close-thread
+settings-tab-members
+settings-tab-invitations
+settings-tab-general
+settings-pane-members
+settings-pane-invitations
+settings-pane-general
+create-invitation-btn
+create-invitation-form
+create-invitation-submit
+invitations-list
+
+[Data-dependent UI hooks]
+join-workspace-error
+channel-entry
+channel-member-row
+message
+message-body
+open-thread-btn
+reaction-button
+reaction-chip
+emoji-picker
+emoji-option
+member-row
+role-badge
+role-select
+invitation-code

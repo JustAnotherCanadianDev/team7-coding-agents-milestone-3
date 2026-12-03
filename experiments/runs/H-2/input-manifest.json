@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "6d9802cb5d503437ff83f52ecfda8cfd27bfebf9e9cc1a4494bd31650191fbd9",
+    "budget-coach.enabled": "c6bd3cf10f09637d6362eef2b1e6284a7fd14551c7532cb2d2c29054993f429d",
+    "coach_contracts.py": "99c5920ccab9b9af711f819defc8658042b3d58c9fa0d158ff5a6a8ceeb61c34",
+    "coach_probe.py": "d6a390ce734b7ae7ebf9edae0faa2518b301a0b94af3cc2531024ad4072bc868"
+  },
+  "sha256": "842b9c28aeb11661eac90ba5e3345494acf1932314bd4d83ec117a3c0c485529"
+}

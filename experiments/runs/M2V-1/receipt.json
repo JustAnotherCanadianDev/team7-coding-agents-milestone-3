@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 9,
+  "app_sha256": "5ee6bb24546da9001fed9b7d10985202624c000e71ff0e17a5747aff77494d0a",
+  "calls": 154,
+  "captured_spec_sha256": "6fcc9595bf688d3aca6c998b2a3f34fffc48925249a5152eedeab28a52dc4680",
+  "cleanup_complete": true,
+  "condition": "Supplemental 5.3 plus map and coach",
+  "cost_usd": 3.0245221599999996,
+  "exception": null,
+  "exit": "LimitsExceeded",
+  "image_id": "sha256:560829f989441fed39b87ff6e991c6f219d9cac686c5f9cd9b82d9ddca57bc48",
+  "job": "2026-12-03__16-36-55-team7-M2V-1",
+  "model_config_sha256": "86f08fa8ae446af9dd198c9e1dcd400131d8067d12224e3f690947d6dbf1327d",
+  "pair": "M2V-1",
+  "quota": false,
+  "spec_file_count": 70,
+  "staged_agent_verified": true,
+  "trial": "final_task__NLmnnUA"
+}

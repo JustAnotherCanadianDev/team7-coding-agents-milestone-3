@@ -1,0 +1,33 @@
+{
+  "all_nodes_answered_at_start": true,
+  "app_sha256": "83682083ba71e804f89d9fca5e085fe660d72228fc024e264075a0367346407d",
+  "archived_launcher_executable": true,
+  "batch": "first",
+  "boot": 4,
+  "control": "negative",
+  "finished": "2026-12-03T20:05:02.184413+00:00",
+  "held_out": 19,
+  "held_out_failures": [
+    "test_C_file_round_trip",
+    "test_D_cross_node_fanout_and_replay",
+    "test_E_browser_send_and_reload"
+  ],
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "job": "2026-11-13__02-58-56",
+  "measured_check_rows": [
+    24,
+    22
+  ],
+  "measurement_protocol": "quiet-v1",
+  "missing_step_results": 0,
+  "needs_diagnostic_review": false,
+  "negative_signature": true,
+  "reference": 260,
+  "rules": 260,
+  "suite_attempts": {
+    "held-out": "attempt-1",
+    "rules": "attempt-1"
+  },
+  "timed_unreached": 0,
+  "unreported_rules": 0
+}

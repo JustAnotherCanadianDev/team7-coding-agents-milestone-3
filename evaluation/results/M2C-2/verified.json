@@ -1,0 +1,27 @@
+{
+  "all_nodes_answered_at_start": true,
+  "app_sha256": "19e6076cc5cd124b93deaa81e1d84bd004931a90d74f074c06d6892ee0f90f24",
+  "archived_launcher_executable": true,
+  "batch": "final",
+  "boot": 4,
+  "finished": "2026-12-03T22:52:30.846130+00:00",
+  "held_out": 20,
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "job": "2026-12-03__16-36-55-team7-M2C-2",
+  "measured_check_rows": [
+    24,
+    22
+  ],
+  "measurement_protocol": "quiet-v1",
+  "missing_step_results": 0,
+  "needs_diagnostic_review": true,
+  "pair": "M2C-2",
+  "rules": 225,
+  "runtime_app_sha256": "19e6076cc5cd124b93deaa81e1d84bd004931a90d74f074c06d6892ee0f90f24",
+  "suite_attempts": {
+    "held-out": "attempt-1",
+    "rules": "attempt-1"
+  },
+  "timed_unreached": 36,
+  "unreported_rules": 0
+}

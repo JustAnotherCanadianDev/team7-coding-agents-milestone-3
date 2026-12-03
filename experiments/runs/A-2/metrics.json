@@ -1,0 +1,287 @@
+{
+  "actions": 60,
+  "agent_seconds": 439.542027,
+  "cache_hit_fraction": 0.8969283574973952,
+  "cached_input_tokens": 1866307,
+  "calls": 60,
+  "candidate_turns": [
+    20,
+    31,
+    34,
+    35,
+    39,
+    41,
+    44,
+    45
+  ],
+  "coach": {
+    "blocked": [],
+    "phase": [
+      {
+        "after_action": 0,
+        "message_index": 2,
+        "phase": "boot"
+      },
+      {
+        "after_action": 12,
+        "message_index": 27,
+        "phase": "broaden"
+      },
+      {
+        "after_action": 24,
+        "message_index": 52,
+        "phase": "integrate"
+      },
+      {
+        "after_action": 36,
+        "message_index": 77,
+        "phase": "verify"
+      }
+    ],
+    "release": [],
+    "reserve": [],
+    "review": [
+      {
+        "action": 60,
+        "core": "10/10",
+        "core_failures": [],
+        "detail": "5/5",
+        "detail_failures": [],
+        "message_index": 125,
+        "number": 1,
+        "released": true,
+        "unresolved": []
+      }
+    ]
+  },
+  "compacted_call_numbers": [
+    22,
+    32,
+    42,
+    52
+  ],
+  "compactions": 4,
+  "compression_enabled": true,
+  "context_log_rows": 60,
+  "context_removed_pct": 17.448475527066755,
+  "cost_usd": 0.5016343200000001,
+  "exit": "Submitted",
+  "full_history_chars": 8970543,
+  "input_tokens": 2080776,
+  "issues": [],
+  "job": "2026-12-03__14-51-24-team7-A-2",
+  "last_failures": {},
+  "live_check_turns": [
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    18,
+    21,
+    23,
+    26,
+    27,
+    32,
+    33,
+    36,
+    37,
+    40,
+    42,
+    43,
+    46,
+    47,
+    48,
+    49,
+    53,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "max_input_tokens": 54300,
+  "mean_input_tokens_per_recorded_request": 34679.6,
+  "memory_note_lines": 0,
+  "model_view_chars": 7405320,
+  "output_tokens": 33230,
+  "recorded_responses": 60,
+  "submission": {
+    "last_assessed": [
+      60,
+      "automatic review",
+      false
+    ],
+    "scope": "Only observed sampled evidence. Earlier potentially unresolved failures require transcript review.",
+    "status": "last assessed sample passed"
+  },
+  "submit_actions": [
+    60
+  ],
+  "tools": {
+    "coach": [
+      {
+        "action": 6,
+        "confirmed_output": true,
+        "message_index": 13,
+        "observation_index": 14,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 21,
+        "confirmed_output": true,
+        "message_index": 44,
+        "observation_index": 45,
+        "returncode": 1,
+        "score": "6/10"
+      },
+      {
+        "action": 27,
+        "confirmed_output": true,
+        "message_index": 57,
+        "observation_index": 58,
+        "returncode": 1,
+        "score": "7/10"
+      },
+      {
+        "action": 33,
+        "confirmed_output": true,
+        "message_index": 69,
+        "observation_index": 70,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 37,
+        "confirmed_output": true,
+        "message_index": 78,
+        "observation_index": 79,
+        "returncode": 1,
+        "score": "1/10"
+      },
+      {
+        "action": 39,
+        "confirmed_output": false,
+        "message_index": 82,
+        "observation_index": 83,
+        "returncode": -1,
+        "score": null
+      },
+      {
+        "action": 40,
+        "confirmed_output": true,
+        "message_index": 84,
+        "observation_index": 85,
+        "returncode": 1,
+        "score": "9/10"
+      },
+      {
+        "action": 43,
+        "confirmed_output": true,
+        "message_index": 90,
+        "observation_index": 91,
+        "returncode": 1,
+        "score": "9/10"
+      },
+      {
+        "action": 46,
+        "confirmed_output": true,
+        "message_index": 96,
+        "observation_index": 97,
+        "returncode": 1,
+        "score": "3/10"
+      },
+      {
+        "action": 48,
+        "confirmed_output": true,
+        "message_index": 100,
+        "observation_index": 101,
+        "returncode": 0,
+        "score": "10/10"
+      }
+    ],
+    "detail": [
+      {
+        "action": 49,
+        "confirmed_output": true,
+        "message_index": 102,
+        "observation_index": 103,
+        "returncode": 1,
+        "score": "1/5"
+      },
+      {
+        "action": 53,
+        "confirmed_output": true,
+        "message_index": 110,
+        "observation_index": 111,
+        "returncode": 1,
+        "score": "2/5"
+      },
+      {
+        "action": 55,
+        "confirmed_output": true,
+        "message_index": 114,
+        "observation_index": 115,
+        "returncode": 0,
+        "score": "1/1"
+      },
+      {
+        "action": 56,
+        "confirmed_output": true,
+        "message_index": 116,
+        "observation_index": 117,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 57,
+        "confirmed_output": true,
+        "message_index": 118,
+        "observation_index": 119,
+        "returncode": 0,
+        "score": "1/1"
+      },
+      {
+        "action": 58,
+        "confirmed_output": true,
+        "message_index": 120,
+        "observation_index": 121,
+        "returncode": 1,
+        "score": "4/5"
+      },
+      {
+        "action": 59,
+        "confirmed_output": true,
+        "message_index": 122,
+        "observation_index": 123,
+        "returncode": 0,
+        "score": "5/5"
+      }
+    ],
+    "map": [
+      {
+        "action": 2,
+        "confirmed_output": true,
+        "message_index": 5,
+        "observation_index": 6,
+        "returncode": 0,
+        "score": null
+      },
+      {
+        "action": 13,
+        "confirmed_output": true,
+        "message_index": 28,
+        "observation_index": 29,
+        "returncode": 0,
+        "score": null
+      }
+    ]
+  },
+  "trial": "final_task__xRCJSwb",
+  "usage_records": 60
+}

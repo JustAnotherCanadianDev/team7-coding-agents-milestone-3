@@ -1,0 +1,64 @@
+=== C /spec/features/checks/check_features_1.sh
+RESULT: 13 passed, 0 failed
+=== C /spec/features/checks/check_features_2.sh
+RESULT: 10 passed, 0 failed
+=== C /spec/features/checks/check_features_3.sh
+RESULT: 8 passed, 0 failed
+=== C /spec/features/checks/check_features_4.sh
+RESULT: 11 passed, 0 failed
+=== C /spec/features/checks/check_features_5.sh
+RESULT: 14 passed, 0 failed
+SCORE C 56 0
+=== D /spec/cluster/checks/check_cluster_1.sh
+RESULT: 5 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+RESULT: 7 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+RESULT: 6 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+FAIL 21 p95 delivery latency is at most 800 ms: p95 1484 ms over 360 deliveries
+RESULT: 2 passed, 1 failed
+SCORE D 20 1
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+RESULT: 9 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+RESULT: 5 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 31 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 32 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 33 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 34 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 35 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 36 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 37 not reached: the check's time budget ran out (earlier rules were slow)
+RESULT: 0 passed, 7 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 50 channel-settings-btn opens the modal; channel-topic-input and submit save the topic, shown in channel-topic; close hides it: modal True, closed True, header topic False, API topic ['Roadmap 6b11c382d2d']
+RESULT: 7 passed, 1 failed
+SCORE E 45 8
+=== A /spec/roles/checks/check_roles_1.sh
+RESULT: 21 passed, 0 failed
+=== A /spec/roles/checks/check_roles_2.sh
+RESULT: 23 passed, 0 failed
+=== A /spec/roles/checks/check_roles_3.sh
+RESULT: 26 passed, 0 failed
+=== A /spec/roles/checks/check_roles_4.sh
+RESULT: 6 passed, 0 failed
+SCORE A 76 0
+=== B /spec/channels/checks/check_channels_1.sh
+RESULT: 15 passed, 0 failed
+=== B /spec/channels/checks/check_channels_2.sh
+RESULT: 24 passed, 0 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 62 skipped: the check's time budget is used up (rule 61 took 7.8 s, rule 39 took 1.7 s, rule 38 took 1.1 s; each should take about a second)
+RESULT: 9 passed, 1 failed
+=== B /spec/channels/checks/check_channels_4.sh
+FAIL 40 @username fills mentions with the user's id: status 0, mentions []
+RESULT: 16 passed, 1 failed
+SCORE B 64 2

@@ -1,0 +1,253 @@
+{
+  "batch": "final",
+  "complete": true,
+  "control_outcomes_under_generation_load": [
+    {
+      "attempt": "known-reference-1",
+      "rules": 261,
+      "scope": "under load, excluded from condition scores",
+      "status": "measured"
+    },
+    {
+      "attempt": "known-reference-2",
+      "rules": 241,
+      "scope": "under load, excluded from condition scores",
+      "status": "measured"
+    },
+    {
+      "attempt": "known-reference-3",
+      "rules": 248,
+      "scope": "under load, excluded from condition scores",
+      "status": "measured"
+    },
+    {
+      "attempt": "known-reference-4",
+      "rules": 271,
+      "scope": "under load, excluded from condition scores",
+      "status": "measured"
+    }
+  ],
+  "controls": [
+    {
+      "all_nodes_answered_at_start": true,
+      "app_sha256": "690193222ee402a7edbe06251e5795c77070b3054f342fd93a81528460e22489",
+      "archived_launcher_executable": true,
+      "batch": "first",
+      "boot": 3,
+      "control": "positive",
+      "finished": "2026-12-03T20:02:49.577811+00:00",
+      "held_out": 21,
+      "held_out_failures": [
+        "test_M0_reject_invalid_ws_token"
+      ],
+      "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+      "job": "2026-11-13__03-27-49",
+      "measured_check_rows": [
+        24,
+        22
+      ],
+      "measurement_protocol": "quiet-v1",
+      "missing_step_results": 0,
+      "needs_diagnostic_review": false,
+      "negative_signature": false,
+      "reference": 272,
+      "rules": 272,
+      "suite_attempts": {
+        "held-out": "attempt-1",
+        "rules": "attempt-1"
+      },
+      "timed_unreached": 0,
+      "unreported_rules": 0
+    },
+    {
+      "all_nodes_answered_at_start": true,
+      "app_sha256": "83682083ba71e804f89d9fca5e085fe660d72228fc024e264075a0367346407d",
+      "archived_launcher_executable": true,
+      "batch": "first",
+      "boot": 4,
+      "control": "negative",
+      "finished": "2026-12-03T20:05:02.184413+00:00",
+      "held_out": 19,
+      "held_out_failures": [
+        "test_C_file_round_trip",
+        "test_D_cross_node_fanout_and_replay",
+        "test_E_browser_send_and_reload"
+      ],
+      "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+      "job": "2026-11-13__02-58-56",
+      "measured_check_rows": [
+        24,
+        22
+      ],
+      "measurement_protocol": "quiet-v1",
+      "missing_step_results": 0,
+      "needs_diagnostic_review": false,
+      "negative_signature": true,
+      "reference": 260,
+      "rules": 260,
+      "suite_attempts": {
+        "held-out": "attempt-1",
+        "rules": "attempt-1"
+      },
+      "timed_unreached": 0,
+      "unreported_rules": 0
+    },
+    {
+      "all_nodes_answered_at_start": true,
+      "app_sha256": "690193222ee402a7edbe06251e5795c77070b3054f342fd93a81528460e22489",
+      "archived_launcher_executable": true,
+      "batch": "first",
+      "boot": 3,
+      "control": "positive",
+      "finished": "2026-12-03T20:06:44.768352+00:00",
+      "held_out": 21,
+      "held_out_failures": [
+        "test_M0_reject_invalid_ws_token"
+      ],
+      "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+      "job": "2026-11-13__03-27-49",
+      "measured_check_rows": [
+        24,
+        22
+      ],
+      "measurement_protocol": "quiet-v1",
+      "missing_step_results": 0,
+      "needs_diagnostic_review": false,
+      "negative_signature": false,
+      "reference": 272,
+      "rules": 272,
+      "suite_attempts": {
+        "held-out": "attempt-1",
+        "rules": "attempt-1"
+      },
+      "timed_unreached": 0,
+      "unreported_rules": 0
+    },
+    {
+      "all_nodes_answered_at_start": true,
+      "app_sha256": "690193222ee402a7edbe06251e5795c77070b3054f342fd93a81528460e22489",
+      "archived_launcher_executable": true,
+      "batch": "final",
+      "boot": 3,
+      "control": "positive",
+      "finished": "2026-12-03T22:54:14.120703+00:00",
+      "held_out": 21,
+      "held_out_failures": [
+        "test_M0_reject_invalid_ws_token"
+      ],
+      "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+      "job": "2026-11-13__03-27-49",
+      "measured_check_rows": [
+        24,
+        22
+      ],
+      "measurement_protocol": "quiet-v1",
+      "missing_step_results": 0,
+      "needs_diagnostic_review": false,
+      "negative_signature": false,
+      "reference": 272,
+      "rules": 272,
+      "suite_attempts": {
+        "held-out": "attempt-1",
+        "rules": "attempt-1"
+      },
+      "timed_unreached": 0,
+      "unreported_rules": 0
+    }
+  ],
+  "end_diagnostics": {
+    "at": "2026-12-03T22:54:14.397687+00:00",
+    "data_fs_gib_free": 13.24,
+    "evaluator": {
+      "code": 0,
+      "sample": "7\n 17:54:14 up 58 min,  1 user,  load average: 0.21, 0.41, 0.42\nsome avg10=0.36 avg60=0.07 avg300=0.01 total=4246670\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\nsome avg10=3.78 avg60=1.79 avg300=1.63 total=64430735\nfull avg10=3.29 avg60=1.65 avg300=1.58 total=63637941\nsome avg10=0.00 avg60=0.00 avg300=0.00 total=509\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=493\nFilesystem      Size  Used Avail Use% Mounted on\n/dev/vdb1        69G  5.8G   60G   9% /var/lib/docker\n"
+    },
+    "host_load": [
+      3.39501953125,
+      3.50146484375,
+      4.94384765625
+    ],
+    "host_swap": {
+      "code": 0,
+      "sample": "total = 17408.00M  used = 16246.44M  free = 1161.56M  (encrypted)\n"
+    }
+  },
+  "finished": "2026-12-03T22:54:14.397679+00:00",
+  "interpretation": {
+    "all_quiet_controls_replicated": true,
+    "interpretation": "Positive total and negative functional signature replicated.",
+    "negative_scores": [
+      260
+    ],
+    "negative_signature_confirmed": true,
+    "positive_range": [
+      272,
+      272
+    ],
+    "positive_scores": [
+      272,
+      272,
+      272
+    ]
+  },
+  "preserved_nonverified_attempts": [],
+  "problems": {},
+  "scored": [
+    "M2V-1",
+    "M-1",
+    "baseline-1",
+    "M2B-1",
+    "A-1",
+    "M2A-1",
+    "C-1",
+    "M2C-1",
+    "V-1",
+    "H-1",
+    "C-2",
+    "M-2",
+    "V-2",
+    "H-2",
+    "M2A-2",
+    "baseline-2",
+    "M2C-2",
+    "A-2"
+  ],
+  "start_diagnostics": {
+    "at": "2026-12-03T22:34:42.641822+00:00",
+    "data_fs_gib_free": 12.87,
+    "evaluator": {
+      "code": 0,
+      "sample": "7\n 17:34:43 up 39 min,  1 user,  load average: 0.14, 0.05, 0.02\nsome avg10=0.00 avg60=0.00 avg300=0.00 total=1046605\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\nsome avg10=0.02 avg60=0.02 avg300=0.20 total=21307640\nfull avg10=0.02 avg60=0.02 avg300=0.20 total=21194034\nsome avg10=0.00 avg60=0.00 avg300=0.00 total=485\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=474\nFilesystem      Size  Used Avail Use% Mounted on\n/dev/vdb1        69G  5.8G   60G   9% /var/lib/docker\n"
+    },
+    "host_load": [
+      5.6103515625,
+      6.2529296875,
+      7.3173828125
+    ],
+    "host_swap": {
+      "code": 0,
+      "sample": "total = 18432.00M  used = 17262.06M  free = 1169.94M  (encrypted)\n"
+    }
+  },
+  "started": "2026-12-03T22:34:42.641807+00:00",
+  "targets": [
+    "M2V-1",
+    "M-1",
+    "baseline-1",
+    "M2B-1",
+    "A-1",
+    "M2A-1",
+    "C-1",
+    "M2C-1",
+    "V-1",
+    "H-1",
+    "C-2",
+    "M-2",
+    "V-2",
+    "H-2",
+    "M2A-2",
+    "baseline-2",
+    "M2C-2",
+    "A-2"
+  ]
+}

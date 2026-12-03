@@ -1,0 +1,27 @@
+{
+  "all_nodes_answered_at_start": true,
+  "app_sha256": "de16002f2ce0ac7bffac34c47b0a018f3a198155b2a4bc60578d3699d2c4e855",
+  "archived_launcher_executable": true,
+  "batch": "first",
+  "boot": 3,
+  "finished": "2026-12-03T20:45:46.728112+00:00",
+  "held_out": 14,
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "job": "2026-12-03__14-20-59-team7-H-1",
+  "measured_check_rows": [
+    24,
+    22
+  ],
+  "measurement_protocol": "quiet-v1",
+  "missing_step_results": 0,
+  "needs_diagnostic_review": true,
+  "pair": "H-1",
+  "rules": 104,
+  "runtime_app_sha256": "de16002f2ce0ac7bffac34c47b0a018f3a198155b2a4bc60578d3699d2c4e855",
+  "suite_attempts": {
+    "held-out": "attempt-1",
+    "rules": "attempt-1"
+  },
+  "timed_unreached": 1,
+  "unreported_rules": 0
+}

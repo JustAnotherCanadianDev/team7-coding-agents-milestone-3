@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 6,
+  "app_sha256": "c5f88359406f01be6f2416b25092269787fa016a25b95b2d86e97f99c8e9105c",
+  "calls": 27,
+  "captured_spec_sha256": "2bcf474c81b358476cce1516403aad70caeff0562b79173e4b84a7f10bfaefb4",
+  "cleanup_complete": true,
+  "condition": "Brian source contract map only",
+  "cost_usd": 0.1587036,
+  "exception": null,
+  "exit": "Submitted",
+  "image_id": "sha256:26fda22d17d09ed24906ff86b7450ad03943cd176ba131ef81f894f5d347522d",
+  "job": "2026-12-03__14-43-20-team7-M-2",
+  "model_config_sha256": "86f08fa8ae446af9dd198c9e1dcd400131d8067d12224e3f690947d6dbf1327d",
+  "pair": "M-2",
+  "quota": false,
+  "spec_file_count": 3,
+  "staged_agent_verified": true,
+  "trial": "final_task__Pvw4H4D"
+}

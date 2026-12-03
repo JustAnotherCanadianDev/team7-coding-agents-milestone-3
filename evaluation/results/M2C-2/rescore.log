@@ -1,0 +1,104 @@
+=== C /spec/features/checks/check_features_1.sh
+FAIL 9 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 10 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 11 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 12 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 13 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 8 passed, 5 failed
+=== C /spec/features/checks/check_features_2.sh
+FAIL 23 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 9 passed, 1 failed
+=== C /spec/features/checks/check_features_3.sh
+FAIL 25 GET /api/files/{id} on 8002 returns the same file; unknown id 404; upload without a token 401: got 200 {"id": 1, "uploader_id": 9, "filename": "hello.txt", "content_type": "text/plain", "size": 22, "created_at": "2026-12-03, 404, 400
+RESULT: 7 passed, 1 failed
+=== C /spec/features/checks/check_features_4.sh
+RESULT: 11 passed, 0 failed
+=== C /spec/features/checks/check_features_5.sh
+FAIL 54 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 55 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 56 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 11 passed, 3 failed
+SCORE C 46 10
+=== D /spec/cluster/checks/check_cluster_1.sh
+RESULT: 5 passed, 0 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+FAIL 11 not reached: the check's time budget ran out (the cluster was slow or did not come back)
+FAIL 12 not reached: the check's time budget ran out (the cluster was slow or did not come back)
+RESULT: 5 passed, 2 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+FAIL 18 not reached: the check's time budget ran out (the cluster was slow or did not come back)
+RESULT: 5 passed, 1 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+RESULT: 3 passed, 0 failed
+SCORE D 18 3
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+FAIL 7 editing a deleted message returns 409: got 0
+FAIL 8 DELETE by another member 403, by the workspace owner 200, unknown id 404: got [0, 0, 0]
+RESULT: 7 passed, 2 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+FAIL 17 registering without PASS gets 464 (and no 001): got None
+RESULT: 7 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+RESULT: 5 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+RESULT: 7 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+RESULT: 8 passed, 0 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 47 join-workspace-form with a bad code shows the error text in join-workspace-error: visible False, text '' [page JS error: (intermediate value)(intermediate value)(intermediate value)(intermediate value)(intermediate value)(intermediate value)(intermediate value)]
+FAIL 46 a new user sees empty-state-create-workspace; workspace-create-form (name, slug) creates it: header shows the name, #general listed: empty state True, header False, #general False
+FAIL 48 browser step failed: Page.fill: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"create-channel-form\"] input[name=\"name\"]"): it exists but is not visible; hover toolbars must show on mouse hover)
+FAIL 49 browser step failed: Page.fill: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"create-channel-form\"] input[name=\"name\"]"): it exists but is not visible; hover toolbars must show on mouse hover)
+FAIL 50 browser step failed: Page.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"channel-entry\"][data-channel-name=\"planning\"]"): no element matches)
+FAIL 51 browser step failed: Page.click: Timeout 2500ms exceeded. (waiting for locator("[data-testid=\"settings-tab-members\"]"): it exists but is not visible; hover toolbars must show on mouse hover)
+FAIL 52 not reached: the check's time budget ran out (earlier rules were slow)
+FAIL 53 not reached: the check's time budget ran out (earlier rules were slow)
+RESULT: 0 passed, 8 failed
+SCORE E 42 11
+=== A /spec/roles/checks/check_roles_1.sh
+RESULT: 21 passed, 0 failed
+=== A /spec/roles/checks/check_roles_2.sh
+RESULT: 23 passed, 0 failed
+=== A /spec/roles/checks/check_roles_3.sh
+grep: invalid option -- 't'
+Usage: grep [OPTION]... PATTERNS [FILE]...
+Try 'grep --help' for more information.
+FAIL 52 list invitations: expected 200/200, active present, revoked absent, got 200/200, 1, 
+RESULT: 25 passed, 1 failed
+=== A /spec/roles/checks/check_roles_4.sh
+NOTE 74 passed, but the server did not answer the client's WebSocket close frame (opcode 8): reply with a close frame and end the connection
+RESULT: 6 passed, 0 failed
+SCORE A 75 1
+=== B /spec/channels/checks/check_channels_1.sh
+FAIL 66 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 14 passed, 1 failed
+=== B /spec/channels/checks/check_channels_2.sh
+FAIL 52 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 53 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 54 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 55 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 63 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 64 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 65 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 17 passed, 7 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 36 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 37 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 38 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 39 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 61 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 62 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 4 passed, 6 failed
+=== B /spec/channels/checks/check_channels_4.sh
+FAIL 49 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 50 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 51 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 56 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 57 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 58 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 59 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+FAIL 60 not reached: the check's 22 second time budget ran out (earlier rules were slow)
+RESULT: 9 passed, 8 failed
+SCORE B 44 22

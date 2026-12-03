@@ -1,0 +1,26 @@
+{
+    "task": {
+        "path": "tasks/slack-clone-course/course-staff-files/final_task"
+    },
+    "trial_name": "final_task__NLmnnUA",
+    "trials_dir": "/Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2V-1/tasks/slack-clone-course/jobs/2026-12-03__16-36-55-team7-M2V-1",
+    "agent": {
+        "name": "mini_swe_agent_local:MiniSweAgentLocal",
+        "model_name": "openai/gpt-5.6-luna",
+        "kwargs": {
+            "config_file": "/Users/brianhe/Documents/adv-swe-with-ai/.team7-final-work/runtime/runs/M2V-1/tasks/slack-clone-course/course-staff-files/final_task/agent_llm_config/mswea-openai-gpt-5.6-luna-no-reasoning.yaml",
+            "cost_limit": 3
+        }
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false,
+        "kwargs": {
+            "keep_containers": true
+        }
+    },
+    "verifier": {
+        "disable": true
+    },
+    "job_id": "94f7a85c-2329-4e7c-836e-5e9d5b185d0b"
+}

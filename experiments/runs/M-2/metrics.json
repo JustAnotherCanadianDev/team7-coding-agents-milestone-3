@@ -1,0 +1,88 @@
+{
+  "actions": 27,
+  "agent_seconds": 209.331566,
+  "cache_hit_fraction": 0.9598432812253277,
+  "cached_input_tokens": 583554,
+  "calls": 27,
+  "candidate_turns": [
+    10,
+    15,
+    18,
+    20,
+    21,
+    22,
+    24,
+    25
+  ],
+  "coach": {
+    "blocked": [],
+    "phase": [],
+    "release": [],
+    "reserve": [],
+    "review": []
+  },
+  "compacted_call_numbers": [],
+  "compactions": 0,
+  "compression_enabled": false,
+  "context_log_rows": 0,
+  "context_removed_pct": null,
+  "cost_usd": 0.1587036,
+  "exit": "Submitted",
+  "full_history_chars": 0,
+  "input_tokens": 607968,
+  "issues": [],
+  "job": "2026-12-03__14-43-20-team7-M-2",
+  "last_failures": {},
+  "live_check_turns": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    13,
+    14,
+    17,
+    23,
+    26
+  ],
+  "max_input_tokens": 32192,
+  "mean_input_tokens_per_recorded_request": 22517.333333333332,
+  "memory_note_lines": 0,
+  "model_view_chars": 0,
+  "output_tokens": 18902,
+  "recorded_responses": 27,
+  "submission": {
+    "last_assessed": null,
+    "scope": "Only observed sampled evidence. Earlier potentially unresolved failures require transcript review.",
+    "status": "needs manual review"
+  },
+  "submit_actions": [
+    27
+  ],
+  "tools": {
+    "coach": [],
+    "detail": [],
+    "map": [
+      {
+        "action": 2,
+        "confirmed_output": true,
+        "message_index": 4,
+        "observation_index": 5,
+        "returncode": 0,
+        "score": null
+      },
+      {
+        "action": 8,
+        "confirmed_output": true,
+        "message_index": 16,
+        "observation_index": 17,
+        "returncode": 0,
+        "score": null
+      }
+    ]
+  },
+  "trial": "final_task__Pvw4H4D",
+  "usage_records": 27
+}

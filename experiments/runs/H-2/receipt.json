@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 5,
+  "app_sha256": "111b1878b1cc6705278aa9afa76e000a27a4452c70b9fa8b5f6223a259abf88f",
+  "calls": 100,
+  "captured_spec_sha256": "842b9c28aeb11661eac90ba5e3345494acf1932314bd4d83ec117a3c0c485529",
+  "cleanup_complete": true,
+  "condition": "Brian live submission coach only",
+  "cost_usd": 1.0654034600000004,
+  "exception": null,
+  "exit": "Submitted",
+  "image_id": "sha256:e500547852a14ca2dca9e0f60edbc6467d245fbf4bcd1cdd26b734451ae878b5",
+  "job": "2026-12-03__14-44-51-team7-H-2",
+  "model_config_sha256": "86f08fa8ae446af9dd198c9e1dcd400131d8067d12224e3f690947d6dbf1327d",
+  "pair": "H-2",
+  "quota": false,
+  "spec_file_count": 4,
+  "staged_agent_verified": true,
+  "trial": "final_task__BAQoFx2"
+}

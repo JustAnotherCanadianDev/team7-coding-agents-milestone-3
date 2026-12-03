@@ -1,0 +1,647 @@
+{
+  "actions": 161,
+  "agent_seconds": 1334.457308,
+  "cache_hit_fraction": 0.9902442141379815,
+  "cached_input_tokens": 9685747,
+  "calls": 161,
+  "candidate_turns": [
+    70,
+    71,
+    76,
+    77,
+    79,
+    92,
+    94,
+    99,
+    100,
+    102,
+    103,
+    105,
+    110,
+    112,
+    117,
+    119
+  ],
+  "coach": {
+    "blocked": [],
+    "phase": [
+      {
+        "after_action": 0,
+        "message_index": 2,
+        "phase": "boot"
+      },
+      {
+        "after_action": 12,
+        "message_index": 27,
+        "phase": "broaden"
+      },
+      {
+        "after_action": 24,
+        "message_index": 52,
+        "phase": "integrate"
+      },
+      {
+        "after_action": 36,
+        "message_index": 77,
+        "phase": "verify"
+      }
+    ],
+    "release": [
+      {
+        "action": 161,
+        "prior_findings": [
+          "events",
+          "browser"
+        ]
+      }
+    ],
+    "reserve": [
+      155
+    ],
+    "review": [
+      {
+        "action": 154,
+        "core": "8/10",
+        "core_failures": [
+          "events",
+          "browser"
+        ],
+        "detail": null,
+        "detail_failures": [],
+        "message_index": 313,
+        "number": 1,
+        "released": false,
+        "unresolved": [
+          "events",
+          "browser"
+        ]
+      },
+      {
+        "action": 157,
+        "core": "8/10",
+        "core_failures": [
+          "events",
+          "browser"
+        ],
+        "detail": null,
+        "detail_failures": [],
+        "message_index": 320,
+        "number": 2,
+        "released": false,
+        "unresolved": [
+          "events",
+          "browser"
+        ]
+      }
+    ]
+  },
+  "compacted_call_numbers": [],
+  "compactions": 0,
+  "compression_enabled": false,
+  "context_log_rows": 0,
+  "context_removed_pct": null,
+  "cost_usd": 2.2429730399999994,
+  "exit": "Submitted",
+  "full_history_chars": 0,
+  "input_tokens": 9781170,
+  "issues": [],
+  "job": "2026-12-03__14-20-59-team7-H-1",
+  "last_failures": {
+    "coach/events": 159,
+    "detail/replay": 143
+  },
+  "live_check_turns": [
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    30,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    48,
+    49,
+    51,
+    52,
+    55,
+    56,
+    58,
+    59,
+    61,
+    62,
+    64,
+    66,
+    68,
+    69,
+    72,
+    74,
+    75,
+    78,
+    81,
+    82,
+    83,
+    84,
+    85,
+    87,
+    88,
+    89,
+    90,
+    91,
+    93,
+    95,
+    96,
+    98,
+    101,
+    106,
+    107,
+    108,
+    111,
+    113,
+    115,
+    116,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    151,
+    152,
+    153,
+    155,
+    156,
+    158,
+    159,
+    160
+  ],
+  "max_input_tokens": 102799,
+  "mean_input_tokens_per_recorded_request": 60752.608695652176,
+  "memory_note_lines": 0,
+  "model_view_chars": 0,
+  "output_tokens": 69027,
+  "recorded_responses": 161,
+  "submission": {
+    "last_assessed": [
+      159,
+      "coach",
+      true
+    ],
+    "scope": "Only observed sampled evidence. Earlier potentially unresolved failures require transcript review.",
+    "status": "needs manual review"
+  },
+  "submit_actions": [
+    154,
+    156,
+    157,
+    160,
+    161
+  ],
+  "tools": {
+    "coach": [
+      {
+        "action": 27,
+        "confirmed_output": true,
+        "message_index": 57,
+        "observation_index": 58,
+        "returncode": 1,
+        "score": "1/10"
+      },
+      {
+        "action": 33,
+        "confirmed_output": true,
+        "message_index": 69,
+        "observation_index": 70,
+        "returncode": 1,
+        "score": "4/10"
+      },
+      {
+        "action": 35,
+        "confirmed_output": true,
+        "message_index": 73,
+        "observation_index": 74,
+        "returncode": 1,
+        "score": "4/10"
+      },
+      {
+        "action": 38,
+        "confirmed_output": true,
+        "message_index": 80,
+        "observation_index": 81,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 43,
+        "confirmed_output": true,
+        "message_index": 90,
+        "observation_index": 91,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 46,
+        "confirmed_output": true,
+        "message_index": 96,
+        "observation_index": 97,
+        "returncode": 1,
+        "score": "3/10"
+      },
+      {
+        "action": 49,
+        "confirmed_output": true,
+        "message_index": 102,
+        "observation_index": 103,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 51,
+        "confirmed_output": true,
+        "message_index": 106,
+        "observation_index": 107,
+        "returncode": 1,
+        "score": "6/10"
+      },
+      {
+        "action": 69,
+        "confirmed_output": true,
+        "message_index": 142,
+        "observation_index": 143,
+        "returncode": 1,
+        "score": "7/10"
+      },
+      {
+        "action": 72,
+        "confirmed_output": true,
+        "message_index": 148,
+        "observation_index": 149,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 75,
+        "confirmed_output": true,
+        "message_index": 154,
+        "observation_index": 155,
+        "returncode": 1,
+        "score": "7/10"
+      },
+      {
+        "action": 83,
+        "confirmed_output": true,
+        "message_index": 170,
+        "observation_index": 171,
+        "returncode": 1,
+        "score": "7/10"
+      },
+      {
+        "action": 85,
+        "confirmed_output": true,
+        "message_index": 174,
+        "observation_index": 175,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 87,
+        "confirmed_output": true,
+        "message_index": 178,
+        "observation_index": 179,
+        "returncode": 1,
+        "score": "7/10"
+      },
+      {
+        "action": 89,
+        "confirmed_output": true,
+        "message_index": 182,
+        "observation_index": 183,
+        "returncode": 1,
+        "score": "3/10"
+      },
+      {
+        "action": 91,
+        "confirmed_output": true,
+        "message_index": 186,
+        "observation_index": 187,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 93,
+        "confirmed_output": true,
+        "message_index": 190,
+        "observation_index": 191,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 101,
+        "confirmed_output": true,
+        "message_index": 206,
+        "observation_index": 207,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 108,
+        "confirmed_output": true,
+        "message_index": 220,
+        "observation_index": 221,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 116,
+        "confirmed_output": true,
+        "message_index": 236,
+        "observation_index": 237,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 144,
+        "confirmed_output": true,
+        "message_index": 292,
+        "observation_index": 293,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 149,
+        "confirmed_output": true,
+        "message_index": 302,
+        "observation_index": 303,
+        "returncode": 1,
+        "score": "2/10"
+      },
+      {
+        "action": 152,
+        "confirmed_output": true,
+        "message_index": 308,
+        "observation_index": 309,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 155,
+        "confirmed_output": true,
+        "message_index": 314,
+        "observation_index": 315,
+        "returncode": 0,
+        "score": "8/10"
+      },
+      {
+        "action": 158,
+        "confirmed_output": true,
+        "message_index": 321,
+        "observation_index": 322,
+        "returncode": 1,
+        "score": "8/10"
+      },
+      {
+        "action": 159,
+        "confirmed_output": true,
+        "message_index": 323,
+        "observation_index": 324,
+        "returncode": 1,
+        "score": "9/10"
+      }
+    ],
+    "detail": [
+      {
+        "action": 78,
+        "confirmed_output": true,
+        "message_index": 160,
+        "observation_index": 161,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 95,
+        "confirmed_output": true,
+        "message_index": 194,
+        "observation_index": 195,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 96,
+        "confirmed_output": true,
+        "message_index": 196,
+        "observation_index": 197,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 118,
+        "confirmed_output": true,
+        "message_index": 240,
+        "observation_index": 241,
+        "returncode": 1,
+        "score": "0/5"
+      },
+      {
+        "action": 119,
+        "confirmed_output": false,
+        "message_index": 242,
+        "observation_index": 243,
+        "returncode": 2,
+        "score": null
+      },
+      {
+        "action": 120,
+        "confirmed_output": true,
+        "message_index": 244,
+        "observation_index": 245,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 121,
+        "confirmed_output": true,
+        "message_index": 246,
+        "observation_index": 247,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 122,
+        "confirmed_output": true,
+        "message_index": 248,
+        "observation_index": 249,
+        "returncode": 0,
+        "score": "1/1"
+      },
+      {
+        "action": 123,
+        "confirmed_output": true,
+        "message_index": 250,
+        "observation_index": 251,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 124,
+        "confirmed_output": true,
+        "message_index": 252,
+        "observation_index": 253,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 125,
+        "confirmed_output": true,
+        "message_index": 254,
+        "observation_index": 255,
+        "returncode": 0,
+        "score": "1/1"
+      },
+      {
+        "action": 126,
+        "confirmed_output": true,
+        "message_index": 256,
+        "observation_index": 257,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 127,
+        "confirmed_output": true,
+        "message_index": 258,
+        "observation_index": 259,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 128,
+        "confirmed_output": true,
+        "message_index": 260,
+        "observation_index": 261,
+        "returncode": 0,
+        "score": "1/1"
+      },
+      {
+        "action": 129,
+        "confirmed_output": true,
+        "message_index": 262,
+        "observation_index": 263,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 131,
+        "confirmed_output": true,
+        "message_index": 266,
+        "observation_index": 267,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 134,
+        "confirmed_output": true,
+        "message_index": 272,
+        "observation_index": 273,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 135,
+        "confirmed_output": true,
+        "message_index": 274,
+        "observation_index": 275,
+        "returncode": 0,
+        "score": "1/1"
+      },
+      {
+        "action": 136,
+        "confirmed_output": true,
+        "message_index": 276,
+        "observation_index": 277,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 139,
+        "confirmed_output": true,
+        "message_index": 282,
+        "observation_index": 283,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 140,
+        "confirmed_output": true,
+        "message_index": 284,
+        "observation_index": 285,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 141,
+        "confirmed_output": true,
+        "message_index": 286,
+        "observation_index": 287,
+        "returncode": 1,
+        "score": "0/1"
+      },
+      {
+        "action": 143,
+        "confirmed_output": true,
+        "message_index": 290,
+        "observation_index": 291,
+        "returncode": 1,
+        "score": "0/1"
+      }
+    ],
+    "map": []
+  },
+  "trial": "final_task__sbx2eYF",
+  "usage_records": 161
+}

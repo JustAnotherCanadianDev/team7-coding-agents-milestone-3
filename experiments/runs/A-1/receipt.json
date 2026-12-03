@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 9,
+  "app_sha256": "01a4c784c9e3cd0109a3b88d32df38ee9fc726f5a8a610c7cc3a332d61fe1886",
+  "calls": 116,
+  "captured_spec_sha256": "ccabfa71549463f482e935d73bab949b1d7047cbb0c344b16c8b79a0f0aaaa8d",
+  "cleanup_complete": true,
+  "condition": "All improvements (primary final replay)",
+  "cost_usd": 1.0795672799999994,
+  "exception": null,
+  "exit": "Submitted",
+  "image_id": "sha256:c72c03331b35bd35655c99e557a81cfcc71ace4eff4950c9ad8ad63d1e995aea",
+  "job": "2026-12-03__14-35-17-team7-A-1",
+  "model_config_sha256": "7ef664186f7d32d92b8713c1008e3fd98ac32f9760be43a16b93a41625a18896",
+  "pair": "A-1",
+  "quota": false,
+  "spec_file_count": 6,
+  "staged_agent_verified": true,
+  "trial": "final_task__aYsgET9"
+}

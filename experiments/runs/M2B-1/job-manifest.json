@@ -1,0 +1,1377 @@
+{
+  "entries": {
+    "config.json": [
+      "file",
+      "48497c22b149ddcc6e801123cb60a0eb4e333aea67c54d635b4096ec405dd023",
+      false
+    ],
+    "final_task__gP3Y3FC": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/.codecov.yml": [
+      "file",
+      "e95757a91e2b7f883ac5b3b9760fe206e0b9cfbc18d0af337be85a988c17a878",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/CODE_OF_CONDUCT.md": [
+      "file",
+      "8c670679d640c96c70bdc65b70e611f38138110093ebfdfc9fa4e5263e7420bc",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/ISSUE_TEMPLATE": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/ISSUE_TEMPLATE/bug.yml": [
+      "file",
+      "94dc0236eaff8073fd0c3f297b2d2dbb6f2de4ac6a1e87a8c34c0819f855c6f9",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/ISSUE_TEMPLATE/config.yml": [
+      "file",
+      "d9ec32ab582a14be59a99b25d2e31ff8da8bd4d004b4299fa61e4237da6ab4bf",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/ISSUE_TEMPLATE/question.yml": [
+      "file",
+      "d64b03461ff0104b94ccfead1c692001307e068d7abbb58724742c1e105688e0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/PULL_REQUEST_TEMPLATE.md": [
+      "file",
+      "8d99208fea8dde5a0a5f233b074d7c94df192715768484fa2a0917dfeaf8faaa",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/bump_version.py": [
+      "file",
+      "8e9fa847515d8fb1ed9816edce77dc5e165b04fb45074fb9ccd163478b105771",
+      true
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/copilot-instructions.md": [
+      "file",
+      "6a868fc1a4fd9f65e78bcd8f0ec8549c91b228a9aeee0e410592ba314e95f849",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/dependabot.yml": [
+      "file",
+      "35d83d89e663e3dc35d880f09399ec4b38969c1faedd8da9f65fc0d605ab9c79",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/mlc_config.json": [
+      "file",
+      "8b2841d4855ddf19db4290cf244780f0952682f2cff51f823b5d931ee9973d11",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows/build-docs.yaml": [
+      "file",
+      "b45cb590555008fba14d09e41e9fd814f263fed57d5db599adb4036ee0385d75",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows/check-links-periodic.yaml": [
+      "file",
+      "d6cbfbde442c2d976b1aa003e55f80d661f628736ce4f2a4c490b4a5f69430eb",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows/check-links-pr.yaml": [
+      "file",
+      "21156160d98b0ea0283d751dd4d6066a25f80d0151868bf8b2e1858bad2350a5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows/pylint.yaml": [
+      "file",
+      "98a6adb8caf5b1ae328828c2e6d00095e88b6a207853ead8ee53e3b55cc9adb5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows/pytest.yaml": [
+      "file",
+      "5866e45d24efa9c35db606724c069517b88285c36c2c120d40a3ffa0275e2976",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.github/workflows/release.yaml": [
+      "file",
+      "dad1ff339d5f33f5969319433ac372d8b7af008f0cc3f4443cf0af2314944b52",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.gitignore": [
+      "file",
+      "50571f87dcac139759f3d9eb7705f286bf39ff5533cf860c9260f638af69db94",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/.pre-commit-config.yaml": [
+      "file",
+      "823285e2d8e81d3627af60db90e481d02b2de0aba793bd64bd93ea67d6ad70fe",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/AGENTS.md": [
+      "file",
+      "4f8066d2bf588652555fba042fb26db5655e554ec7bc21c1d48ad1b5e5313bc0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/CLAUDE.md": [
+      "file",
+      "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/LICENSE.md": [
+      "file",
+      "0f796e58f91d1c07bb2c1b1d0f8bf3a83017c3a5dec1bdc6fae733b2cd2e875b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/README.md": [
+      "file",
+      "9982d90b7566f2f3fa5e9811b475d5e8e2a84e2df80cf3f1e4be6e820b129835",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/SECURITY.md": [
+      "file",
+      "bfa2995a6ba4bc47300a878ba8fcd6f21bb529cf9c58d40e62c904bb55aa4793",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/_footer.md": [
+      "file",
+      "7ebae4f061dcf385e17e76d3ed87f8ba827836ba6ccf3b137fa6e77c20a8281f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced/control_flow.md": [
+      "file",
+      "2cf5237fef966dbb2ca957d7e3f9cb8b8f02c759bc4a1b74fea08e6d71ac0e7d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced/cookbook.md": [
+      "file",
+      "9661e193d3f7c5b82bda3875532cc5453fafb083607d77c66a0c02a60cd46442",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced/environments.md": [
+      "file",
+      "748797bc1a9fc2e637ba0878bbc4b2207a0a12ae15a68836b1b15bba5f78be9d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced/global_configuration.md": [
+      "file",
+      "a6451b7dfb8a5df12259eb37fc06fee161e3ec51375593654ff941d9d0f8c69f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced/v2_migration.md": [
+      "file",
+      "d4b79e59d2aa8b883a0c4cc37b015d77391ea79299cad8c8704dd886c0d5aaaa",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/advanced/yaml_configuration.md": [
+      "file",
+      "a0de56d713908311bd400bedf65fb41cfd483b06f0f634092aa117826e417fc6",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/bubbles.css": [
+      "file",
+      "81299815a04dc5b7547f4a9ff756eed64d52958e0fb0f32ee846606d9d69c507",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/custom.css": [
+      "file",
+      "2a4f94a244fb6dd292ddaa4aafee74b2f59b64a5725a54ee93f57fe6ec4fc529",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/gif-controls.css": [
+      "file",
+      "52991951fa684bf52b80c59d4946267f728abcab6bb2015c113bceee5113eeeb",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/image_theme.css": [
+      "file",
+      "43962d7c8e9cefa49113b6510a68ebd5fe3e180109b1f3f7184e072678e2a0e7",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/js": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/js/gif-controls.js": [
+      "file",
+      "157727a79e72879cc7034536dc413547ddeb0f6e204bf0ba3baa3449058d1240",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/js/sh-annotation.js": [
+      "file",
+      "26383c29c8fb4c3dc90bd453ebe77167ee6d6bee353c3a6d7784c2aa2236d89c",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/mini-flow.excalidraw": [
+      "file",
+      "715974411a7292297c1d2718bc3fc9d11077033ea9c0858b66558900a16c3f68",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/mini-swe-agent-banner.svg": [
+      "file",
+      "7a5e7507c09d23caa68b30b1c98aa652a4f4682e2f39f7bf8d04fe2760d67032",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/mini.png": [
+      "file",
+      "f57652394bdd081ee1fb5ddd13dee8f12ef0d1c846d2bc195ef0b2aede96ec43",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/mini2.png": [
+      "file",
+      "bd690edd3ceb63a0108fe55d12391fb68105ed510988cf637aa8f170a568bef5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/mini_square.svg": [
+      "file",
+      "14f549e2a0d3be26c587f188d467ef6ff1419f38671af3ca0dd86dd27ac76d02",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/mkdocstrings.css": [
+      "file",
+      "00b3ae5c3a0c48fa4a838f2eca2316bcf25eff1d303c478b77cdcf1e82a5eb35",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/navigation_bubbles.css": [
+      "file",
+      "f39caadc7782fc8dbaf326e828afc36ee55cd301b6f20af9fa872b222a84ebac",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/assets/navigation_cards.css": [
+      "file",
+      "59e5d1609c91f918dc2873bd738e9fc624464a9c0c7b0c03b6cc977afb392a7a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/contributing.md": [
+      "file",
+      "01d55a63adbe8cc699a22420ef7b5c290b814826b403a3754d05ae0591ed3112",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/data": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/data/all_models.txt": [
+      "file",
+      "8bbcbb7cd9118132db9cff664d9910dbdf79de4bc1283ac971222dd34bce46b0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/faq.md": [
+      "file",
+      "7de384d15077dd1b98a88db09020f3ff1103c33f919493e64c63b18c06b27b5e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/index.md": [
+      "file",
+      "acb8d114947ed6648e17c1cc0e3f04d9ec7e09f2892ac5350e5fefb1d8b12628",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/models": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/models/local_models.md": [
+      "file",
+      "af8c99600ffe2530aaa2accf8793b23eb800cec1d04205b3f2031d121dd3cd39",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/models/quickstart.md": [
+      "file",
+      "565e86ea8113e80b406be23c39334e6a0180c2ed23e20ab9a68bb0144dd62b45",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/models/troubleshooting.md": [
+      "file",
+      "8fa0446ad249a5320201c293686452bbd33b23f85d29a01c5d9660f8d1faee7d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/overrides": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/overrides/404.html": [
+      "file",
+      "68f3c12f6c460732dd73aa96f9f5410d455e48c40411fe83229c700095df3cba",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/overrides/main.html": [
+      "file",
+      "eeffaabe67717b4447d75bb3245e27b56215fd8abd7bea96d0fa36aea6d88268",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/quickstart.md": [
+      "file",
+      "f6cc3418758aa50d427fe8eac348654868e9b3c9e27bf6969bc543ea753f3a5a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/agents": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/agents/default.md": [
+      "file",
+      "c8b07f99d6eb5a32086fc80245c1e6e1427cafd064f29f4c416d48afdeb8f282",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/agents/interactive.md": [
+      "file",
+      "6dd8db73ddde1f40251b6fd05ed1207e29e59e106bd7b0caaafb20a6333e5ac0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/bubblewrap.md": [
+      "file",
+      "c214e3d06072a4a1763ed7ac5e091b65efeb73139a23a8066b7b8ebe8adb32ea",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/contree.md": [
+      "file",
+      "fe295bf6188527b91dd9db9625cb7015dc62485b1fc6acf7e8aefe02aec86202",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/docker.md": [
+      "file",
+      "e8fce578a6ba7ba37103ee08b244ae479afb75d5301a7394acdd4f9fd5327fa1",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/local.md": [
+      "file",
+      "4272cbc2926379d3ceb5ae09f065a5c744f12d4498c646a1b03ef790d61c2c48",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/singularity.md": [
+      "file",
+      "b810b6950335122c69dd7d83d574f263610999180b329b3121b8363a802e9cf2",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/swerex_docker.md": [
+      "file",
+      "e0be7119fd67052fcab41a2bbe5b4917dd96bbb39b5b0121ee37ecc321292b2e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/environments/swerex_modal.md": [
+      "file",
+      "fbcaacb9e3ef288ac5973743fa6ef1c0f6c253e733585bca7e7dfb9df60ebd88",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/index.md": [
+      "file",
+      "4d0dee01e895ee0fed57b55d66a9d4fdbaac03b32ecb252396851a33df739022",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/extra.md": [
+      "file",
+      "2d2a827b6cfe5b67192fe46c0e9d7ae14dabd1d40648a458e5be7cde1309c06a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/litellm.md": [
+      "file",
+      "d41daf59c22f754c4e148fcd79fb8209618c0f30a7348a2ec87924b0b7c74e90",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/litellm_response_toolcall.md": [
+      "file",
+      "23d7713a0bb3e2085d03d3f85254d3e6de9b5f3921b9152a08561edcdfdc509b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/openrouter.md": [
+      "file",
+      "31f02a607619da32bc8e66ddeb26b0162a5e97dde0571ec9f022113a82d7a86a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/overview.md": [
+      "file",
+      "0b3d212aa78a656578fd0c4a9a6cc7b8257f41914d15f2e1a89dcd77bc3ec9f2",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/portkey.md": [
+      "file",
+      "cd93098acd361fac57c029d4936f7fe3c0b8370965bc2443d0ff7e6b1674fd0b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/portkey_response.md": [
+      "file",
+      "7ef2028b8e5134286bc5bad99bca4eae57e86a591a4509ea5de2f4ca98f5ac60",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/requesty.md": [
+      "file",
+      "e2a4001a97de938cb92eb65343e7946b1a16712547412f39442683272c1ee914",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/test_models.md": [
+      "file",
+      "70d64c8ddcc7d6db56aad3a78ba88e2f8a9a903d03520a5212a6136a9a3e92d0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/models/utils.md": [
+      "file",
+      "cd087646ea0810d369f6c7a513bf569d3e3d3e0bcc4714908efdd5f040d421dc",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/config.md": [
+      "file",
+      "dccf3e3581b0381b498bc719c6308e19deda2ae0223687fef7e54768f354e7d7",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/hello_world.md": [
+      "file",
+      "849e0087ff1cafbf1f0eef570e373e22aa7ac838fd50a60734b8e728d5715948",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/inspector.md": [
+      "file",
+      "22d55560d9077c154ed7e0596d5f6ff1aaa1875a36838db28dfd4b7f0d8d73b1",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/mini.md": [
+      "file",
+      "61f9ddf399597e6b92237f42ec3165bb4c1a0095ff77b0b234763e905b5b5970",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/mini_extra.md": [
+      "file",
+      "68d353cb60fc86e67334c008e3eb1d2f85e1a127f949b34f53d593fa5e8537a5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/programbench.md": [
+      "file",
+      "bc50509ec8f501ef44b1adcddf78cb0afca427347feb10a4a67b413dea16be78",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/swebench.md": [
+      "file",
+      "107a045fde792b0edb93866a9c3ccb224ba99f19cc4ccffb4d11d98b5218cfff",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/reference/run/swebench_single.md": [
+      "file",
+      "bb1c57e2f60081d19a5e58dd9d900b78a7672fc74849d4c6f8043bf334d9680b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/config.md": [
+      "file",
+      "4a508c3ff0cca740c75434a4a2a82401fd8f48f5aba0011d99eeb22f49b70a33",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/inspector.md": [
+      "file",
+      "557eb12cd9c12ebcda939bd9f7d5162e9c625582a6e127086c9dbecbd77d75a8",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/mini.md": [
+      "file",
+      "c8b9ec1be6795e3ee99834f576d67fdd166912042283eb0499b590eb2603cdf3",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/output_files.md": [
+      "file",
+      "05cb2cec2f92bf61c933a5cff2e17a8ae2010d23720f41e60fd630543aee24e7",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/programbench.md": [
+      "file",
+      "6103f43ec551eb47b1e92d16f7cd3e1c4f6d2481bc5d58b864d66b7f7b0d1565",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/python_bindings.md": [
+      "file",
+      "e2a350181219e9db15e3631fc11c371137ecf5d3457a91164f32e0c5f3c1a7b5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/docs/usage/swebench.md": [
+      "file",
+      "0f795f144ca6159949f14343f83a2c348e5b2f77902a498fc30b1e076f00c63d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/mkdocs.yml": [
+      "file",
+      "17cce3530df3b20dc7361c51b160151f9f4205844ffc2d98c1f633e3540074ba",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/pyproject.toml": [
+      "file",
+      "c176ff37a89ee88a2ea2ce746b9b7e723ea3175e53be5336ab99f5aba0d59ddf",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/__init__.py": [
+      "file",
+      "0a708308b1b62cc020b60799c3d54f665845f795b3f0c4fdac787c96a38d12c7",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/__main__.py": [
+      "file",
+      "148c803a2c3ef9cdc5436836e3414e33515d2f4964fcfc52a62c6ed2943b585a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/README.md": [
+      "file",
+      "9a446af17787fd7fd8f8f6c963edd4fed50865ed2a39f4acf6632239be7c6fd9",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/__init__.py": [
+      "file",
+      "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/brian_coach.py": [
+      "file",
+      "0146f64b3d8bc3a05a16ee8a26b79ed0c2df03f157d4df5ba5dbd468303fa8dc",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/context_manager.py": [
+      "file",
+      "8f6b6ea3a71b7c75ddd80b367b7892527bda931e485ab69f21844680b6634b73",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/default.py": [
+      "file",
+      "403b1b5b9d273522f913c80d2a581e51a7dbd4ac46c1011183cb69cd3e0b5893",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/interactive.py": [
+      "file",
+      "8f5a896909543c6b63c20168eb202a99260605080cac58b7852285cc8ab084c6",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/utils": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/utils/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/agents/utils/prompt_user.py": [
+      "file",
+      "4fc4ca772db13067ebad7fdce8b3ec0ab229e1b3e764f3abd4412522b73cab3e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/README.md": [
+      "file",
+      "1430bac6ef75c27cbf838a6ce4130cba74e58826518194df9dc53492b3f1ac7a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/__init__.py": [
+      "file",
+      "ec19d21c65d1d720e80847e85a4d2752b6f5be30b1bfc9f0f1f97d342f20ba94",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks/__init__.py": [
+      "file",
+      "7b53280250e7ff073d1e75cda2771fd4ff81e0343e8917fa9fb43fb718d91912",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks/programbench.yaml": [
+      "file",
+      "8792ec3f630393c238645b6229e7f2a0e4448050169ea35d1454b0b5f5cb2f63",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks/swebench.yaml": [
+      "file",
+      "9a9c86ac10428b86b932c972b15fefc2f7b6e92230bac5ebdc47e83232a8315e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks/swebench_backticks.yaml": [
+      "file",
+      "fdc45d1310b045814a0bca7fa4c9e0ed42d86142b5b5f6139d204fd4a0546677",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks/swebench_modal.yaml": [
+      "file",
+      "02b7d798cbb4c654e5211841e0b73fd288c3ac70838ca120bbca3522bd392d59",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/benchmarks/swebench_xml.yaml": [
+      "file",
+      "4c4beda6df79a73615350ac67a10a0bdb00385a5d7f7b3a9799a79cb1406b749",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/default.yaml": [
+      "file",
+      "112aa58328f478a41cc2630702a4b89ef459e912870e05065157ed221f56701f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/inspector.tcss": [
+      "file",
+      "00c13651164c3042e780bed1675cf0ef6371bea92a7c388319c9205d54966e05",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/mini.yaml": [
+      "file",
+      "b539a8965f5bf41dd0f32daafa5d2db22581923d13812fa378fd09569b9d6b0c",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/config/mini_textbased.yaml": [
+      "file",
+      "a8c19b95fba2af792b22b4fa58b7ce70357b721a877fd713852abedb650216cf",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/README.md": [
+      "file",
+      "6e6a15ff869f9835d3d607ffcac854920585675215039b196eb17f08df5f0481",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/__init__.py": [
+      "file",
+      "7a02c4576d3e95ca21f243919e5bc5b94d183df35b24d778c0b35b776c3a426b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/docker.py": [
+      "file",
+      "21d389122b008e7b743d1e640207fda0b08d9010cf6323ddd02f0742b33b96a6",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/extra": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/extra/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/extra/bubblewrap.py": [
+      "file",
+      "9aceddac6efdce92926f0de8b13f974c66c58544bc87facba7d61878df4a44c0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/extra/contree.py": [
+      "file",
+      "88ddea919f18c2e0ea85dd8a3b2483836098afd668b6bdd7fe518675bcfb6ff7",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/extra/swerex_docker.py": [
+      "file",
+      "2f200454247aaf299d851d6db02869fee88e1254c0b4f1e79f2c2a899b659fd8",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/extra/swerex_modal.py": [
+      "file",
+      "34155d79bb72648eaf765116d03255e697fc9546164f69d842bc5e759878a3de",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/local.py": [
+      "file",
+      "01dd33ae6be897458611911cc0eee1389092ea9fc6788c7eb24773e7c6342b1c",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/environments/singularity.py": [
+      "file",
+      "5d75c3977c4ebe728778f25bc231f5876d857c837c30fd42845a64b48e10ac68",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/exceptions.py": [
+      "file",
+      "0590393c56bee873c79a691dcb4f15cb39c85f1658598b84bfb295bfde56921d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/AGENTS.md": [
+      "file",
+      "aca74192d462be845c4c1538f60f802b2cec33080c6b6b61f10213639b4d55b5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/README.md": [
+      "file",
+      "971ef8cbf7e283e081ba01766a0c9e71c7832db8c45b28ed3743597dee591347",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/__init__.py": [
+      "file",
+      "eb141eae346d51af407b4faf868ad7e869fa4fff275415381fa8ef845616f351",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/extra": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/extra/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/extra/roulette.py": [
+      "file",
+      "74aa8c1b4389097031944382b7461457875902eb98c8aa761060a07d8fb2e09f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/litellm_model.py": [
+      "file",
+      "22e20f02d560d6302b326f58fce3b7209d9441552754b1d09ac353f766dd51e8",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/litellm_response_model.py": [
+      "file",
+      "968de298d508b0de58f52548472e47135efff3891ddda157a9740e7571a6e8c8",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/litellm_textbased_model.py": [
+      "file",
+      "395bc9bc4a06c18577e73b21c5465f9d22a6d0cc45b006f3d7c9fdaae399e732",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/openrouter_model.py": [
+      "file",
+      "6f217e91d04da906ea8e8a156f710e19ddbcf5ab6397b329a2abb66a95a80313",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/openrouter_response_model.py": [
+      "file",
+      "19284d9f6ba6ec95b60cc0e91f06be3ff6e1976e204633f533076db0c1e499dd",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/openrouter_textbased_model.py": [
+      "file",
+      "61944531db221e4d668b245d1ccfec022110906fd732397a49f9d3b01e510573",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/portkey_model.py": [
+      "file",
+      "d5e2bb009791e0d00745d95cb142d090531f28bda6e3782b8ba94d2ac1b2f528",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/portkey_response_model.py": [
+      "file",
+      "b491e7dd2db134667e2733be944b0b2edfcd928b02edb53db9ee1c4922e64b89",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/requesty_model.py": [
+      "file",
+      "b8b52e125b0cc75ec144b40e3ca4d996f469aca5acedaa3ed41446dede171063",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/test_models.py": [
+      "file",
+      "44330685739f47e554b90fa73ccf019bc2e2b80e4c287c025f63ea4f5263b23e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/actions_text.py": [
+      "file",
+      "e5997bba3ae3d541ff418317cc8dd9e9e17657de806679ef38ab1ad74e294047",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/actions_toolcall.py": [
+      "file",
+      "47b666412e4f838508b50009cf34c7f63fe15e9e40affc257a17c0829896526f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/actions_toolcall_response.py": [
+      "file",
+      "36244c4383dde6059742eb1f99fe96b2a91f214f558ece463f81baef96018bcf",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/anthropic_utils.py": [
+      "file",
+      "1355c546d7d217502f4aeb5ba87513f55720f8d4d2c1247b8fc5d793078d170e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/cache_control.py": [
+      "file",
+      "edbb8952195d1d9dbef45ed7cad910a50b1cdec08175de74dbffc9414f3da5ba",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/content_string.py": [
+      "file",
+      "17ea19b28a2298abaeb51d70f2dcc94e62098a758ecb2dcb98f27f546cd87fc3",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/openai_multimodal.py": [
+      "file",
+      "c498ec2e97c0bf45c212a10de9f5d1b2d24d4de46a05fd0eaea975c1abe3f81f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/models/utils/retry.py": [
+      "file",
+      "fb9dd9d9ca0253a2b2ac86907fea4c34fe75c55af6d443781e1ab02229a1ac18",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/py.typed": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/README.md": [
+      "file",
+      "f2cda2f2abb04839f629e9fb65a25d86cb7882c40e447c6925ee0f68d272aa84",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/__init__.py": [
+      "file",
+      "588a18807565ee2645d989dcadf57722db6ea46e8fe4aa20ae82872840a46b70",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/__init__.py": [
+      "file",
+      "c7b08a7fc761427203f3bacfdffd4a7ee0d19e62c8d869cdab71744962ef90ac",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/programbench.py": [
+      "file",
+      "25c67a662a665781d60193a2cb441f13ec5a25d6530a4fd087b4e6f68b9be374",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/swebench.py": [
+      "file",
+      "4bc6cfc0a388ba14b8c9cd7278f15efaef654f7f79b3b252208f8fdb11a0fc99",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/swebench_single.py": [
+      "file",
+      "52bac3804b388aee49dc8b29c03c16a92a2d2fce321fa55622ff3bd993936296",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/utils": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/utils/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/utils/batch_progress.py": [
+      "file",
+      "b1928297576b6d9f4f75b38397e29a0d93851e9c66ebf267a03ce4d2051a5287",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/benchmarks/utils/common.py": [
+      "file",
+      "618776d688f11018827ea8eb48ab20839d2d0ec182b4bd844a08af48937df398",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/extra": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/extra/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/hello_world.py": [
+      "file",
+      "e1d2b259e5716167e3066ce406d91e51d67b432dd49d47342e1306d25f5cf2f6",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/mini.py": [
+      "file",
+      "ae9c82013afbc8e0320dc1e55600eed9d9ee6dec5acbc59763ff984a0594f9a9",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/utilities": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/utilities/__init__.py": [
+      "file",
+      "4fb745f3835e4282a02703d444dcb7178082af189c8beec0c068b257466c0e5a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/utilities/config.py": [
+      "file",
+      "c9a6955ca3f6de180ddc4bc5a54d7c7d49e96d996c9b80e2d146630230aaf954",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/utilities/inspector.py": [
+      "file",
+      "5a9deb60c7462ade44c6b364af0aca4fd4b9b394f117247592c70dde7b706a1a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/run/utilities/mini_extra.py": [
+      "file",
+      "52ac1ef811c1fb23a0ee0e3cf0a093c99ca8cbe2c31345e18c8762451508da59",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/utils": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/utils/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/utils/log.py": [
+      "file",
+      "aee0cc34a32b542f4d3ef09e1f03b7418cf98ec54d506401d9d4401003c05a9f",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/src/minisweagent/utils/serialize.py": [
+      "file",
+      "3035b27cfeffdf91117c72bc8131340bd9c5f67a3010baeb4ecd6b0c7406f462",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/agents": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/agents/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/agents/test_default.py": [
+      "file",
+      "87a97d18cdb931dc5f248d5178e8596021e6b17bbef70af51c40a518ac488eda",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/agents/test_init.py": [
+      "file",
+      "a971e9572670c330a7ef962d64ed6daf160752248033b4e12314ffefcd39a60a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/agents/test_interactive.py": [
+      "file",
+      "3027cdd931bcd9ee7a54e3fc9f04fd93b847ad0abd7675430b0363b2564b473e",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/agents/test_multimodal.py": [
+      "file",
+      "515f42415ab59d90a12a74c8597b0d97db7ab70b95e265ef5f39e7b9fbd9f931",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/config": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/config/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/config/test_init.py": [
+      "file",
+      "35c39556957b739ffb1c5447f7a9895ef6533885d0023a932158a80aca00420b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/config/test_swebench_template.py": [
+      "file",
+      "5a770adbd227ca10799c04a307815f4d28fe067936005b2dca8250f3125ecd22",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/conftest.py": [
+      "file",
+      "529ab09866f7e67c6868f2e06646682945fe26ec481ca60e79a06ca1731b697a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/extra": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/extra/__init__.py": [
+      "file",
+      "8ceaad98f2c2bcc0aad3154cc067a4b8ba4199582ad31b4f16651e3f249d3a3b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/extra/test_bubblewrap.py": [
+      "file",
+      "9da72d3610d11837cd9537bfd7b19788748e68b2b2fbed3fb712626efc1f9a1c",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/extra/test_contree.py": [
+      "file",
+      "9a82475d0374a6ff33a3e64cbae0e6a1db4c447fa63beb1700dd0d9bbb515f71",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/extra/test_swerex_docker.py": [
+      "file",
+      "aafa8829ad45633a9d15bd3c77cf509b74433d73e53227817269dca69adeef35",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/extra/test_swerex_modal.py": [
+      "file",
+      "edbf7ae23e2e20880d004e81a3249d6f9db31107311ba454acd46ab187215dba",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/test_docker.py": [
+      "file",
+      "e2772e87db113b5cdda957d50958c671cb7bfd180f51ee2e9944462e78a0300c",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/test_init.py": [
+      "file",
+      "a3b03c1322a951b00347bbdd0afbe935944285638d8899ee3b6d229245bfa3b3",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/test_local.py": [
+      "file",
+      "94651cc2d09d113c361a95656bfb1f21291a4d6197c4d62bf93c325a07fddafe",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/environments/test_singularity.py": [
+      "file",
+      "885200539b0f7f27322d8c8349c2d8fda4742f5985e9277afc3cea7b269369ca",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_actions_toolcall.py": [
+      "file",
+      "b78d3f7d57b24af782097d5868434cad21dcf4f4932d9c106eee044bfe654aee",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_anthropic_model_integration.py": [
+      "file",
+      "41a9f31e06c8013d5ef83e76d1cdba0de13c81f14792700caf347ee01d275e41",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_anthropic_utils.py": [
+      "file",
+      "6ce0f614821d1e3eecc583e9501c9e4b1c6d575cdeffa9e11f376f04a0a2cf02",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_cache_control.py": [
+      "file",
+      "2f018f412e9f05bc61b2f79aea1cf3be1b05b693803999dc7e69d94de60eb6b3",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_content_string.py": [
+      "file",
+      "84eedf7468bb8b59cd174f30bdacac11616928adeda0bc184b93c355f1d4217a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_format_error_response_persistence.py": [
+      "file",
+      "3917407ba051e4a74e5f86a66b5c7be3ad84997c5ec334569dea2d39fd2a4ef1",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_init.py": [
+      "file",
+      "3c1dc1630c0779777e5d10d8a43f15081cf9d57e122203a7b1f59413f600a8d9",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_litellm_model.py": [
+      "file",
+      "09fd47f1693c755a0644ed695c5c78842ad9e49a49846f4e44783cfa48d16d3c",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_litellm_textbased_model.py": [
+      "file",
+      "1be65752bcf4b9586c15b167a3fb3a447de2145f6852cee97676ab418bacef4d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_openrouter_textbased_model.py": [
+      "file",
+      "55035f806ea9d7747222edf232e3ea2b02b5a4fd35722df0a4ba9e06f00c2dc2",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_portkey_model.py": [
+      "file",
+      "79bc8c264566b9ac0e3f42890b530a3c9f710d1944e73f735db478485e72069b",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_portkey_response_model.py": [
+      "file",
+      "32052d3c8bf28119dc931559948deb03289caa872d95f0cbab6a548dcc636195",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_test_models.py": [
+      "file",
+      "43466a918e9cd6529940a9732ae011730c9ca3678e64c5dd2c22055908d368c0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/models/test_truncation_finish_reason.py": [
+      "file",
+      "594c0ab21d9ab5c3d0cc41be6caf9a2525df163ea9cb4f7db4b396ab9ddf00fa",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_batch_progress.py": [
+      "file",
+      "0958f7a099db5c3680d9de96f80100dd1233bf955caa67b8f5eb7e6769e84910",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_cli_integration.py": [
+      "file",
+      "f03cce363b6fcb119e2ee46b01d1a4db563706d2622b3018ee3de7361a86c23a",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_extra_config.py": [
+      "file",
+      "312461e4bc1442146ca7d170251a2e70eef6dab4105021d7f2aadd3cb3350bb2",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_inspector.py": [
+      "file",
+      "762a283d849364c646f648e24a7353bd5f455ea8adb42b9c46731d6ab3a3dabb",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_local.py": [
+      "file",
+      "293900ed814a65d7cc9f14c96a46d640f328a876e4dadcce48132b919c9d72d5",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_programbench.py": [
+      "file",
+      "13ab77e8315685f6a02606017e11f94efe8b681ba707701198d67a770f569f42",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_run_hello_world.py": [
+      "file",
+      "85ad4d21b84168c18d5e586daf55c62cbdc654f49e19b19933c001dbc3097efd",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_save.py": [
+      "file",
+      "05fe5acf959554eb4d2649ebb9f63948c70e89c407c464342fef513e593acc60",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_swebench.py": [
+      "file",
+      "0573670d9b386aee017a1e636c9e51fc073ce520c5ccb8799b7f95087b1e9205",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/run/test_swebench_single.py": [
+      "file",
+      "760d4e89d8649ea7a7d13277c5c359947e978566cd2fb573f07a627758d7ade3",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_data": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_data/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_data/results.json": [
+      "file",
+      "a6717185e64a34485f9943ff7402073f8abda833955a95f711fa6027a49b522d",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_data/update_outputs_github_issue.py": [
+      "file",
+      "0452b8a7a6a1c7454d069ba14d7eab846a6a1268578d4dc2fe1c90bf55adae43",
+      true
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_data/update_outputs_local.py": [
+      "file",
+      "9896559ce97caf3cf484c86b8e73d0de708026bf09f4432f00e7a9382f115e81",
+      true
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_fire.py": [
+      "file",
+      "1d24631bd3057ac140136149fc6acc99cf932eeb2956692bc95be3a3dc7a9a7f",
+      true
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/test_init.py": [
+      "file",
+      "7ac9e68e3519152adfe422a578b4a712e74b729afaec6024f9626bcc97cd3ac0",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/utils": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/utils/__init__.py": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent-src/tests/utils/test_serialize.py": [
+      "file",
+      "fdd825694dd5b1e50d3528e546298420b08a3bae10469d8b1c691e8652151ee2",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent.trajectory.json": [
+      "file",
+      "51c70c4d21960daec40e0e257320699961da191c759cb3eda7a1a7f53a236edf",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/mini-swe-agent.txt": [
+      "file",
+      "254bc55cd42b40e8d9e1a88b2003e03dfccc7ba6be252c42a0f0d00dbd511b98",
+      false
+    ],
+    "final_task__gP3Y3FC/agent/setup": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/agent/trajectory.json": [
+      "file",
+      "6c77fc0cc82bc38ce61a5c5607332527bed219e2994a2314414934eeb40c851f",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/artifacts/app": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/artifacts/app/.gitkeep": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts/app/irc.py": [
+      "file",
+      "37c5b6212dcad13046c69e50e2b8859a0dea0839922d3b680495ffb15e6ea92b",
+      true
+    ],
+    "final_task__gP3Y3FC/artifacts/app/requirements.txt": [
+      "file",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts/app/server.py": [
+      "file",
+      "3f3107bd22af25507d5f0b9ca4780994c252f42808f0292b4ca8a3d083b13a99",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts/app/start.sh": [
+      "file",
+      "8130d940a0d8217aaeced85c90844adc984938db8576769106700136c64fb814",
+      true
+    ],
+    "final_task__gP3Y3FC/artifacts/app/static": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/artifacts/app/static/app.css": [
+      "file",
+      "467da6c5e7916352225c8a6b89857eff161da774fbf7f7f5f2b78d46cdaa3e18",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts/app/static/app.js": [
+      "file",
+      "0b055784958a977b044b4d696a883548941656307f1331fbd0e2a0cd5aa06e8f",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts/app/static/index.html": [
+      "file",
+      "9814880e39735ef2addd75ff20a45a6b169f268c2b4ee3de753d9f299f52dbf7",
+      false
+    ],
+    "final_task__gP3Y3FC/artifacts/app/timer.sh": [
+      "file",
+      "b602b2054b625be16b7d72b71b88ecbd174c9a28474599127921d769bb691d80",
+      true
+    ],
+    "final_task__gP3Y3FC/artifacts/logs": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/artifacts/logs/artifacts": [
+      "dir"
+    ],
+    "final_task__gP3Y3FC/artifacts/manifest.json": [
+      "file",
+      "502e6df5db116b0d94d1f1c7cd9a32405cab81979a51f3dbecb38c424c665aa6",
+      false
+    ],
+    "final_task__gP3Y3FC/config.json": [
+      "file",
+      "92efe2f7612d454ecc6a794331a2944da71b221b7a81cda4f6b3a1daf27b1954",
+      false
+    ],
+    "final_task__gP3Y3FC/lock.json": [
+      "file",
+      "94a4eff8a08792f4f29981f3dfb6219a8c1e9aa69342bde352b74cd792db0ce9",
+      false
+    ],
+    "final_task__gP3Y3FC/result.json": [
+      "file",
+      "0e11572beac752a4bd75e4c943ae8ce5345f28694916cbb3364b36a46f67cb70",
+      false
+    ],
+    "final_task__gP3Y3FC/trial.log": [
+      "file",
+      "c9d6a7ceff15babdcbc77de60714ed2df4603af8ce5c6bd1feb676a4858ff16d",
+      false
+    ],
+    "final_task__gP3Y3FC/verifier": [
+      "dir"
+    ],
+    "job.log": [
+      "file",
+      "fcae2b9f153d69e776ed3c443f4ad77553add26b995ec3d19e2f68b5b305da71",
+      false
+    ],
+    "lock.json": [
+      "file",
+      "a6205be4790af57840e8e0a27ef714b9e63d3e493578dacbe12a8a2a5d1f276b",
+      false
+    ],
+    "result.json": [
+      "file",
+      "253c0962ad1b2dbbd93ac20f4319fc4562ca581a9e41e7a37fcd79e8c6c67f52",
+      false
+    ]
+  },
+  "format": "entries-v1",
+  "sha256": "a5b34257ef4d8ccb143f943ec4103b6b7cdbda0b97978f949868787d2bd96faa"
+}

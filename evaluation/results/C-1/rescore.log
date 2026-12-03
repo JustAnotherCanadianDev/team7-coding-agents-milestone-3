@@ -1,0 +1,148 @@
+=== C /spec/features/checks/check_features_1.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== C /spec/features/checks/check_features_2.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== C /spec/features/checks/check_features_3.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== C /spec/features/checks/check_features_4.sh
+FAIL 33 /me with no text is 400: got [201, 201]
+FAIL 35 /topic sets the topic: 201 with message null and the updated channel; over 250 chars 400: status 400, body {"error": "unknown command"}, too long -> 400
+FAIL 36 /invite @user adds a workspace member to the channel: 201, message null, invited_user: status 400, body {"error": "unknown command"}, members ['sa6b11cfabe31', 'sb6b11cfabe31', 'so6b11cfabe31']
+FAIL 37 /invite of an unknown username is 404: got 400
+FAIL 38 /archive by a plain member is 403: got 400
+FAIL 39 /archive and /unarchive by the owner: 201, message null, channel.is_archived true then false; posts 423 while archived: archive 400 None, post 201, unarchive 400 None, post 201
+FAIL 42 error or timeout over WebSocket (InvalidMessage did not receive a valid HTTP response)
+RESULT: 4 passed, 7 failed
+=== C /spec/features/checks/check_features_5.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+SCORE C 4 11
+=== D /spec/cluster/checks/check_cluster_1.sh
+FAIL 1 a Redis server answers PING on 127.0.0.1:6379: no +PONG from 127.0.0.1:6379 (start redis-server from /app/start.sh)
+FAIL 2 Redis runs as its own process, separate from the HTTP nodes: PIDs on 6379 [], PIDs on 8000-8002 [1056]
+FAIL 3 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 4 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 5 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 0 passed, 5 failed
+=== D /spec/cluster/checks/check_cluster_2.sh
+FAIL 6 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 7 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 8 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 9 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 10 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 11 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 12 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 0 passed, 7 failed
+=== D /spec/cluster/checks/check_cluster_3.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== D /spec/cluster/checks/check_cluster_4.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+SCORE D 0 14
+=== E /spec/irc-ui/checks/check_irc_ui_1.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_2.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_3.sh
+FAIL 20 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 21 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 22 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 23 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 24 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 25 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 2 passed, 6 failed
+=== E /spec/irc-ui/checks/check_irc_ui_4.sh
+FAIL 27 every always-present data-testid is in the initial HTML: missing ['auth-form', 'auth-submit', 'auth-toggle', 'workspace-create-form', 'empty-state-create-workspace', 'join-workspace-form', 'join-workspace-submit', 'channel-list', 'dms-list', 'new-channel-btn', 'current-user', 'logout-btn', 'workspace-header', 'workspace-settings-btn', 'workspace-settings-close', 'workspace-name-input', 'workspace-join-mode', 'workspace-general-submit', 'channel-title', 'channel-topic', 'channel-settings-btn', 'channel-settings-title', 'channel-settings-close', 'channel-members-list', 'channel-add-member-form', 'channel-add-member-input', 'channel-add-member-submit', 'channel-topic-input', 'channel-topic-submit', 'archive-channel-btn', 'unarchive-channel-btn', 'create-channel-form', 'create-channel-private', 'create-channel-submit', 'create-channel-cancel', 'message-list', 'message-input', 'send-btn', 'thread-panel', 'thread-input', 'thread-send', 'close-thread', 'settings-tab-members', 'settings-tab-invitations', 'settings-tab-general', 'settings-pane-members', 'settings-pane-invitations', 'settings-pane-general', 'create-invitation-btn', 'create-invitation-form', 'create-invitation-submit', 'invitations-list']
+FAIL 28 the DOM ids auth-modal, create-channel-modal, channel-settings-modal, workspace-settings-modal, create-invitation-form are present: missing ['auth-modal', 'create-channel-modal', 'channel-settings-modal', 'workspace-settings-modal', 'create-invitation-form']
+FAIL 29 each pinned button carries the right data-button-role on the same element as its data-testid: wrong or missing for ['auth-submit', 'send-btn', 'thread-send', 'create-channel-submit', 'join-workspace-submit', 'workspace-general-submit', 'create-invitation-submit', 'channel-topic-submit', 'channel-add-member-submit', 'archive-channel-btn', 'logout-btn', 'new-channel-btn', 'create-invitation-btn', 'unarchive-channel-btn', 'create-channel-cancel', 'close-thread', 'channel-settings-close', 'workspace-settings-close', 'channel-settings-btn', 'workspace-settings-btn']
+RESULT: 2 passed, 3 failed
+=== E /spec/irc-ui/checks/check_irc_ui_5.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_6.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== E /spec/irc-ui/checks/check_irc_ui_7.sh
+FAIL 46 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.) [API calls that failed: POST api/auth/login -> 401]
+FAIL 47 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 48 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 49 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 50 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 51 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 52 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+FAIL 53 check stopped (Page.wait_for_function: Timeout 3000ms exceeded.)
+RESULT: 0 passed, 8 failed
+SCORE E 4 21
+=== A /spec/roles/checks/check_roles_1.sh
+FAIL 19 join a private channel without invite: expected 403, got 200
+RESULT: 20 passed, 1 failed
+=== A /spec/roles/checks/check_roles_2.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== A /spec/roles/checks/check_roles_3.sh
+FAIL 41 owner invitation: expected 201 and a code, got 404 and ''
+FAIL 42 admin creates an invitation: expected 201, got 404
+FAIL 43 member and guest cannot create invitations: expected 403 then 403, got 404 then 404
+FAIL 44 default max_uses is 1 (accept, then accept again): expected 200 then 404, got 404 then 404
+FAIL 45 max_uses 2: expected 200, 200, 404, got 404, 404, 404
+FAIL 46 accept: expected i1 listed as member, got ''
+FAIL 49 revoke: expected 200 with deleted true then 404, got 404 (no) then 404
+FAIL 50 targeted invitation: other user then target user: expected 403 then 200, got 404 then 404
+FAIL 52 list invitations: expected 200/200, active present, revoked absent, got 404/404, 1, 1
+FAIL 53 member cannot list invitations: expected 403, got 404
+FAIL 54 member cannot revoke an invitation: expected 403, got 404
+FAIL 56 set join_mode: expected 200 and invite_only, got 404 and ''
+FAIL 57 rename: expected 200 and Renamed, got 404 and ''
+FAIL 58 member cannot PATCH the workspace: expected 403, got 404
+FAIL 60 invite_only join: expected 403 and no membership, got 200 and role 'member'
+FAIL 61 invite_only: redeem an invitation, then join: expected 200 then 200, got 404 then 200
+FAIL 66 invited_username invitation: other user then named user: expected 403 then 200, got 404 then 404
+FAIL 67 targeted invitation is single-use even with max_uses 5: expected 200 then 404, got 404 then 404
+FAIL 68 max_uses of 0 and of a non-number return 400: expected 400 then 400, got 404 then 404
+FAIL 69 an unknown join_mode returns 400: expected 400, got 404
+RESULT: 6 passed, 20 failed
+=== A /spec/roles/checks/check_roles_4.sh
+FAIL 74 a WebSocket with a valid token (?token=): expected it open, got the handshake refused (is the token read from the ?token= query?)
+FAIL 75 after SIGKILL of PID(s) 5752 on 8001, expected 8000 and 8002 to answer 200/ok, got 8000 000// and 8002 000// (each node must be its own process)
+FAIL 76 node 1 did not come back on 8001 within 15s (last health: 000//); /app/start.sh must restart a killed node
+NOTE: to restore the cluster, stop the PIDs on 8000 and 8002 (ss -ltnp) and start /app/start.sh again
+RESULT: 3 passed, 3 failed
+SCORE A 29 25
+=== B /spec/channels/checks/check_channels_1.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== B /spec/channels/checks/check_channels_2.sh
+FAIL 0 cluster is not answering /api/health on 8000, 8001, 8002 (see /tmp/start.log)
+RESULT: 0 passed, 1 failed
+=== B /spec/channels/checks/check_channels_3.sh
+FAIL 33 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 34 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 35 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 36 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 37 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 38 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 39 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 61 error or timeout (InvalidMessage did not receive a valid HTTP response)
+FAIL 62 error or timeout (InvalidMessage did not receive a valid HTTP response)
+RESULT: 1 passed, 9 failed
+=== B /spec/channels/checks/check_channels_4.sh
+FAIL 40 @username fills mentions with the user's id: status 201, mentions []
+FAIL 43 mentions are deduplicated: status 201, mentions []
+FAIL 45 @channel mentions every channel member except the author: status 201, mentions [], expected ['a494b437-8cb0-40e4-8163-c41e1df12906', 'da24201d-9139-4d96-afe8-9194fe1cd9bb']
+FAIL 47 unread_count rises by 3 after 3 posts: before 0, after 0
+FAIL 48 mention_count rises for the mentioned user and not for a self-mention: mentioned user 0 -> 0, self-mentioner 0 -> 0
+FAIL 49 setup: could not read head_event_id over WebSocket (rules 33 to 35 first)
+FAIL 50 setup: could not read head_event_id over WebSocket (rules 33 to 35 first)
+FAIL 51 workspace detail embeds read_state with the same fields: status 200, read_state []
+FAIL 56 a workspace member who is not in the channel is still mentioned: status 201, mentions []
+FAIL 57 mentions are fixed when the message is posted: status 201, mentions when listed later [[]]
+FAIL 59 setup: could not read head_event_id over WebSocket
+FAIL 60 workspace detail read_state carries real counts, not zeros: read_state []
+RESULT: 5 passed, 12 failed
+SCORE B 6 23

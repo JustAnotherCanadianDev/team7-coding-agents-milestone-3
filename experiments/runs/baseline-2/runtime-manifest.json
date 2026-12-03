@@ -1,0 +1,16 @@
+{
+  "agent_files": {
+    "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+    "default.py": "077997075932a4864a9688b51d973ffc6a909d33bd03357af702eac91abbe1fa",
+    "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+  },
+  "brian_commit": "15213ee8707a2b035f976872d0e9e67c4190a79a",
+  "config_sha256": "6409872f6220a2dadbb851a457c2de07fa1d406765ac218666e15db9f3eb8265",
+  "input_manifest_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "recipe": {
+    "condition": "Empty-spec baseline, unmodified staff agent and model configuration",
+    "tracked_files": []
+  },
+  "shreya_commit": "d1b76b23ce8d70de3a6d7be704fc0ee7bb3a9f8a",
+  "staff_commit": "671fdec53275e8e13273c7bc71e19b8ec1f7c8da"
+}

@@ -1,0 +1,20 @@
+{
+  "app_collection": "Harbor",
+  "app_file_count": 9,
+  "app_sha256": "28b0a5f5f9fd470ae0fcd5241aef414fd0c26ff03324e88b6deb19921e733c1a",
+  "calls": 141,
+  "captured_spec_sha256": "21e55d82c6b2dc1ecde0b9d7262bc27b1de007a8b80d58ee04029e7a6b9fbba4",
+  "cleanup_complete": true,
+  "condition": "Supplemental 5.3 plus Shreya compression",
+  "cost_usd": 1.5839043000000004,
+  "exception": null,
+  "exit": "Submitted",
+  "image_id": "sha256:ba30f401e8352b4d1c9253a80b2838d20e6f46a56bac28cd0ccdc70e6c3ce850",
+  "job": "2026-12-03__16-36-55-team7-M2C-1",
+  "model_config_sha256": "7ef664186f7d32d92b8713c1008e3fd98ac32f9760be43a16b93a41625a18896",
+  "pair": "M2C-1",
+  "quota": false,
+  "spec_file_count": 64,
+  "staged_agent_verified": true,
+  "trial": "final_task__ERPEL4z"
+}

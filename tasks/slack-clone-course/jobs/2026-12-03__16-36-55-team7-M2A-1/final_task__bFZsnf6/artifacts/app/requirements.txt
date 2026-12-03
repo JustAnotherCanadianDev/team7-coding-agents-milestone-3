@@ -1,0 +1,1 @@
+# Self-contained implementation uses Python standard library only.

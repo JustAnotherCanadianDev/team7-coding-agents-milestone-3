@@ -1,0 +1,162 @@
+{
+  "all_nodes_answered_at_start": true,
+  "app_sha256": "3d17f03e265bd534e3d64fc851ccc489a9b46c1ab76cfbe8c0cf0154552ccc5d",
+  "checks": [
+    {
+      "component": "M0",
+      "name": "test_M0_primary_health",
+      "status": "pass"
+    },
+    {
+      "component": "M0",
+      "name": "test_M0_node_identity",
+      "status": "pass"
+    },
+    {
+      "component": "M0",
+      "detail": "TimeoutError: timed out during handshake",
+      "name": "test_M0_reject_invalid_ws_token",
+      "status": "fail"
+    },
+    {
+      "component": "A",
+      "name": "test_A_identity_round_trip",
+      "status": "pass"
+    },
+    {
+      "component": "A",
+      "name": "test_A_workspace_owner_and_general",
+      "status": "pass"
+    },
+    {
+      "component": "A",
+      "detail": "AssertionError: PATCH /api/workspaces/ws-25afaf5a17a0/members/c600a062-be82-4739-b6bc-0b2e088d6e67 returned 404, expected 200",
+      "name": "test_A_role_change",
+      "status": "fail"
+    },
+    {
+      "component": "A",
+      "name": "test_A_invitation",
+      "status": "pass"
+    },
+    {
+      "component": "B",
+      "detail": "AssertionError: PATCH /api/channels/6535d601-bac2-4ddc-a455-aadb1f5d6ec4 returned 404, expected 200",
+      "name": "test_B_create_channel_and_topic",
+      "status": "fail"
+    },
+    {
+      "component": "B",
+      "name": "test_B_cursor_across_nodes",
+      "status": "pass"
+    },
+    {
+      "component": "B",
+      "name": "test_B_thread_replies",
+      "status": "pass"
+    },
+    {
+      "component": "C",
+      "name": "test_C_idempotent_reaction",
+      "status": "pass"
+    },
+    {
+      "component": "C",
+      "name": "test_C_symmetric_dm",
+      "status": "pass"
+    },
+    {
+      "component": "C",
+      "name": "test_C_file_round_trip",
+      "status": "pass"
+    },
+    {
+      "component": "C",
+      "name": "test_C_profile_round_trip",
+      "status": "pass"
+    },
+    {
+      "component": "D",
+      "name": "test_D_cross_node_fanout_and_replay",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "name": "test_E_edit_and_delete",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "name": "test_E_irc_registration_and_ping",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "name": "test_E_browser_auth_form",
+      "status": "pass"
+    },
+    {
+      "component": "E",
+      "name": "test_E_browser_send_and_reload",
+      "status": "pass"
+    },
+    {
+      "component": "M0",
+      "name": "test_M0_surviving_nodes",
+      "status": "pass"
+    },
+    {
+      "component": "D",
+      "name": "test_D_survivor_reads_and_writes",
+      "status": "pass"
+    },
+    {
+      "component": "D",
+      "detail": "requests.exceptions.ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=8001): Max retries exceeded with url: /api/health (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=8001): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "name": "test_D_automatic_recovery",
+      "status": "fail"
+    }
+  ],
+  "components": {
+    "A": {
+      "passed": 3,
+      "total": 4
+    },
+    "B": {
+      "passed": 2,
+      "total": 3
+    },
+    "C": {
+      "passed": 4,
+      "total": 4
+    },
+    "D": {
+      "passed": 2,
+      "total": 3
+    },
+    "E": {
+      "passed": 4,
+      "total": 4
+    },
+    "M0": {
+      "passed": 3,
+      "total": 4
+    }
+  },
+  "end": "2026-12-03T21:36:39.435594+00:00",
+  "image": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "image_id": "sha256:83d655844ea08553abafda46bfc88b1c4d735281191166f13ad6a07d75970c74",
+  "job": "2026-12-03__14-51-24-team7-A-2",
+  "launcher_alive_at_end": true,
+  "launcher_executable": true,
+  "launcher_present": true,
+  "passed": 18,
+  "raw_junit": "held-out.junit.xml",
+  "requirements": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "start": "2026-12-03T21:35:27.429515+00:00",
+  "status": "measured",
+  "suite": "held-out",
+  "test_contract_sha256": "b77e505f72631e6dbc86b64e818f69bfa4b17fb800a9560e9b81b77cc8ce0685",
+  "total": 22,
+  "trial": "final_task__xRCJSwb"
+}

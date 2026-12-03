@@ -1,0 +1,32 @@
+{
+  "agent_files": {
+    "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+    "brian_coach.py": "0146f64b3d8bc3a05a16ee8a26b79ed0c2df03f157d4df5ba5dbd468303fa8dc",
+    "context_manager.py": "8f6b6ea3a71b7c75ddd80b367b7892527bda931e485ab69f21844680b6634b73",
+    "default.py": "403b1b5b9d273522f913c80d2a581e51a7dbd4ac46c1011183cb69cd3e0b5893",
+    "interactive.py": "8f5a896909543c6b63c20168eb202a99260605080cac58b7852285cc8ab084c6"
+  },
+  "brian_commit": "15213ee8707a2b035f976872d0e9e67c4190a79a",
+  "config_sha256": "86f08fa8ae446af9dd198c9e1dcd400131d8067d12224e3f690947d6dbf1327d",
+  "input_manifest_sha256": "6fcc9595bf688d3aca6c998b2a3f34fffc48925249a5152eedeab28a52dc4680",
+  "recipe": {
+    "condition": "Supplemental 5.3 plus map and coach",
+    "runtime_and_config_sha256": {
+      "mini-swe-agent/src/minisweagent/agents/brian_coach.py": "0146f64b3d8bc3a05a16ee8a26b79ed0c2df03f157d4df5ba5dbd468303fa8dc",
+      "mini-swe-agent/src/minisweagent/agents/context_manager.py": "8f6b6ea3a71b7c75ddd80b367b7892527bda931e485ab69f21844680b6634b73",
+      "mini-swe-agent/src/minisweagent/agents/default.py": "403b1b5b9d273522f913c80d2a581e51a7dbd4ac46c1011183cb69cd3e0b5893",
+      "mini-swe-agent/src/minisweagent/agents/interactive.py": "8f5a896909543c6b63c20168eb202a99260605080cac58b7852285cc8ab084c6",
+      "tasks/slack-clone-course/course-staff-files/final_task/agent_llm_config/mswea-openai-gpt-5.6-luna-no-reasoning.yaml": "86f08fa8ae446af9dd198c9e1dcd400131d8067d12224e3f690947d6dbf1327d"
+    },
+    "spec_sha256": "6fcc9595bf688d3aca6c998b2a3f34fffc48925249a5152eedeab28a52dc4680",
+    "tracked_files": [
+      "tasks/slack-clone-course/course-staff-files/final_task/agent_llm_config/mswea-openai-gpt-5.6-luna-no-reasoning.yaml",
+      "mini-swe-agent/src/minisweagent/agents/brian_coach.py",
+      "mini-swe-agent/src/minisweagent/agents/context_manager.py",
+      "mini-swe-agent/src/minisweagent/agents/default.py",
+      "mini-swe-agent/src/minisweagent/agents/interactive.py"
+    ]
+  },
+  "shreya_commit": "d1b76b23ce8d70de3a6d7be704fc0ee7bb3a9f8a",
+  "staff_commit": "671fdec53275e8e13273c7bc71e19b8ec1f7c8da"
+}
