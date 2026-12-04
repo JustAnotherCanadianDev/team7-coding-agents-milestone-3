@@ -15,7 +15,7 @@ We then kept the step-by-step instructions and tests from Run 5.3 and measured w
 | Configuration | Public checks (two builds) | Independent checks (two builds) | Mean cost per build |
 | --- | --- | --- | --- |
 | Run 5.3 + compression | 269/272, 225/272 | 22/22, 20/22 | $1.90 |
-| Run 5.3 + map + coach [(Dec 2)](https://github.com/JustAnotherCanadianDev/milestone-3/blob/15213ee8707a2b035f976872d0e9e67c4190a79a/rescore/map-coach/README.md#fresh-builds-on-shreyas-run-53) | 252/272, 272/272 | Not measured | $2.53 |
+| Run 5.3 + map + coach | 252/272, 272/272 | 21/22, 21/22 | $2.53 |
 | Run 5.3 + compression + map + coach | **271/272, 271/272** | 21/22, 21/22 | $2.19 |
 
 The second compression-only build reached the 50-minute limit. Adding the map and coach gave us a more consistent public score in these two runs. Both configurations averaged 21/22 on the independent checks.
